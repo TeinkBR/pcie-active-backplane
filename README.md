@@ -1,50 +1,41 @@
-# MatriQ PCIe Active Backplane
+# MatriQ PCIe Active Backplane (Universal ×16)
 
-Universal dual-slot **PCIe Gen3 ×16 intent** active-powered backplane (KiCad 9).
+Dual-slot **Mode B** powered PCIe backplane SKU with **Gen3×16** interconnect intent, ADT-style schematic language, and isolated aux 12 V feed.
 
-Fixed roles: **RC = J2**, **EP = J3**, with Tx↔Rx crossover. Cold-mate only.
+## Identity
 
-This repository is a **curated publish tree** for the `matriq_univ_pcie_x16` SKU fork. It does **not** replace the legacy FireBird×8 commercial fab pin (`ed41676f…`).
+| Item | Value |
+|------|-------|
+| SKU | MatriQ Universal PCIe Backplane |
+| CAD | `hardware/matriq_univ_pcie_x16/` |
+| CAM zip | `gerbers/jlcpcb_univ_x16.zip` |
+| CAM SHA-256 | `1967b2af98e0f93d4480b00778b19785d5cb900745258a4be432ac5ecd6de3b0` |
+| Roles | J2 = RC silk · J3 = EP silk · Tx↔Rx crossover |
+| Legacy FireBird×8 fab pin | `ed41676f…` (separate commercial pack — **not** replaced) |
 
-## Contents
+## What’s in the box
 
-| Path | What |
-|------|------|
-| [`hardware/matriq_univ_pcie_x16/`](hardware/matriq_univ_pcie_x16/) | KiCad project (sheets + 4-layer PCB) |
-| [`cam/jlcpcb_univ_x16_cam.zip`](cam/jlcpcb_univ_x16_cam.zip) | Gerber/drill CAM pack |
-| [`gallery/`](gallery/) | Industrial viz (schematic PDFs/PNGs + EasyEDA/JLC mirrors) |
-| [`docs/`](docs/) | Hardware overview, power tree, bring-up, gap audit |
+- KiCad 9 project (hierarchical sheets + 4-layer PCB)
+- JLCPCB-oriented Gerbers + drill
+- Industrial viz gallery (`viz/`) including EasyEDA/JLC **mirror** previews
+- Gap audit + design/power intent docs
 
-## Quick facts
+## Residuals (read before fab)
 
-- **SKU:** MatriQ Universal PCIe Backplane (`2.0-univ-x16`)
-- **J2:** CEM ×16 RC edge footprint (`AXKU15_PCIe_Edge_x16`)
-- **J3:** CEM ×16 EP slot
-- **Power:** Mode B 12 V brick (J1) + aux 12 V (J4) with isolation/OR — see [`docs/POWER_TREE.md`](docs/POWER_TREE.md)
-- **Hier ERC:** 0 (index-sheet dual-SoT policy)
-- **DRC shorts:** 0
-- **Univ CAM SHA-256:** `824847af40a6c6a5f3e9d835b1773082d18c73ce9b995d1f2403fbc80d5564d9`
-- **PCB SHA-256:** `f030a4068419a21b017a0d748cf6eae0673a51efd6917a48ac86661c98805080`
+1. **Paired `tracks_crossing` on lanes 0–15** — same P/N jog class as the legacy 0–7 clone; DRC **shorting_items = 0**. Not a SI/lab qualification.
+2. **Standalone sheet ERC noise** — hierarchical ERC is **0**; opening child sheets alone still reports pin/label noise out of hierarchy context.
+3. **No SI/lab PASS claims** — Gen3×16 is design intent only.
 
-## Residuals (honest)
+## Closed vs prior publish
 
-Full production polish is **not** claimed in this publish:
+- Lanes **8–15 copper** J2↔J3 routed (matched 0–7 length ≈12.44 mm)
+- Aux **12 V PCB path** J4→F2→D3→U6→`VIN_12V` copper complete
+- Hierarchical ERC driven to **0**
 
-1. **Lane 8–15 copper** was cloned from lane-0 geometry via pcbnew; expect length/skew / via-stack cleanup before fab for SI-critical use. DRC still reports legacy-class via diameter / annular / tracks_crossing residuals (also present on baseline ×8) plus new clearance items — **not** a SI PASS.
-2. **Sheet 20** is ADT-*style* (rev banner, ×16 bodies, lane callouts). Full A1–A82/B1–B82 pin-encyclopedia density matching the ADT R33VF page is partial versus a from-scratch redraw.
-3. **Aux 12 V (J4)** is on PCB + documented on sheet 10; discrete F2/D3 symbols may still need full sch netlist wiring in a follow-on ECO.
-4. **Flat archival schematic** remains dual-SoT with hierarchical customer sheets (see gap audit).
-5. **No CEM certification / Gen4 / hot-plug / lab enum PASS** claims.
+## Non-goals
 
-## Non-claims
+Cable-riser clone (ADT J1–J6), CEM certification, Gen4, hot-plug, bidirectional EP↔RC strap fabric.
 
-Do not treat this package as:
+## License / provenance
 
-- PCI-SIG CEM certified  
-- Measured Gen3 eye / BER  
-- Hot-plug capable  
-- Drop-in ADT R33VF cable riser (different product class)
-
-## License
-
-See [`LICENSE`](LICENSE).
+Engineering publish from MatriQ / TeinkBR Mode B programme. See `docs/` for audit trail.

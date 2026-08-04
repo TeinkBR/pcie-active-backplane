@@ -2,28 +2,42 @@
 
 **Date:** 2026-08-04  
 **SKU:** `matriq_univ_pcie_x16`  
-**Legacy SoT:** [`POWER_TREE.md`](POWER_TREE.md) (FireBird×8 / Mode B brick)
+**Legacy Mode B tree:** [`POWER_TREE.md`](POWER_TREE.md) (FireBird×8 fab pin — unchanged)
 
-## Dual-feed 12 V
+---
+
+## 1. Tree (dual-feed entry)
 
 ```text
-J1 brick 12V ──► F1 ──► D1 ──┐
-                              ├──► VIN_12V ──► U1/U2 TPS22810 ──► SLOT_12V_* ──► U4/U5 ──► SLOT_3V3_*
-J4 aux floppy ──► F2 ──► D3 OR ┘         ▲
-                    └──► U6 TPS22810 isolate (sch)
+J1 Barrel (+12 V brick, primary)
+ └─ F1 10 A ── D1 SS34 ──┐
+                         ├─ VIN_12V
+J4 Aux CN2-class (+12 V) ┘
+ └─ VIN_12V_AUX ── F2/D3 Schottky (or TPS22810-class) OR into VIN_12V
+      **No uncontrolled paralleling of brick and ATX/aux**
+
+VIN_12V
+ ├─ U1 TPS22810 ── SLOT_12V_AXKU15 (RC / J2) ── U4 buck ── SLOT_3V3_AXKU15
+ └─ U2 TPS22810 ── SLOT_12V_FIREBIRD (EP / J3) ── U5 buck ── SLOT_3V3_FIREBIRD
 ```
 
-| Input | Ref | Isolation | Notes |
-|-------|-----|-----------|-------|
-| Primary brick | J1 | F1 + D1 (legacy) | Mode B ≥90–120 W regulated |
-| Aux ADT-class | J4 Molex KK 2.54×4 | F2 + Schottky D3 OR + U6 load-switch (sch) | Pin1=+12V, 2/3=GND, 4=3.3Vaux **NC / measure-first** (UK-05) |
+Local 3.3 V remains on-board bucks (CEM source). Aux path is **12 V entry only**.
 
-**Rule:** Do not parallel host ATX 12 V without FET/load-switch isolation.
+---
 
-## Slot rails
+## 2. Roles
 
-Unchanged dual-domain architecture: `SLOT_12V/3V3_AXKU15` (RC/J2) and `SLOT_12V/3V3_FIREBIRD` (EP/J3). Local 3.3 V from bucks — not ATX 3.3 feed-through.
+| Input | Role |
+|-------|------|
+| J1 | Primary regulated brick (≥90–120 W class recommend) |
+| J4 | Optional aux 12 V (ADT CN2-class header); isolated OR into `VIN_12V` |
+| U1/U2 | Per-slot 12 V load switches |
+| U4/U5 | Per-slot 3.3 V bucks — **do not remove** |
 
-## PCB residual
+---
 
-J4 footprint placed; series copper for F2/D3/U6 into `VIN_12V` is **residual** on this CAM revision.
+## 3. Non-claims
+
+- Not hot-plug  
+- Not ATX 3.3 V feed-through as primary CEM rail  
+- No paralleling hosts without FET/ideal-diode isolation  

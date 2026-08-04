@@ -1,30 +1,37 @@
-# Industrial viz — MatriQ Universal PCIe ×16
+# MatriQ Universal ×16 Industrial Visualization
 
-**SKU:** MatriQ Universal PCIe Backplane (`matriq_univ_pcie_x16`)  
-**CAM zip:** `../univ_x16_cam/jlcpcb_univ_x16.zip`  
-**CAM SHA-256:** `55f70dba09da4334e8f98666bc8ed1e4827c439e90be326436f4ba6bd1e52173`  
-**Legacy FireBird×8 fab pin (untouched):** `ed41676f21838bd9537a752669b22ca2a90bca612d7ee814ec5b112e64378ae1`
+**Date:** 2026-08-04  
+**Product:** MatriQ Universal PCIe Active Backplane (dual CEM ×16, Gen3 intent)  
+**CAD SoT:** `vendor/.../matriq_univ_pcie_x16/` — hierarchical `sheets/*` + `_4layer.kicad_pcb`  
+**Legacy FireBird×8 fab pin (untouched):** `jlcpcb_commercial_completion.zip` SHA `ed41676f…`
 
-## Gallery
+---
 
-| Path | Content |
-|------|---------|
-| `pdf/` | Hierarchical + sheet 10/20 customer PDFs |
-| `img/20_pcie_interconnect.png` | ADT-style interconnect sheet |
-| `img/10_power_entry.png` | Dual-feed power sheet |
-| `img/pcb_*.png` | Board copper/silk views |
-| `img/jlc_preview_*.png` / `easyeda_preview_*.png` | EasyEDA/JLC Gerber **mirrors** (not CAD SoT) |
-| `svg/` | Vector sources |
+## How to view
+
+1. Schematics: [`pdf/per_sheet/`](pdf/per_sheet/) especially `20_pcie_interconnect.pdf`  
+2. PNG gallery: [`img/`](img/) — `sch_*.png`, JLC/EasyEDA mirrors  
+3. Integrity: [`SHA256SUMS`](SHA256SUMS)
+
+---
+
+## SoT pins
+
+| Artifact | Pin |
+|----------|-----|
+| PCB | SHA-256 `f030a4068419a21b017a0d748cf6eae0673a51efd6917a48ac86661c98805080` |
+| Fab zip (univ) | `jlcpcb_univ_x16_cam.zip` SHA-256 `824847af40a6c6a5f3e9d835b1773082d18c73ce9b995d1f2403fbc80d5564d9` |
+| Schematic rev | `2.0-univ-x16` |
+| Hier ERC | **0** (index-sheet / dual-SoT policy) |
+| DRC shorts | **0** (other DRC residuals — see reports; not SI PASS) |
+
+---
 
 ## Non-claims
 
 - No PCI-SIG CEM certification  
-- No measured Gen3×16 eye/BER / lab PASS  
-- L5 bring-up remains HOLD until lab on **new** univ boards  
-- EasyEDA images are one-way visual mirrors only  
+- No measured Gen3/Gen4 eye / BER / SI PASS  
+- No hot-plug  
+- EasyEDA/JLC images are **mirror adjunct only**, not electrical SoT  
 
-## Residuals (honest)
-
-- Lanes **8–15**: pad netlist + Tx↔Rx assign on J2/J3; **copper routes not finalized** (ratsnest residual — auto-route in corridor created shorts; stripped to keep DRC shorts=0)  
-- Aux 12 V (J4): schematic dual-feed path + PCB footprint placed; full copper of F2/D3/U6 to `VIN_12V` still residual  
-- Hier ERC not yet 0 (unused CEM pins / aux pin connectivity); DRC **shorts=0**
+EasyEDA/JLC board Gerber mirror: **EXECUTED** — see `reports/easyeda_mirror_render_tools.txt`.

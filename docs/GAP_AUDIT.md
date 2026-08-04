@@ -108,6 +108,6 @@ Univ: repeat Gerber-mirror path on **new** CAM zip; KiCad remains schematic SoT.
 | Sheet 10 dual-feed annotation | **DONE** (J4/F2/D3/U6 sch; PCB copper residual) |
 | J2 ×16 footprint + pad nets 0–15 | **DONE** |
 | Lanes 8–15 copper routes | **RESIDUAL** (ratsnest; DRC shorts kept 0) |
-| New CAM SHA | **DONE** `55f70dba09da4334e8f98666bc8ed1e4827c439e90be326436f4ba6bd1e52173` |
+| New CAM SHA | **DONE** `1967b2af98e0f93d4480b00778b19785d5cb900745258a4be432ac5ecd6de3b0` |
 | industrial_viz_univ_x16 + EasyEDA mirrors | **DONE** |
 | L5 lab | **HOLD** |

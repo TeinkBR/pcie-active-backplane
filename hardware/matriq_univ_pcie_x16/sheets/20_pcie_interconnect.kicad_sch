@@ -6759,326 +6759,6 @@
 		)
 		(uuid "f6244444-46b0-4bc3-98cf-c3e72f46dfac")
 	)
-	(label "PCIE_TX0_P"
-		(at 44.45 49.53 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2f3beb9f-8359-41df-baac-f1654c01773e")
-	)
-	(label "PCIE_TX0_N"
-		(at 44.45 52.07 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6f425f1d-66f0-4300-9d25-4ea4851586b2")
-	)
-	(label "PCIE_TX1_P"
-		(at 44.45 54.61 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "32bef412-0c9f-4e20-9f4e-000c8b4f4998")
-	)
-	(label "PCIE_TX1_N"
-		(at 44.45 57.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "12bbc9ed-6d93-4df9-9234-230fee396b7c")
-	)
-	(label "PCIE_TX2_P"
-		(at 44.45 59.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f21d5d39-b46c-4fd0-b3c8-c994fb8fa148")
-	)
-	(label "PCIE_TX2_N"
-		(at 44.45 62.23 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7367cb32-b1a2-4417-84d8-b6c1e65d3cb4")
-	)
-	(label "PCIE_TX3_P"
-		(at 44.45 64.77 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "98739765-1049-42aa-af4d-751cad548e46")
-	)
-	(label "PCIE_TX3_N"
-		(at 44.45 67.31 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a36c605b-97c4-4ec5-9586-3d5a4a19e408")
-	)
-	(label "PCIE_TX4_P"
-		(at 44.45 69.85 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b7ad8f47-531c-4a31-bf0c-6219b2773a89")
-	)
-	(label "PCIE_TX4_N"
-		(at 44.45 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1682216f-707b-4a7d-86d2-c863ad0e011f")
-	)
-	(label "PCIE_TX5_P"
-		(at 44.45 74.93 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2361108d-d3ac-4fb1-b1b0-7145005f8107")
-	)
-	(label "PCIE_TX5_N"
-		(at 44.45 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7d2be51d-999b-4517-bf43-c3a6467ad4c9")
-	)
-	(label "PCIE_TX6_P"
-		(at 44.45 80.01 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "55a84928-7dec-43c5-a7e9-c6c7817e12c9")
-	)
-	(label "PCIE_TX6_N"
-		(at 44.45 82.55 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2f1065d4-ce22-4748-bf88-c1166c743f20")
-	)
-	(label "PCIE_TX7_P"
-		(at 44.45 85.09 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "deaa495a-aa3f-41b2-9e85-f6d4eb7c984d")
-	)
-	(label "PCIE_TX7_N"
-		(at 44.45 87.63 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c69d7571-f55b-4e00-9d1b-ea7e0b476c36")
-	)
-	(label "PCIE_RX0_P"
-		(at 74.93 49.53 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ac631c5f-ff0f-45e5-94de-3e59311f9e9b")
-	)
-	(label "PCIE_RX0_N"
-		(at 74.93 52.07 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "00d3a236-df8c-49d2-813e-01e233eb3be3")
-	)
-	(label "PCIE_RX1_P"
-		(at 74.93 54.61 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "84d66a04-d956-4507-baed-2eb7a56501a4")
-	)
-	(label "PCIE_RX1_N"
-		(at 74.93 57.15 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "eb636326-6da7-4ea6-a3a9-9388b319c053")
-	)
-	(label "PCIE_RX2_P"
-		(at 74.93 59.69 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dca0c610-9946-41b1-ac0c-9ef6314a9716")
-	)
-	(label "PCIE_RX2_N"
-		(at 74.93 62.23 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5dec3cff-3f41-4d9e-bd50-cf5ba5dee9e5")
-	)
-	(label "PCIE_RX3_P"
-		(at 74.93 64.77 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5daeab7a-812d-423e-a14d-232f14fa496e")
-	)
-	(label "PCIE_RX3_N"
-		(at 74.93 67.31 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "454a2fca-f92f-4cbf-9d7e-da4c4281a074")
-	)
-	(label "PCIE_RX4_P"
-		(at 74.93 69.85 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ef77dfc7-fc2a-4b9e-8c4c-dff4845bfa22")
-	)
-	(label "PCIE_RX4_N"
-		(at 74.93 72.39 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f595a443-8234-4a73-b474-8986ae08d9aa")
-	)
-	(label "PCIE_RX5_P"
-		(at 74.93 74.93 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "314a8504-6f8f-4efa-a9f8-71b88ad508f5")
-	)
-	(label "PCIE_RX5_N"
-		(at 74.93 77.47 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "09d84671-0c69-493b-88e3-eb156dbbef0e")
-	)
-	(label "PCIE_RX6_P"
-		(at 74.93 80.01 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "61a1181c-4869-4a84-9363-c510300146cc")
-	)
-	(label "PCIE_RX6_N"
-		(at 74.93 82.55 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "31863b7a-3c4c-4b57-949c-b4da1c260426")
-	)
-	(label "PCIE_RX7_P"
-		(at 74.93 85.09 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ff0ae3ac-94a9-4d9d-9a5a-a7072731c15b")
-	)
-	(label "PCIE_RX7_N"
-		(at 74.93 87.63 0.0000)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0c3e9cb1-205e-46e5-b98b-61dafbb84bd7")
-	)
 	(label "SLOT_12V_AXKU15"
 		(at 57.15 12.7 90)
 		(effects
@@ -7337,6 +7017,2726 @@
 			(justify left bottom)
 		)
 		(uuid "4c844068-fb61-44fd-af6f-a9c057a5237d")
+	)
+	(wire
+		(pts
+			(xy 40.64 49.53) (xy 38.1 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25ba20b7-59e6-49e0-971f-fc5c4ed5dd76")
+	)
+	(label "PCIE_TX0_P"
+		(at 38.1 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c8af5321-b691-49a4-a3e7-533dc8659d67")
+	)
+	(wire
+		(pts
+			(xy 40.64 46.99) (xy 38.1 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ca711c7-2a67-4ef0-8336-b8a5c870d88e")
+	)
+	(label "PCIE_TX0_N"
+		(at 38.1 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4532c01f-0d0d-4df4-a418-1f934fbd9632")
+	)
+	(wire
+		(pts
+			(xy 78.74 52.07) (xy 81.28 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6623a1e3-4c2d-4a60-b617-f4b62ea09a09")
+	)
+	(label "PCIE_RX0_P"
+		(at 81.28 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "da0fb941-f403-44a3-a515-91619cf63ba1")
+	)
+	(wire
+		(pts
+			(xy 78.74 49.53) (xy 81.28 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03822286-2277-48e8-8392-33686b27c79f")
+	)
+	(label "PCIE_RX0_N"
+		(at 81.28 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "16453596-55ab-442b-8c89-4cd5575a4e40")
+	)
+	(wire
+		(pts
+			(xy 155.66 92.71) (xy 153.12 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24ed427a-2ad4-4d52-b6d2-2fec2e8a9835")
+	)
+	(label "PCIE_RX0_P"
+		(at 153.12 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d718bdc4-ece9-44f0-a414-fb2643a11464")
+	)
+	(wire
+		(pts
+			(xy 155.66 90.17) (xy 153.12 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c04a0f6-a2b2-49fa-b441-02b874db7e7d")
+	)
+	(label "PCIE_RX0_N"
+		(at 153.12 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "31badb90-79a4-4441-ad5c-72d25b6a02eb")
+	)
+	(wire
+		(pts
+			(xy 193.76 95.25) (xy 196.3 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bbe1cdf-b8b0-4690-914b-f6ab6bfe47a0")
+	)
+	(label "PCIE_TX0_P"
+		(at 196.3 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0e7c3656-d4c4-40e7-b57d-25ae40ac9a69")
+	)
+	(wire
+		(pts
+			(xy 193.76 92.71) (xy 196.3 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e952d733-1594-48cd-b50e-79f4a55cd0de")
+	)
+	(label "PCIE_TX0_N"
+		(at 196.3 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "99b3d3d6-82dd-4041-9534-8d1bfdf2a23b")
+	)
+	(wire
+		(pts
+			(xy 40.64 44.45) (xy 38.1 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3edc40cc-b88a-4bac-a03b-43f014b17b1a")
+	)
+	(label "PCIE_TX1_P"
+		(at 38.1 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1a7a8296-3b73-4af3-8b85-b3de2fb066ba")
+	)
+	(wire
+		(pts
+			(xy 40.64 41.91) (xy 38.1 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97f7f7af-bd67-4ae9-8a07-7aa67eba04b8")
+	)
+	(label "PCIE_TX1_N"
+		(at 38.1 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "707f3d5a-5326-4781-bd53-c90d8cfaee38")
+	)
+	(wire
+		(pts
+			(xy 78.74 46.99) (xy 81.28 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6ac8a84-fad9-4e18-b0a3-f10fdbb95098")
+	)
+	(label "PCIE_RX1_P"
+		(at 81.28 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "56ad954a-9d0f-491e-8862-cb159f3fe6f8")
+	)
+	(wire
+		(pts
+			(xy 78.74 44.45) (xy 81.28 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fd1bab9-dc98-4f1f-8a49-d4d0641fdb4d")
+	)
+	(label "PCIE_RX1_N"
+		(at 81.28 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "391d0dae-c434-43e7-a583-625f4a18d227")
+	)
+	(wire
+		(pts
+			(xy 155.66 87.63) (xy 153.12 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f109fa4d-ab18-4dfa-b86c-fb9c220bf211")
+	)
+	(label "PCIE_RX1_P"
+		(at 153.12 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5ba58a30-d3cc-42b5-84d9-070540c39cd2")
+	)
+	(wire
+		(pts
+			(xy 155.66 85.09) (xy 153.12 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79b631ac-fa13-4266-9b53-05428a534bb0")
+	)
+	(label "PCIE_RX1_N"
+		(at 153.12 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f5fd4514-e621-4a14-9c1c-5154fcba6bef")
+	)
+	(wire
+		(pts
+			(xy 193.76 90.17) (xy 196.3 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b2874df-dfa6-4dcb-9d3f-8107395f8182")
+	)
+	(label "PCIE_TX1_P"
+		(at 196.3 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6296f166-c09a-4b7c-83ea-7775aa077418")
+	)
+	(wire
+		(pts
+			(xy 193.76 87.63) (xy 196.3 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0895898-a4d2-41c4-9122-56df6ba78668")
+	)
+	(label "PCIE_TX1_N"
+		(at 196.3 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9c1c09a9-82f2-421c-9cd4-7e7dd981db35")
+	)
+	(wire
+		(pts
+			(xy 40.64 39.37) (xy 38.1 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0b30202-e659-41b1-984a-5e0235ce7f06")
+	)
+	(label "PCIE_TX2_P"
+		(at 38.1 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "66c7cf80-dfef-47ae-a4fb-fb7b1e27cb43")
+	)
+	(wire
+		(pts
+			(xy 40.64 36.83) (xy 38.1 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4139f91c-e8b8-4685-98fd-facdd8937b03")
+	)
+	(label "PCIE_TX2_N"
+		(at 38.1 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5866b6d8-0e72-4c33-894e-86b0f4f6ce41")
+	)
+	(wire
+		(pts
+			(xy 78.74 41.91) (xy 81.28 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5bcc37e-a380-4a26-93da-183d12e0508d")
+	)
+	(label "PCIE_RX2_P"
+		(at 81.28 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c4fb1fab-53f6-4fd6-8fd4-f1e73d7ab4dd")
+	)
+	(wire
+		(pts
+			(xy 78.74 39.37) (xy 81.28 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ff6ed34-9bb0-4fa2-be5e-7db4e53a4834")
+	)
+	(label "PCIE_RX2_N"
+		(at 81.28 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "19085857-4d76-4cfd-b71a-a75dac439add")
+	)
+	(wire
+		(pts
+			(xy 155.66 82.55) (xy 153.12 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f92930ed-c0c9-4844-b9f9-0f9e190e3dad")
+	)
+	(label "PCIE_RX2_P"
+		(at 153.12 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "81ef25e3-d954-4dda-b0e1-bfe0ea1f9714")
+	)
+	(wire
+		(pts
+			(xy 155.66 80.01) (xy 153.12 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24c02bca-ff13-4f3d-a01a-86189b845b05")
+	)
+	(label "PCIE_RX2_N"
+		(at 153.12 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1cab0a6e-42ca-422c-b6bc-5dea86aebec5")
+	)
+	(wire
+		(pts
+			(xy 193.76 85.09) (xy 196.3 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bd988e3-9dae-49df-ad94-2beea2349596")
+	)
+	(label "PCIE_TX2_P"
+		(at 196.3 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e0922926-8a3a-4b9e-92f7-e150bdb2d688")
+	)
+	(wire
+		(pts
+			(xy 193.76 82.55) (xy 196.3 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfd7085d-1a22-48ce-b02c-d9c9c290f798")
+	)
+	(label "PCIE_TX2_N"
+		(at 196.3 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "21998e0f-2610-480a-b49c-4cfbf53340d4")
+	)
+	(wire
+		(pts
+			(xy 40.64 34.29) (xy 38.1 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc8f4dab-d053-493c-9d16-ce011911daa7")
+	)
+	(label "PCIE_TX3_P"
+		(at 38.1 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ab4e03c9-ec13-4a58-bf07-6bda7e193c79")
+	)
+	(wire
+		(pts
+			(xy 40.64 31.75) (xy 38.1 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fd11fea-bddd-4d66-ab3a-99dcd8ccf09f")
+	)
+	(label "PCIE_TX3_N"
+		(at 38.1 31.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c52a3dc9-1f2a-4ab3-8a38-8a08210dfa8c")
+	)
+	(wire
+		(pts
+			(xy 78.74 36.83) (xy 81.28 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b998d110-f0f8-48f0-be8c-c4f0e4dffed5")
+	)
+	(label "PCIE_RX3_P"
+		(at 81.28 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "25af3281-2a26-413b-89ee-8a6994bacb49")
+	)
+	(wire
+		(pts
+			(xy 78.74 34.29) (xy 81.28 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7983a59-482f-47df-aa80-95f66dfe0da1")
+	)
+	(label "PCIE_RX3_N"
+		(at 81.28 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a123fc73-bfb2-45c8-a4bb-b6bd3d0bddf8")
+	)
+	(wire
+		(pts
+			(xy 155.66 77.47) (xy 153.12 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "648cf2bd-74d6-48e1-8692-7d9af0d44131")
+	)
+	(label "PCIE_RX3_P"
+		(at 153.12 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "73fd2a58-356c-4ead-b022-4627896edace")
+	)
+	(wire
+		(pts
+			(xy 155.66 74.93) (xy 153.12 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73b0ecff-f697-4449-acad-96a9645bfe0d")
+	)
+	(label "PCIE_RX3_N"
+		(at 153.12 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0f9f0a5e-6031-4382-8646-da29d6d07f48")
+	)
+	(wire
+		(pts
+			(xy 193.76 80.01) (xy 196.3 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34321bc0-227f-42db-9d0a-b3fe954f64cf")
+	)
+	(label "PCIE_TX3_P"
+		(at 196.3 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bcae9fdf-5c38-407d-9ead-fbe0e3a62d51")
+	)
+	(wire
+		(pts
+			(xy 193.76 77.47) (xy 196.3 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "970d8b3d-ff83-45e9-8c02-8917789de27c")
+	)
+	(label "PCIE_TX3_N"
+		(at 196.3 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "734389b8-7735-4f52-802e-67aa30738a8e")
+	)
+	(wire
+		(pts
+			(xy 40.64 29.21) (xy 38.1 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21b055be-7998-4586-8ab9-2897eba71249")
+	)
+	(label "PCIE_TX4_P"
+		(at 38.1 29.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c62af3a1-7358-430b-8bcf-7a54dfb7a489")
+	)
+	(wire
+		(pts
+			(xy 40.64 26.67) (xy 38.1 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3cf0d55-4df1-4c13-b357-e2b4de74f50c")
+	)
+	(label "PCIE_TX4_N"
+		(at 38.1 26.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bde34f74-9d8c-477b-825a-c96d0e993116")
+	)
+	(wire
+		(pts
+			(xy 78.74 31.75) (xy 81.28 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffe46539-24af-4572-859b-da8d72b560bf")
+	)
+	(label "PCIE_RX4_P"
+		(at 81.28 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "29d341cd-77b0-4da0-8345-4d29f64af8fa")
+	)
+	(wire
+		(pts
+			(xy 78.74 29.21) (xy 81.28 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ec83365-e6c7-459c-97ff-6d345d03bf1c")
+	)
+	(label "PCIE_RX4_N"
+		(at 81.28 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "296072ca-5a2d-4a26-94d0-2383314b287a")
+	)
+	(wire
+		(pts
+			(xy 155.66 72.39) (xy 153.12 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adf3e4b1-e3e0-47b4-93ec-f643200269cf")
+	)
+	(label "PCIE_RX4_P"
+		(at 153.12 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "23bb54cb-4416-4f0a-bb18-30a683fa3cb7")
+	)
+	(wire
+		(pts
+			(xy 155.66 69.85) (xy 153.12 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af8266a9-7e7c-4987-af08-b74d11fc415b")
+	)
+	(label "PCIE_RX4_N"
+		(at 153.12 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "014407b4-f28a-4370-aabe-cf646140530d")
+	)
+	(wire
+		(pts
+			(xy 193.76 74.93) (xy 196.3 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2a7916c-4247-433f-97b1-8c22c36ac58c")
+	)
+	(label "PCIE_TX4_P"
+		(at 196.3 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4fc0ea6f-a12a-4947-997c-0adf1413bba7")
+	)
+	(wire
+		(pts
+			(xy 193.76 72.39) (xy 196.3 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cebb4cec-2f7e-45db-b04b-04cfe06e6857")
+	)
+	(label "PCIE_TX4_N"
+		(at 196.3 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "646dd08f-6814-4bb6-a61f-f8f37ea25f94")
+	)
+	(wire
+		(pts
+			(xy 40.64 24.13) (xy 38.1 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96fd9166-dcd5-42e8-999c-22db3edcaa1b")
+	)
+	(label "PCIE_TX5_P"
+		(at 38.1 24.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "18773369-1208-48d6-8392-42e95f93dec2")
+	)
+	(wire
+		(pts
+			(xy 40.64 21.59) (xy 38.1 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fa3ba8a-e4ac-49b1-bf7d-923a993479bd")
+	)
+	(label "PCIE_TX5_N"
+		(at 38.1 21.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f5a44c61-2f65-431f-a645-5881cb7a5f58")
+	)
+	(wire
+		(pts
+			(xy 78.74 26.67) (xy 81.28 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ccdc851-edf1-4838-b4d5-abe153cdc3fa")
+	)
+	(label "PCIE_RX5_P"
+		(at 81.28 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "67ef8e7b-0adf-442c-853d-3af578185a61")
+	)
+	(wire
+		(pts
+			(xy 78.74 24.13) (xy 81.28 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ae1ef49-b498-4dbc-bd93-6879860dc1ee")
+	)
+	(label "PCIE_RX5_N"
+		(at 81.28 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "74efe29c-2662-495c-85b7-793e24031800")
+	)
+	(wire
+		(pts
+			(xy 155.66 67.31) (xy 153.12 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7e328c9-ce75-4514-80c1-d7cbb0d75b3b")
+	)
+	(label "PCIE_RX5_P"
+		(at 153.12 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8939990f-2548-43f2-835f-3aa4429a325a")
+	)
+	(wire
+		(pts
+			(xy 155.66 64.77) (xy 153.12 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cd4cd98-5d1e-4b8f-b205-7e4e6b42d398")
+	)
+	(label "PCIE_RX5_N"
+		(at 153.12 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "94418696-b568-42e8-bddf-45d44739206f")
+	)
+	(wire
+		(pts
+			(xy 193.76 69.85) (xy 196.3 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "377e76f6-768d-45a1-9be2-f6ca6fcf760b")
+	)
+	(label "PCIE_TX5_P"
+		(at 196.3 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8d794859-d97a-460d-b52c-8f59be292e32")
+	)
+	(wire
+		(pts
+			(xy 193.76 67.31) (xy 196.3 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e6534ef-2a11-48a9-95ae-589b0f3bff0f")
+	)
+	(label "PCIE_TX5_N"
+		(at 196.3 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4a2f66c8-c9b0-4005-8354-01313663b22d")
+	)
+	(wire
+		(pts
+			(xy 40.64 19.05) (xy 38.1 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aea7653-df4d-461a-ba5f-cc0254bdd3c6")
+	)
+	(label "PCIE_TX6_P"
+		(at 38.1 19.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3f8e169e-671f-4757-bd1f-4435d7e71c01")
+	)
+	(wire
+		(pts
+			(xy 40.64 16.51) (xy 38.1 16.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "197c9259-b42d-4326-b442-da6d59d0d507")
+	)
+	(label "PCIE_TX6_N"
+		(at 38.1 16.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b3b778dc-5bb1-43d6-a700-3d902f4bd49e")
+	)
+	(wire
+		(pts
+			(xy 78.74 21.59) (xy 81.28 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d16c990-8ace-4588-af6d-888f0d75dfb8")
+	)
+	(label "PCIE_RX6_P"
+		(at 81.28 21.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2963fad6-1bd1-442c-b48d-09431bc0d51a")
+	)
+	(wire
+		(pts
+			(xy 78.74 19.05) (xy 81.28 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fbc9369-9fee-4145-8de4-e9b0de520c50")
+	)
+	(label "PCIE_RX6_N"
+		(at 81.28 19.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4668da3e-4d6c-4842-9ebd-421f7e240f5d")
+	)
+	(wire
+		(pts
+			(xy 155.66 62.23) (xy 153.12 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "629c951f-87f0-4df0-9633-759b7fcafad0")
+	)
+	(label "PCIE_RX6_P"
+		(at 153.12 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7a7ae5c1-1748-4160-953c-b376edf7cb2b")
+	)
+	(wire
+		(pts
+			(xy 155.66 59.69) (xy 153.12 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72d09176-5444-46ac-920e-07b1a51e3797")
+	)
+	(label "PCIE_RX6_N"
+		(at 153.12 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5eb4f0f4-5e71-4d66-a0d0-30c766a53444")
+	)
+	(wire
+		(pts
+			(xy 193.76 64.77) (xy 196.3 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9d12f14-c5cf-4690-8866-641fb711ce0a")
+	)
+	(label "PCIE_TX6_P"
+		(at 196.3 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1a6aa865-dcca-4603-81d8-2c11545c4a42")
+	)
+	(wire
+		(pts
+			(xy 193.76 62.23) (xy 196.3 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "298a5ef2-5bd1-4ddf-9841-1223312bd45e")
+	)
+	(label "PCIE_TX6_N"
+		(at 196.3 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e3ff50c0-0534-4552-bf9f-92b4f096c1b0")
+	)
+	(wire
+		(pts
+			(xy 40.64 13.97) (xy 38.1 13.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78a1ee1d-4115-48f6-9532-e138744c2e04")
+	)
+	(label "PCIE_TX7_P"
+		(at 38.1 13.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "69126fb0-cfe3-4f29-9eb6-651c04e13430")
+	)
+	(wire
+		(pts
+			(xy 40.64 11.43) (xy 38.1 11.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c45b50b-5b7c-43d4-aa7d-32401b23c78a")
+	)
+	(label "PCIE_TX7_N"
+		(at 38.1 11.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fe4a63e8-741f-4aec-8b6e-233d712efd3b")
+	)
+	(wire
+		(pts
+			(xy 78.74 16.51) (xy 81.28 16.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d871a4b7-bffe-4606-8d21-cfeb520dd08d")
+	)
+	(label "PCIE_RX7_P"
+		(at 81.28 16.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a4b3d8d1-ff69-48a5-81aa-199aa5025d97")
+	)
+	(wire
+		(pts
+			(xy 78.74 13.97) (xy 81.28 13.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d118c9b-6f7c-49a6-b582-ae7e26500a41")
+	)
+	(label "PCIE_RX7_N"
+		(at 81.28 13.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "03cb27c8-393c-48c4-85e1-3d86c09df155")
+	)
+	(wire
+		(pts
+			(xy 155.66 57.15) (xy 153.12 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c3cd5da-51de-44ab-bfcd-30b7f9929e8a")
+	)
+	(label "PCIE_RX7_P"
+		(at 153.12 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "53f5397c-37ea-4559-babe-39392880f88b")
+	)
+	(wire
+		(pts
+			(xy 155.66 54.61) (xy 153.12 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5478492d-5c25-4a6e-8ad3-315d5e5c2183")
+	)
+	(label "PCIE_RX7_N"
+		(at 153.12 54.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "be8a7519-20e8-4a7a-b6de-c9ab6eaa0b9c")
+	)
+	(wire
+		(pts
+			(xy 193.76 59.69) (xy 196.3 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22c47327-8feb-4e83-959a-3872233fab53")
+	)
+	(label "PCIE_TX7_P"
+		(at 196.3 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3e95d6f9-4d6c-4f3b-bd5b-1d37bea9f820")
+	)
+	(wire
+		(pts
+			(xy 193.76 57.15) (xy 196.3 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "551c171c-e746-425f-9ebf-f95494f81457")
+	)
+	(label "PCIE_TX7_N"
+		(at 196.3 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "120ec083-4055-429a-89fd-c20538713f6f")
+	)
+	(wire
+		(pts
+			(xy 40.64 8.89) (xy 38.1 8.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e41bac5-e622-498e-82d3-b073624641ba")
+	)
+	(label "PCIE_TX8_P"
+		(at 38.1 8.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2c4f17eb-9bfb-404c-b024-b0b34b639314")
+	)
+	(wire
+		(pts
+			(xy 40.64 6.35) (xy 38.1 6.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "425d7f2e-4ab8-40f5-a5fa-92105661f200")
+	)
+	(label "PCIE_TX8_N"
+		(at 38.1 6.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e588be1c-252b-4e3f-9742-ba9447b38510")
+	)
+	(wire
+		(pts
+			(xy 78.74 11.43) (xy 81.28 11.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "625f307f-0113-4727-8265-12145464d450")
+	)
+	(label "PCIE_RX8_P"
+		(at 81.28 11.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bbfb0725-edc7-415e-98de-e6b86231a00e")
+	)
+	(wire
+		(pts
+			(xy 78.74 8.89) (xy 81.28 8.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d38ef17-b58d-4982-937c-f83d90c75837")
+	)
+	(label "PCIE_RX8_N"
+		(at 81.28 8.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "183445b4-6485-422a-a901-2d56eee8e60b")
+	)
+	(wire
+		(pts
+			(xy 155.66 52.07) (xy 153.12 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61a5bee9-7355-436a-adb1-6fa02d139235")
+	)
+	(label "PCIE_RX8_P"
+		(at 153.12 52.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "644a1a0d-b32f-4d9e-88d3-93d69c58376f")
+	)
+	(wire
+		(pts
+			(xy 155.66 49.53) (xy 153.12 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4156025a-cfda-46d2-a10d-f5c2465c9d85")
+	)
+	(label "PCIE_RX8_N"
+		(at 153.12 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "398f04e6-1e67-4204-84f2-de9c79a4d8d1")
+	)
+	(wire
+		(pts
+			(xy 193.76 54.61) (xy 196.3 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89694710-29ea-4755-93a8-34332ad7af1a")
+	)
+	(label "PCIE_TX8_P"
+		(at 196.3 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fbba18e6-8355-495f-b046-03df7ec6828e")
+	)
+	(wire
+		(pts
+			(xy 193.76 52.07) (xy 196.3 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "186269a1-ec67-4936-b357-ce1d329cc389")
+	)
+	(label "PCIE_TX8_N"
+		(at 196.3 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "26aa5f5f-7d85-43ec-a300-ec0da4168e68")
+	)
+	(wire
+		(pts
+			(xy 40.64 3.81) (xy 38.1 3.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfd30bc0-218b-498d-979e-4ee16d347a71")
+	)
+	(label "PCIE_TX9_P"
+		(at 38.1 3.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0a68b4e1-2b25-4e11-b4f2-b938d2d46476")
+	)
+	(wire
+		(pts
+			(xy 40.64 1.27) (xy 38.1 1.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4780fc7-4dbf-49e8-a5fd-ea46ff238926")
+	)
+	(label "PCIE_TX9_N"
+		(at 38.1 1.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "09518a7b-d9f3-42dd-bd4d-f10883ef1da8")
+	)
+	(wire
+		(pts
+			(xy 78.74 6.35) (xy 81.28 6.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0c1317f-d35f-40fd-9a8f-33099ee09a9a")
+	)
+	(label "PCIE_RX9_P"
+		(at 81.28 6.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5bc7f93e-0d23-4b7a-8858-2dbe84106060")
+	)
+	(wire
+		(pts
+			(xy 78.74 3.81) (xy 81.28 3.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe851040-67c4-4db6-aa24-a6710ad28ca7")
+	)
+	(label "PCIE_RX9_N"
+		(at 81.28 3.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c788f79b-32ba-480a-8570-e1b208e73ca3")
+	)
+	(wire
+		(pts
+			(xy 155.66 46.99) (xy 153.12 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "189af608-fa2f-47cc-ad14-e391647c107c")
+	)
+	(label "PCIE_RX9_P"
+		(at 153.12 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "043b4191-e944-452d-aed2-303000400576")
+	)
+	(wire
+		(pts
+			(xy 155.66 44.45) (xy 153.12 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f98678fd-9b3c-4a43-8088-29e8ecfce7b7")
+	)
+	(label "PCIE_RX9_N"
+		(at 153.12 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0ef01b2b-ee9f-4c0e-a1a1-1a2a4b93cb7a")
+	)
+	(wire
+		(pts
+			(xy 193.76 49.53) (xy 196.3 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcd78bce-9482-47d0-91fe-2c205a7659bb")
+	)
+	(label "PCIE_TX9_P"
+		(at 196.3 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8893b3cb-bf7f-40d0-b51f-3f9a99cc74d1")
+	)
+	(wire
+		(pts
+			(xy 193.76 46.99) (xy 196.3 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02b3bf34-6654-448c-b4a2-8e6625a6270b")
+	)
+	(label "PCIE_TX9_N"
+		(at 196.3 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c67afcd4-f53b-465d-b52f-295017dc1e82")
+	)
+	(wire
+		(pts
+			(xy 40.64 -1.27) (xy 38.1 -1.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30465700-3d77-4f0c-b8c9-1c74e31d737c")
+	)
+	(label "PCIE_TX10_P"
+		(at 38.1 -1.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3c4fb247-61ac-48df-8103-a4541a04989b")
+	)
+	(wire
+		(pts
+			(xy 40.64 -3.81) (xy 38.1 -3.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0d8c194-ba79-428f-ad44-c590107f507f")
+	)
+	(label "PCIE_TX10_N"
+		(at 38.1 -3.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f85832df-b02b-4f37-8064-8eb2b36ad248")
+	)
+	(wire
+		(pts
+			(xy 78.74 1.27) (xy 81.28 1.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "016c407f-f5f9-4e37-bb65-ef7514290847")
+	)
+	(label "PCIE_RX10_P"
+		(at 81.28 1.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "226577ab-6a55-4e85-b3a2-ab8919a290a2")
+	)
+	(wire
+		(pts
+			(xy 78.74 -1.27) (xy 81.28 -1.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9102bead-9bc3-4407-b20c-6292dabe5eda")
+	)
+	(label "PCIE_RX10_N"
+		(at 81.28 -1.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a55f8f41-808c-4766-adce-77388635dd6b")
+	)
+	(wire
+		(pts
+			(xy 155.66 41.91) (xy 153.12 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e29da308-1bc3-4602-874e-5e5a3b778343")
+	)
+	(label "PCIE_RX10_P"
+		(at 153.12 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "183e0173-73fc-4ff9-a47d-6d83ae9e526a")
+	)
+	(wire
+		(pts
+			(xy 155.66 39.37) (xy 153.12 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0927dfb2-0ae2-478e-9560-2fa0bf082dad")
+	)
+	(label "PCIE_RX10_N"
+		(at 153.12 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "746283cb-b1eb-4c75-bee4-ba4900ad1d57")
+	)
+	(wire
+		(pts
+			(xy 193.76 44.45) (xy 196.3 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87c76536-c5e7-46ce-8807-73cafe1176d0")
+	)
+	(label "PCIE_TX10_P"
+		(at 196.3 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a17e50f5-85c5-461d-afa6-bfefdd65020a")
+	)
+	(wire
+		(pts
+			(xy 193.76 41.91) (xy 196.3 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "461f7f14-f7f7-4923-a671-654e23c4c861")
+	)
+	(label "PCIE_TX10_N"
+		(at 196.3 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7188873e-aaa8-4974-a531-4c7435c55f35")
+	)
+	(wire
+		(pts
+			(xy 40.64 -6.35) (xy 38.1 -6.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9c04759-cd61-4dba-98ec-3d38d3fe3c52")
+	)
+	(label "PCIE_TX11_P"
+		(at 38.1 -6.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8d773a4b-d752-4575-89bd-d25de554231a")
+	)
+	(wire
+		(pts
+			(xy 40.64 -8.89) (xy 38.1 -8.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9c3a036-d898-4c13-8e17-ddaea3b4dfeb")
+	)
+	(label "PCIE_TX11_N"
+		(at 38.1 -8.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1d411620-e567-485c-8828-7a91d21ed988")
+	)
+	(wire
+		(pts
+			(xy 78.74 -3.81) (xy 81.28 -3.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77424750-600b-4f80-9bc0-f81d9457852c")
+	)
+	(label "PCIE_RX11_P"
+		(at 81.28 -3.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "38316cd3-b788-45af-9986-b349a279f43c")
+	)
+	(wire
+		(pts
+			(xy 78.74 -6.35) (xy 81.28 -6.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3ce2dd7-33e1-47ec-a2b3-b39f2aeda232")
+	)
+	(label "PCIE_RX11_N"
+		(at 81.28 -6.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "962922a3-059e-4cdb-a6c1-e655d1b2b0b0")
+	)
+	(wire
+		(pts
+			(xy 155.66 36.83) (xy 153.12 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97f64d90-7079-4136-a0bc-bc4b16ccee8b")
+	)
+	(label "PCIE_RX11_P"
+		(at 153.12 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ca646732-eb89-4503-bda3-5e1d51200073")
+	)
+	(wire
+		(pts
+			(xy 155.66 34.29) (xy 153.12 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79700df2-d554-45db-a4b8-ad33ecd65306")
+	)
+	(label "PCIE_RX11_N"
+		(at 153.12 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "03832afc-0d46-4231-ad95-b2c41f4324d0")
+	)
+	(wire
+		(pts
+			(xy 193.76 39.37) (xy 196.3 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8fcefb1-355d-4471-a138-0dd614552a61")
+	)
+	(label "PCIE_TX11_P"
+		(at 196.3 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "44a8e606-0c0b-4484-9724-f1ecc691b303")
+	)
+	(wire
+		(pts
+			(xy 193.76 36.83) (xy 196.3 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2faf918-1989-42a9-8d76-a1d90c296100")
+	)
+	(label "PCIE_TX11_N"
+		(at 196.3 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ba96b23a-e1ca-47e0-9066-e8d2851f27a3")
+	)
+	(wire
+		(pts
+			(xy 40.64 -11.43) (xy 38.1 -11.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6b9d821-1304-4703-822a-c0e99d14250a")
+	)
+	(label "PCIE_TX12_P"
+		(at 38.1 -11.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b01cd8d7-2b8c-407f-b620-51602da0f1fb")
+	)
+	(wire
+		(pts
+			(xy 40.64 -13.97) (xy 38.1 -13.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "220358f1-e5e5-4a26-a34c-b08907f65f62")
+	)
+	(label "PCIE_TX12_N"
+		(at 38.1 -13.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "275391db-8107-4a4e-a9a7-6c71457e30b5")
+	)
+	(wire
+		(pts
+			(xy 78.74 -8.89) (xy 81.28 -8.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba6732fd-542b-4e80-9132-f34eee1b56f9")
+	)
+	(label "PCIE_RX12_P"
+		(at 81.28 -8.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d0bf9a76-622e-4056-a35c-83f5798cf2a0")
+	)
+	(wire
+		(pts
+			(xy 78.74 -11.43) (xy 81.28 -11.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6bae874-0e87-4c98-91be-6a85309e3704")
+	)
+	(label "PCIE_RX12_N"
+		(at 81.28 -11.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fafceec3-1569-4903-ab87-424242a7c6e5")
+	)
+	(wire
+		(pts
+			(xy 155.66 31.75) (xy 153.12 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9476e672-2319-4a77-8091-b039da8f6c3e")
+	)
+	(label "PCIE_RX12_P"
+		(at 153.12 31.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "90f8aab7-cc04-4ac4-8402-affcdb4898e8")
+	)
+	(wire
+		(pts
+			(xy 155.66 29.21) (xy 153.12 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "853ce61d-4a3f-413e-928a-55da2f1426a9")
+	)
+	(label "PCIE_RX12_N"
+		(at 153.12 29.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a7aafef1-cee1-4211-9f77-e1653a47fb29")
+	)
+	(wire
+		(pts
+			(xy 193.76 34.29) (xy 196.3 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a5ffdd2-db9e-462d-a4ac-36a2d5f98e42")
+	)
+	(label "PCIE_TX12_P"
+		(at 196.3 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e0929c86-0f68-45b8-9893-70c62622fd72")
+	)
+	(wire
+		(pts
+			(xy 193.76 31.75) (xy 196.3 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b973b6f1-1b6d-4046-a66a-8ed9c10c429a")
+	)
+	(label "PCIE_TX12_N"
+		(at 196.3 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "713c9781-05bf-4194-88a6-92b846544c98")
+	)
+	(wire
+		(pts
+			(xy 40.64 -16.51) (xy 38.1 -16.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9c916d4-3cd9-4d04-a116-414f0503e8f5")
+	)
+	(label "PCIE_TX13_P"
+		(at 38.1 -16.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1dccad25-c6e0-4888-93d8-2f65c0fa33f7")
+	)
+	(wire
+		(pts
+			(xy 40.64 -19.05) (xy 38.1 -19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ba9bbd1-0ee2-4863-92c9-3ec4be761073")
+	)
+	(label "PCIE_TX13_N"
+		(at 38.1 -19.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "533f527f-8d8a-4623-bb8e-5385272c9d53")
+	)
+	(wire
+		(pts
+			(xy 78.74 -13.97) (xy 81.28 -13.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9b27af3-3ef3-42e2-b6b6-1574ff879f2e")
+	)
+	(label "PCIE_RX13_P"
+		(at 81.28 -13.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "315e1aec-8105-41ec-b27a-63d78d10d7bd")
+	)
+	(wire
+		(pts
+			(xy 78.74 -16.51) (xy 81.28 -16.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b4af35e-cc8a-4b01-bd90-e78fa3e312de")
+	)
+	(label "PCIE_RX13_N"
+		(at 81.28 -16.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "32ec8132-33f6-4e82-95e4-1adce7a96b08")
+	)
+	(wire
+		(pts
+			(xy 155.66 26.67) (xy 153.12 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ba64d8c-53b9-4a7b-b34e-3e314e5222ca")
+	)
+	(label "PCIE_RX13_P"
+		(at 153.12 26.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c16d131c-22f4-4a12-9d2e-67f4503c5002")
+	)
+	(wire
+		(pts
+			(xy 155.66 24.13) (xy 153.12 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24b16df1-e6de-47a7-89e8-bcd97ad5cce8")
+	)
+	(label "PCIE_RX13_N"
+		(at 153.12 24.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ae69ba30-97f2-41df-b9d0-6af176958cdb")
+	)
+	(wire
+		(pts
+			(xy 193.76 29.21) (xy 196.3 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48144e60-c14c-4e62-b914-c531676241a8")
+	)
+	(label "PCIE_TX13_P"
+		(at 196.3 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "17a2e392-1df6-4c2d-a97e-4b5f7618585b")
+	)
+	(wire
+		(pts
+			(xy 193.76 26.67) (xy 196.3 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f50f9abb-3a25-49dc-92fa-8b8f32b37729")
+	)
+	(label "PCIE_TX13_N"
+		(at 196.3 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8ebac6c2-4c23-49e3-80ca-af3f3182aaa5")
+	)
+	(wire
+		(pts
+			(xy 40.64 -21.59) (xy 38.1 -21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06089de0-bef2-4841-a58f-2c2ae28803b2")
+	)
+	(label "PCIE_TX14_P"
+		(at 38.1 -21.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7bca1698-a52a-4c4a-b1d7-18a075159da4")
+	)
+	(wire
+		(pts
+			(xy 40.64 -24.13) (xy 38.1 -24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0e20b46-edee-4b86-8998-5ae673c97d62")
+	)
+	(label "PCIE_TX14_N"
+		(at 38.1 -24.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cd4c2797-50dd-451a-902d-5bb879d4f807")
+	)
+	(wire
+		(pts
+			(xy 78.74 -19.05) (xy 81.28 -19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fafa54dd-c17c-4b63-ad76-380183fd99ee")
+	)
+	(label "PCIE_RX14_P"
+		(at 81.28 -19.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5d6638ec-bc90-41ae-82d7-0ce1cf22f3aa")
+	)
+	(wire
+		(pts
+			(xy 78.74 -21.59) (xy 81.28 -21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b411878-914f-4bdc-9d2f-aadc5b4f8a28")
+	)
+	(label "PCIE_RX14_N"
+		(at 81.28 -21.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "180bfcf5-fd7a-454f-b1e8-5c570f2a181a")
+	)
+	(wire
+		(pts
+			(xy 155.66 21.59) (xy 153.12 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49931ca4-3935-4119-a9fb-930bf094d901")
+	)
+	(label "PCIE_RX14_P"
+		(at 153.12 21.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4343b75a-5079-466c-90c1-b75ee9a487b2")
+	)
+	(wire
+		(pts
+			(xy 155.66 19.05) (xy 153.12 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14eb5f0d-2762-4bd0-9523-0b412a737788")
+	)
+	(label "PCIE_RX14_N"
+		(at 153.12 19.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0868db2d-779c-4f32-8170-2a38667e19aa")
+	)
+	(wire
+		(pts
+			(xy 193.76 24.13) (xy 196.3 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac42ebd9-9c15-4dea-824a-19ceb4057bfe")
+	)
+	(label "PCIE_TX14_P"
+		(at 196.3 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "295e798c-2224-4615-b748-1c38ccd8ce30")
+	)
+	(wire
+		(pts
+			(xy 193.76 21.59) (xy 196.3 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e489dbbb-d790-44b5-b44f-01de33a9f5d4")
+	)
+	(label "PCIE_TX14_N"
+		(at 196.3 21.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b93c49bf-4acb-4cfe-aa6d-dff3e4061be4")
+	)
+	(wire
+		(pts
+			(xy 40.64 -26.67) (xy 38.1 -26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29d41cac-8c8e-4e15-a06e-fde2f349f166")
+	)
+	(label "PCIE_TX15_P"
+		(at 38.1 -26.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "61b2570b-f71e-4023-9df3-a6b1f01f95be")
+	)
+	(wire
+		(pts
+			(xy 40.64 -29.21) (xy 38.1 -29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cc0a8b2-3223-4497-a8be-3bfde66de45e")
+	)
+	(label "PCIE_TX15_N"
+		(at 38.1 -29.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5b11d881-691f-44f2-a04d-96223442104b")
+	)
+	(wire
+		(pts
+			(xy 78.74 -24.13) (xy 81.28 -24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4509cbf-9cd1-4b90-ad91-d7de775e8394")
+	)
+	(label "PCIE_RX15_P"
+		(at 81.28 -24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e7ac01b8-4cb5-4057-aa65-e61ca637a9e3")
+	)
+	(wire
+		(pts
+			(xy 78.74 -26.67) (xy 81.28 -26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1eb31739-9531-4aa2-ac53-d04ea58b7c6c")
+	)
+	(label "PCIE_RX15_N"
+		(at 81.28 -26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6111a397-be65-4427-9a79-52c7e19ab45e")
+	)
+	(wire
+		(pts
+			(xy 155.66 16.51) (xy 153.12 16.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a586c9b3-4dfd-45da-8ee5-3fde43b92182")
+	)
+	(label "PCIE_RX15_P"
+		(at 153.12 16.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "41d804e4-febd-405e-93fa-82693b5f2ce7")
+	)
+	(wire
+		(pts
+			(xy 155.66 13.97) (xy 153.12 13.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97128908-de8d-4be6-92a1-b07b67cf4962")
+	)
+	(label "PCIE_RX15_N"
+		(at 153.12 13.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4b2d10eb-a6b8-40b7-ae01-ed97da59d29b")
+	)
+	(wire
+		(pts
+			(xy 193.76 19.05) (xy 196.3 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dd2d419-4a45-420a-9484-2418c0c59274")
+	)
+	(label "PCIE_TX15_P"
+		(at 196.3 19.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f81f780a-2527-4322-bb81-74d726131a1a")
+	)
+	(wire
+		(pts
+			(xy 193.76 16.51) (xy 196.3 16.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49d40e29-3675-440a-9712-25c93263352e")
+	)
+	(label "PCIE_TX15_N"
+		(at 196.3 16.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2def6010-0840-4254-ae62-39fffe14b32b")
+	)
+	(no_connect
+		(at 40.64 80.01)
+		(uuid "446577fe-33a0-4964-b9cc-51bdfcdf5d63")
+	)
+	(no_connect
+		(at 155.66 123.19)
+		(uuid "d022ff73-48b5-449d-90c1-2a05c330d5d1")
+	)
+	(no_connect
+		(at 40.64 77.47)
+		(uuid "d4442f3f-7bae-4895-94ef-043dc679d11b")
+	)
+	(no_connect
+		(at 155.66 120.65)
+		(uuid "4e5cc322-8d4b-483e-8fcb-82ae6bebd6f1")
+	)
+	(no_connect
+		(at 40.64 64.77)
+		(uuid "0c9567cd-8de3-4e4e-bd60-5700242cb232")
+	)
+	(no_connect
+		(at 155.66 107.95)
+		(uuid "65b72c9e-7045-427c-a458-08c87f8b9c6c")
+	)
+	(no_connect
+		(at 40.64 62.23)
+		(uuid "056818bd-b9fb-41b9-a782-50bbcd8d7373")
+	)
+	(no_connect
+		(at 155.66 105.41)
+		(uuid "574e1a18-634f-454c-8d70-ccd385edb6e7")
+	)
+	(no_connect
+		(at 40.64 59.69)
+		(uuid "bb2144f5-7014-4833-9367-2178a2a7745c")
+	)
+	(no_connect
+		(at 155.66 102.87)
+		(uuid "f7a94271-4ca3-4f85-93bb-783d8d4e65cc")
+	)
+	(no_connect
+		(at 40.64 57.15)
+		(uuid "7cc364a4-cc13-4ed3-8935-e89e6f59aa88")
+	)
+	(no_connect
+		(at 155.66 100.33)
+		(uuid "a2ff6d81-5f5d-4c42-b584-c069a3a4b352")
+	)
+	(no_connect
+		(at 40.64 54.61)
+		(uuid "75525603-1361-43c3-9c57-f2771230b231")
+	)
+	(no_connect
+		(at 155.66 97.79)
+		(uuid "79c08ca5-cf30-48ce-a3a1-0b7c94f3039d")
+	)
+	(no_connect
+		(at 78.74 92.71)
+		(uuid "5980e891-a61c-4896-8c3d-34aab4718206")
+	)
+	(no_connect
+		(at 193.76 135.89)
+		(uuid "88a2adbe-cf00-4555-a922-47416ad0a73b")
+	)
+	(no_connect
+		(at 78.74 90.17)
+		(uuid "77f7bc04-95e1-4caf-a185-9ed0222cf120")
+	)
+	(no_connect
+		(at 193.76 133.35)
+		(uuid "b915fdd4-a905-4c8e-a2f5-69bfad3f6ed0")
+	)
+	(no_connect
+		(at 78.74 87.63)
+		(uuid "a7fc5c0f-fb41-4327-9391-127171dd899a")
+	)
+	(no_connect
+		(at 193.76 130.81)
+		(uuid "601101b4-3986-4d1d-8996-3a32b69c4bd0")
+	)
+	(no_connect
+		(at 78.74 85.09)
+		(uuid "c7b0dd73-1010-4dd2-9f24-ef38641d0e47")
+	)
+	(no_connect
+		(at 193.76 128.27)
+		(uuid "136348a7-f43f-4328-b45d-415eb7851390")
+	)
+	(no_connect
+		(at 78.74 82.55)
+		(uuid "6a5fafff-b487-485d-800e-61a65d659592")
+	)
+	(no_connect
+		(at 193.76 125.73)
+		(uuid "e803d922-2104-4c2d-b6a6-0a33eb925772")
+	)
+	(no_connect
+		(at 78.74 80.01)
+		(uuid "e13c00f2-1d6a-4657-9b2b-89429bd1be2c")
+	)
+	(no_connect
+		(at 193.76 123.19)
+		(uuid "33a448e7-ed34-4785-82a2-59ec8213e82c")
+	)
+	(no_connect
+		(at 78.74 77.47)
+		(uuid "7bc18b74-466c-4962-a5a1-3af8362da008")
+	)
+	(no_connect
+		(at 193.76 120.65)
+		(uuid "bf3aa0ea-30a2-4942-85a9-77948f95d180")
+	)
+	(no_connect
+		(at 78.74 72.39)
+		(uuid "a8789b7d-9a09-474a-8a2a-6153afff88c1")
+	)
+	(no_connect
+		(at 193.76 115.57)
+		(uuid "a6b3f2c7-826e-42d1-b267-95da772f3399")
+	)
+	(no_connect
+		(at 78.74 64.77)
+		(uuid "3eb6d817-7fdb-485c-9d34-06b6ccf4daa5")
+	)
+	(no_connect
+		(at 193.76 107.95)
+		(uuid "a5dd556d-45b6-4a1d-8251-148555cbb7de")
+	)
+	(no_connect
+		(at 78.74 62.23)
+		(uuid "b3dbd9a3-41be-44fe-8770-98f9587a1f24")
+	)
+	(no_connect
+		(at 193.76 105.41)
+		(uuid "471a0577-2f96-4cd6-bece-b96582056d2c")
+	)
+	(no_connect
+		(at 78.74 59.69)
+		(uuid "70337628-75e7-4e23-b30b-05a9e205c640")
+	)
+	(no_connect
+		(at 193.76 102.87)
+		(uuid "563b71c6-d7a6-43b6-bd86-829377e88b35")
+	)
+	(no_connect
+		(at 78.74 57.15)
+		(uuid "c315cd67-9e88-402f-a449-c3e40c2b775f")
+	)
+	(no_connect
+		(at 193.76 100.33)
+		(uuid "8f7198c2-20d6-48b4-95ab-7536a16109fa")
+	)
+	(no_connect
+		(at 78.74 54.61)
+		(uuid "fb071295-4a8f-4167-b95d-ae7319aab4f6")
+	)
+	(no_connect
+		(at 193.76 97.79)
+		(uuid "48fe8192-ccab-484c-9325-08cb61215ff4")
 	)
 	(sheet_instances
 		(path "/"
