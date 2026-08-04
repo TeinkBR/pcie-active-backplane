@@ -1,6 +1,6 @@
 # MatriQ PCIe Active Backplane (Universal ×16)
 
-Dual-slot **Mode B** powered PCIe backplane SKU with **Gen3×16** interconnect intent, ADT-style schematic language, and isolated aux 12 V feed.
+Dual-slot **Mode B** powered PCIe backplane SKU with **Gen3×16** interconnect intent, and isolated aux 12 V feed.
 
 ## Identity
 
