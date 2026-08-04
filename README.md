@@ -41,15 +41,18 @@ Lane map uses **Tx↔Rx crossover** between J2 and J3. Roles are **not** strap-s
 
 ## Residuals (read before fab)
 
-1. **HS `tracks_crossing` on lanes 0–15** — cleared (uncrossed B.Cu TX jogs). DRC **shorting_items = 0**. Five residual `tracks_crossing` remain on **power** nets only (`VIN_*` / `AUX_*` / `SLOT_RC_3V3`) — not HS. Not an SI/lab qualification.  
-2. **Standalone sheet ERC noise** — hierarchical ERC is **0**; opening child sheets alone still reports pin/label noise out of hierarchy context.  
-3. **No SI/lab PASS claims** — Gen3×16 is design intent only. Length/skew: `viz/reports/lane_length_skew.md`.
+1. **HS `tracks_crossing` on lanes 0–15** — **cleared** (uncrossed B.Cu TX jogs). DRC **shorting_items = 0**. Five residual `tracks_crossing` remain on **power** nets only (`VIN_*` / `AUX_*` / `SLOT_RC_3V3` / buck FB) — **waived**, not HS.  
+2. **Silk** — `silk_over_copper` **0** on publish legends; Dwgs debug markers stripped. Off-board H1/J1/J2/J3 `pcb_visual_qa` WARN **waived** (CEM/edge FP). See `viz/reports/pcb_silk_phase2.md`.  
+3. **Standalone sheet ERC noise** — hierarchical ERC is **0**; opening child sheets alone still reports pin/label noise out of hierarchy context.  
+4. **Cosmetic scores (customer sheets)** — sheet 10 **97**, sheet 20 **100**; both `sch_visual_qa` PASS. Archival flat mega-sheet WARN is out of scope.  
+5. **No SI/lab PASS claims** — Gen3×16 is design intent only. Length/skew: `viz/reports/lane_length_skew.md`. Full `project_quality_gate` PASS is **not** claimed — see `viz/reports/visual_excellence_phase3.md`.
 
 ## Closed vs prior publish
 
 - Lanes **8–15 copper** J2↔J3 routed (matched 0–7 length ≈12.44 mm)
 - Aux **12 V PCB path** J4→F2→D3→U6→`VIN_12V` copper complete
 - Hierarchical ERC driven to **0**
+- Visual excellence Phase 2–3: sheet cosmetics, silk hygiene, export QA PASS, stackup/IO note in `viz/reports/stackup.md`
 
 ## Non-goals
 

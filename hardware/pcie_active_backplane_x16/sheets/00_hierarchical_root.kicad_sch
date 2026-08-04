@@ -7,7 +7,7 @@
 	(title_block
 		(title "00 — SYSTEM OVERVIEW · Universal PCIe x16 Backplane")
 		(date "2026-08-04")
-		(rev "2.1-teinkbr-x16")
+		(rev "2.2-visual")
 		(company "TeinkBR")
 		(comment 1 "Brochure bar + CPR/SFF Level A power-story callouts on sheet 10 (2026-07-31)")
 		(comment 2 "Customer PDF SoT: hierarchical sheets/* ; exclude flat archival")

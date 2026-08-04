@@ -16507,13 +16507,13 @@
 		(uuid "2335eadd-fc9c-4e3b-9918-d4ac8ff539aa")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1 1)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "J2 RC"
-		(at 20 36 0)
+		(at 15 40 0)
 		(layer "F.SilkS")
 		(uuid "4bce79c8-1797-4285-ba74-8469acd720be")
 		(effects
@@ -16529,8 +16529,8 @@
 		(uuid "74c66861-5ce5-4f8b-8acc-ebfa8e43e14d")
 		(effects
 			(font
-				(size 0.9 0.9)
-				(thickness 0.12)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -16540,7 +16540,7 @@
 		(uuid "c2289004-afe0-4e74-abb5-ee84e969ce68")
 		(effects
 			(font
-				(size 0.9 0.9)
+				(size 1 1)
 				(thickness 0.15)
 			)
 		)
@@ -16556,7 +16556,7 @@
 			)
 		)
 	)
-	(gr_text "[P61] TeinkBR dual-slot FPGA RC↔EP backplane — Dwgs mechanical annotations"
+	(gr_text "TeinkBR dual-slot FPGA RC↔EP backplane — Dwgs mechanical annotations"
 		(at 10 150 0)
 		(layer "Dwgs.User")
 		(uuid "05248be2-4aa7-4efe-bc49-9a9956b68b18")
@@ -16567,7 +16567,7 @@
 			)
 		)
 	)
-	(gr_text "[P61] J2 RC keepout — no tall parts in slot mouth"
+	(gr_text "J2 RC keepout — no tall parts in slot mouth"
 		(at 21 11.5 0)
 		(layer "Dwgs.User")
 		(uuid "060deee5-0ed0-4489-acb8-3859d5abf7bb")
@@ -16578,7 +16578,7 @@
 			)
 		)
 	)
-	(gr_text "[P61] J3 EP keepout — no tall parts in slot mouth"
+	(gr_text "J3 EP keepout — no tall parts in slot mouth"
 		(at 31 13 0)
 		(layer "Dwgs.User")
 		(uuid "0ca38e0a-47ea-4c44-8fe3-1dd9372f0066")
@@ -16589,7 +16589,7 @@
 			)
 		)
 	)
-	(gr_text "[P61] H2 M3 clear"
+	(gr_text "H2 M3 clear"
 		(at 201.03 3.48 0)
 		(layer "Dwgs.User")
 		(uuid "19ac7116-0c4e-48de-9abc-161b72af799b")
@@ -16600,7 +16600,7 @@
 			)
 		)
 	)
-	(gr_text "[P61] INSERT (RC)"
+	(gr_text "INSERT (RC)"
 		(at 18.5 16 0)
 		(layer "Dwgs.User")
 		(uuid "322994a2-f943-4e9c-978c-0a22e4a69dec")
@@ -16611,7 +16611,7 @@
 			)
 		)
 	)
-	(gr_text "[P61] H1 M3 clear"
+	(gr_text "H1 M3 clear"
 		(at 3.5 0.8 0)
 		(layer "Dwgs.User")
 		(uuid "68e9c1f8-0bfb-4876-8831-0e3056cbfc41")
@@ -16622,7 +16622,7 @@
 			)
 		)
 	)
-	(gr_text "[P61] H3 M3 clear"
+	(gr_text "H3 M3 clear"
 		(at 201.03 156.53 0)
 		(layer "Dwgs.User")
 		(uuid "8e66b80b-61d4-45e9-b96a-88dd2fa0d146")
@@ -16633,7 +16633,7 @@
 			)
 		)
 	)
-	(gr_text "[P61] INSERT (EP)"
+	(gr_text "INSERT (EP)"
 		(at 36 16 0)
 		(layer "Dwgs.User")
 		(uuid "d1557e7e-6071-470a-b208-326e2ce4e856")
@@ -16644,18 +16644,7 @@
 			)
 		)
 	)
-	(gr_text "TEINKBR_DWGS_APPLIED"
-		(at 10 155 0)
-		(layer "Dwgs.User")
-		(uuid "f8dd9142-53c6-4de9-a1d7-7cb391da8c55")
-		(effects
-			(font
-				(size 0.7 0.7)
-				(thickness 0.1)
-			)
-		)
-	)
-	(gr_text "[P61] H4 M3 clear"
+	(gr_text "H4 M3 clear"
 		(at 7.98 156.53 0)
 		(layer "Dwgs.User")
 		(uuid "fdd33b6c-873b-47b6-9582-26e516536edf")
@@ -16666,7 +16655,7 @@
 			)
 		)
 	)
-	(gr_text "[P61] Retention: seat CEM cards fully; use chassis/bracket retention — dual-slot RC↔EP Mode B (not eGPU)"
+	(gr_text "Retention: seat CEM cards fully; use chassis/bracket retention — dual-slot RC↔EP Mode B (not eGPU)"
 		(at 45 13 0)
 		(layer "Cmts.User")
 		(uuid "4c959a90-3417-4270-b68b-43871fe83e8c")
@@ -16677,7 +16666,7 @@
 			)
 		)
 	)
-	(gr_text "[P61] Mating-card height (CEM checklist): component-side max ~14.48 mm; solder-side max ~2.67 mm — VERIFY vs CEM 5.1"
+	(gr_text "Mating-card height (CEM checklist): component-side max ~14.48 mm; solder-side max ~2.67 mm — VERIFY vs CEM 5.1"
 		(at 45 8 0)
 		(layer "Cmts.User")
 		(uuid "cd826edc-430f-43f8-8b62-6a6bab06693c")
@@ -16688,7 +16677,7 @@
 			)
 		)
 	)
-	(gr_text "[P61] Backplane: keep local parts clear of inserted-card envelope above slots"
+	(gr_text "Backplane: keep local parts clear of inserted-card envelope above slots"
 		(at 45 10.5 0)
 		(layer "Cmts.User")
 		(uuid "ecb09829-7df0-4f30-897f-11250121ae21")

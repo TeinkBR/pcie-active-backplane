@@ -1,1 +1,1 @@
-012214f70e36b51ad0f14f774fbed09f2c8fa90af5cc407a2272554c198d0c2c  pcie_active_backplane_x16.zip
+aa7c9170d96c60984034a27f9df9ae9b89b8e0a64f46e6535ff2e9d07b761e8d  pcie_active_backplane_x16_cam.zip

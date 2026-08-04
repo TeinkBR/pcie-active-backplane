@@ -1,5 +1,5 @@
 ---
-description: Hard gate for schematic PNG/PDF export — reject blank, out-of-page, brand-leak, or unreadable renders
+description: Hard gate for schematic PNG/PDF export — reject blank, out-of-page, brand-leak, or unreadable renders; require MCP cosmetic/visual loops before publish
 globs:
   - "**/viz/**"
   - "**/gallery/**"
@@ -19,15 +19,20 @@ Before publishing any schematic PNG or PDF for the TeinkBR PCIe Active Backplane
 4. **Stacked overlaps** — unreadable piled text on pin rows or title block.  
 5. **Wrong SoT** — flat archival mega-sheet used as customer deliverable.  
 6. **Brand leak** — OCR or filename banners contain MatriQ, ADT, R33*, FireBird, AXKU15 (or legacy third-party product strings) on public renders.  
-7. **Empty Gerber-path previews** — board preview claimed from empty or missing Gerber export path.
+7. **Empty Gerber-path previews** — board preview claimed from empty or missing Gerber export path.  
+8. **MCP visual loop skipped** — publish attempted with CLI/Python brand-bbox QA only; missing `sch_cosmetic_score` / `sch_visual_qa` (and `pcb_visual_qa` for board silk) evidence for touched sheets.
 
 ## Pass requires
 
 - Non-empty content bbox inside frame with ≥5 mm margin  
-- Title block readable: TeinkBR · PCIe Active Backplane · sheet · rev  
-- Hierarchical ERC checked on customer root before export (shorts = 0 after commissioned edits)  
+- Title block readable: TeinkBR · PCIe Active Backplane · sheet · rev (= root history top)  
+- Hierarchical ERC checked on customer root before export (**0 errors** after commissioned edits) — SCH-11  
+- MCP `sch_cosmetic_score` ≥ **80** (stretch 85) **or** documented `no_change` residuals — SCH-02/03  
+- MCP `sch_visual_qa` PASS or waived findings with cite — SCH-04/05  
+- For PCB silk publishes: MCP `pcb_visual_qa` evidence — PCB-01/04/05  
 - File written under `viz/` (or agreed gallery) with SHA recorded  
-- Brand-ban grep clean on visible titles/banners
+- Brand-ban grep clean on visible titles/banners — SCH-10 / PCB-11  
+- No incomplete MU CEM swap; no hollow U1–U4 reading-map sidebar; RC-perspective Tx/Rx note present on interconnect
 
 ## Board previews
 
@@ -35,4 +40,10 @@ Board images must be **KiCad-authoritative** (PCB SVG/PNG or validated layer ren
 
 ## Copper commission gate
 
-When copper/sch edits were commissioned: also require DRC `shorting_items = 0` and a lanes 0–15 length/skew report path before CAM publish.
+When copper/sch edits were commissioned: also require DRC `shorting_items = 0` and a lanes 0–15 length/skew report path before CAM publish. Full `project_quality_gate` PASS is not required this round — document residuals (power crossings, annular noise).
+
+## Related
+
+- `docs/research/VISUAL_EXCELLENCE_SOURCES.md`
+- `docs/SCHEMATIC_DRAWING_CONSTRAINTS.md`
+- Skill `pcie-backplane-schematic-drawing`

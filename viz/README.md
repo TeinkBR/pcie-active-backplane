@@ -7,6 +7,8 @@
 1. Schematics: [`pdf/per_sheet/`](pdf/per_sheet/) especially `20_pcie_interconnect.pdf`
 2. PNG gallery: [`img/`](img/) — `sch_*.png`, KiCad board previews (`pcb_top.png`, `pcb_bottom.png`, silk)
 3. Integrity: [`SHA256SUMS`](SHA256SUMS)
+4. Stackup + short IO map: [`reports/stackup.md`](reports/stackup.md)
+5. Phase 3 publish gate: [`reports/visual_excellence_phase3.md`](reports/visual_excellence_phase3.md)
 
 ## Board previews
 
