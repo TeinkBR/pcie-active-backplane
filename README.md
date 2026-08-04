@@ -19,6 +19,7 @@ Hardware and FPGA engineers who need a powered dual-CEM fixture to:
 | KiCad 9 project (hierarchical sheets + 4-layer PCB) | `hardware/pcie_active_backplane_x16/` |
 | JLCPCB-oriented Gerbers + drill | `gerbers/` |
 | Schematic / board visualization | `viz/` |
+| GitHub gallery mirror of `viz/` | `gallery/` |
 | Usage, architecture, bring-up, power | `docs/` |
 | Agent drawing skills / export QA | `agent/` |
 
@@ -29,6 +30,7 @@ Hardware and FPGA engineers who need a powered dual-CEM fixture to:
 3. Lab sequence: [`docs/BRINGUP.md`](docs/BRINGUP.md)  
 4. Open CAD: `hardware/pcie_active_backplane_x16/` (SoT PCB `*_4layer.kicad_pcb`)  
 5. Previews: [`viz/README.md`](viz/README.md) — KiCad-authoritative board + sheet renders  
+6. GitHub browse mirror: [`gallery/`](gallery/) — synced from `viz/` (`img/`, `pdf/`, `pdf/per_sheet/`)
 
 ## Roles (fixed silk)
 

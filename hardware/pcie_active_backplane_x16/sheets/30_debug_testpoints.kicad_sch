@@ -915,23 +915,25 @@
 	)
 	(text "Bring-up probes — PERST, REFCLK, slot rails"
 		(exclude_from_sim no)
-		(at 15 45 0.0000)
+		(at 12.7 45.72 0)
 		(effects
 			(font
 				(size 1.1 1.1)
 				(italic yes)
 			)
+			(justify left)
 		)
 		(uuid "e43689c9-86d1-4675-829e-37698174c1d1")
 	)
 	(text "DEBUG TEST POINTS"
 		(exclude_from_sim no)
-		(at 15 12 0.0000)
+		(at 12.7 10.16 0)
 		(effects
 			(font
 				(size 1.8 1.8)
 				(bold yes)
 			)
+			(justify left)
 		)
 		(uuid "367d75e0-8eca-43c0-bd8f-5076d38e289d")
 	)

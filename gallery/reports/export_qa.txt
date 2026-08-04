@@ -1,0 +1,59 @@
+# export QA (content-bbox vs paper inset + PDF MediaBox paper match)
+# margin=5mm  sheets=/Users/jingyili/Downloads/Cursor/matriq-pcie-active-backplane/hardware/pcie_active_backplane_x16/sheets
+# complements MCP design_review_loop / visual_excellence_loop (does not replace sch_visual_qa / run_erc / sch_cosmetic_score)
+OK 00_hierarchical_root.svg content-bbox [10.000,10.000,287.002,201.379] inside A4 inset 5mm viewBox=297.0022x210.0072 size=621169
+OK viz/pdf/00_hierarchical_root.pdf p0 MediaBox=297.00x210.01mm matches sch paper A4 size=106019
+OK viz/pdf/per_sheet/00_hierarchical_root.pdf p0 MediaBox=297.00x210.01mm matches sch paper A4 size=106019
+OK 10_power_entry.svg content-bbox [10.000,10.000,410.758,287.002] inside A3 inset 5mm viewBox=419.9890x297.0022 size=763909
+OK viz/pdf/10_power_entry.pdf p0 MediaBox=419.99x297.00mm matches sch paper A3 size=154140
+OK viz/pdf/per_sheet/10_power_entry.pdf p0 MediaBox=419.99x297.00mm matches sch paper A3 size=154140
+OK 20_pcie_interconnect.svg content-bbox [10.000,6.350,409.989,287.002] inside A3 inset 5mm viewBox=419.9890x297.0022 size=1953441
+OK viz/pdf/20_pcie_interconnect.pdf p0 MediaBox=419.99x297.00mm matches sch paper A3 size=386562
+OK viz/pdf/per_sheet/20_pcie_interconnect.pdf p0 MediaBox=419.99x297.00mm matches sch paper A3 size=386562
+OK 25_refclk_hcsl.svg content-bbox [10.000,8.924,287.771,200.007] inside A4 inset 5mm viewBox=297.0022x210.0072 size=391287
+OK viz/pdf/25_refclk_hcsl.pdf p0 MediaBox=297.00x210.01mm matches sch paper A4 size=70370
+OK viz/pdf/per_sheet/25_refclk_hcsl.pdf p0 MediaBox=297.00x210.01mm matches sch paper A4 size=70370
+OK 30_debug_testpoints.svg content-bbox [10.000,8.924,287.771,200.007] inside A4 inset 5mm viewBox=297.0022x210.0072 size=250588
+OK viz/pdf/30_debug_testpoints.pdf p0 MediaBox=297.00x210.01mm matches sch paper A4 size=56017
+OK viz/pdf/per_sheet/30_debug_testpoints.pdf p0 MediaBox=297.00x210.01mm matches sch paper A4 size=56017
+OK 41_fmc_expansion.svg content-bbox [10.000,10.000,287.771,200.007] inside A4 inset 5mm viewBox=297.0022x210.0072 size=299598
+OK viz/pdf/41_fmc_expansion.pdf p0 MediaBox=297.00x210.01mm matches sch paper A4 size=52868
+OK viz/pdf/per_sheet/41_fmc_expansion.pdf p0 MediaBox=297.00x210.01mm matches sch paper A4 size=52868
+OK render 00_hierarchical_root.png size=108977
+OK render 10_power_entry.png size=167718
+OK render 20_pcie_interconnect.png size=403989
+OK render 25_refclk_hcsl.png size=76343
+OK render 30_debug_testpoints.png size=67032
+OK render 41_fmc_expansion.png size=71087
+OK render pcb_b_cu.png size=51071
+OK render pcb_bottom.png size=55373
+OK render pcb_f_cu.png size=195288
+OK render pcb_silk_top.png size=60407
+OK render pcb_top.png size=250248
+OK render sch_00_root.png size=108977
+OK render sch_10_power.png size=167718
+OK render sch_20_pcie.png size=403989
+OK render sch_25_refclk.png size=76343
+OK render sch_30_debug.png size=67032
+OK render sch_41_fmc.png size=71087
+OK render 00_hierarchical_root.pdf size=106019
+OK render 10_power_entry.pdf size=154140
+OK render 20_pcie_interconnect.pdf size=386562
+OK render 25_refclk_hcsl.pdf size=70370
+OK render 30_debug_testpoints.pdf size=56017
+OK render 41_fmc_expansion.pdf size=52868
+OK customer_sheets.pdf multipage mixed papers=['A4', 'A3', 'A3', 'A4', 'A4', 'A4'] size=823486
+OK hierarchical_full.pdf multipage mixed papers=['A4', 'A3', 'A3', 'A4', 'A4', 'A4'] size=823486
+OK 00_hierarchical_root-Debug TPs.svg size=65574 (stub/non-primary)
+OK 00_hierarchical_root-FMC FUTURE STUB (not in fab).svg size=68329 (stub/non-primary)
+OK 00_hierarchical_root-PCIe Interconnect.svg size=67368 (stub/non-primary)
+OK 00_hierarchical_root-Power Entry.svg size=60526 (stub/non-primary)
+OK 00_hierarchical_root-REFCLK HCSL.svg size=60318 (stub/non-primary)
+OK board_B_Cu.svg size=57438 viewBox=225.0186x164.7698
+OK board_Edge_Cuts.svg size=3329 viewBox=225.0186x164.7698
+OK board_F_Cu.svg size=187756 viewBox=225.0186x164.7698
+OK board_F_Silkscreen.svg size=89322 viewBox=225.0186x164.7698
+OK pcb_bottom.svg size=88919 viewBox=225.0186x164.7698
+OK pcb_silk_top.svg size=90316 viewBox=225.0186x164.7698
+OK pcb_top.svg size=430132 viewBox=225.0186x164.7698
+EXPORT_QA PASS

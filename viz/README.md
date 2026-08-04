@@ -1,14 +1,17 @@
 # Visualization — TeinkBR PCIe Active Backplane
 
-**CAD SoT:** `hardware/pcie_active_backplane_x16/` — hierarchical `sheets/*` + `*_4layer.kicad_pcb`
+**CAD SoT:** `hardware/pcie_active_backplane_x16/` — hierarchical `sheets/*` + `*_4layer.kicad_pcb`  
+**GitHub mirror:** [`gallery/`](../gallery/) is a full synced customer copy of these renders for browse URLs.
 
 ## How to view
 
-1. Schematics: [`pdf/per_sheet/`](pdf/per_sheet/) especially `20_pcie_interconnect.pdf`
-2. PNG gallery: [`img/`](img/) — `sch_*.png`, KiCad board previews (`pcb_top.png`, `pcb_bottom.png`, silk)
-3. Integrity: [`SHA256SUMS`](SHA256SUMS)
-4. Stackup + short IO map: [`reports/stackup.md`](reports/stackup.md)
-5. Phase 3 publish gate: [`reports/visual_excellence_phase3.md`](reports/visual_excellence_phase3.md)
+1. Schematics: [`pdf/per_sheet/`](pdf/per_sheet/) especially `20_pcie_interconnect.pdf` (A3); root/refclk/debug/FMC are A4
+2. Multipage: [`pdf/customer_sheets.pdf`](pdf/customer_sheets.pdf) / [`pdf/hierarchical_full.pdf`](pdf/hierarchical_full.pdf) — **mixed A4+A3** rebuilt from `per_sheet/` (not silent A4-of-A3)
+3. PNG gallery: [`img/`](img/) — `sch_*.png`, KiCad board previews (`pcb_top.png`, `pcb_bottom.png`, silk)
+4. Integrity: [`SHA256SUMS`](SHA256SUMS)
+5. Export QA: [`reports/export_qa.txt`](reports/export_qa.txt) — content-bbox + MediaBox gate
+6. Stackup + short IO map: [`reports/stackup.md`](reports/stackup.md)
+7. Phase 3 publish gate: [`reports/visual_excellence_phase3.md`](reports/visual_excellence_phase3.md)
 
 ## Board previews
 

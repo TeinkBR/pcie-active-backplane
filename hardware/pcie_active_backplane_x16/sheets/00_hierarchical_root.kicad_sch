@@ -17,56 +17,61 @@
 	(lib_symbols)
 	(text "J2 RC ←PCIe Gen3 ×16→ J3 EP — sheet 20"
 		(exclude_from_sim no)
-		(at 160 118 0.0000)
+		(at 160 98 0.0000)
 		(effects
 			(font
 				(size 1 1)
 				(italic yes)
 			)
+			(justify left)
 		)
 		(uuid "ddc2342b-5198-4e9f-819b-ee2e674792e2")
 	)
 	(text "Customer PDF SoT = hierarchical sheets · flat .kicad_sch = netlist/fab archival only (not customer PDF)"
 		(exclude_from_sim no)
-		(at 15 118 0.0000)
+		(at 15 98 0.0000)
 		(effects
 			(font
 				(size 1 1)
 				(italic yes)
 			)
+			(justify left)
 		)
 		(uuid "baeb4d2a-5bf1-4021-99d6-3bd5c44978c1")
 	)
 	(text "Rev 1.5-industrial-audit  2026-07-29  ERC-clean hier baseline · block boxes · TP in-bounds"
 		(exclude_from_sim no)
-		(at 15 251 0.0000)
+		(at 15 195 0.0000)
 		(effects
 			(font
 				(size 0.8 0.8)
 				(italic yes)
 			)
+			(justify left)
 		)
 		(uuid "784374b3-4be6-4429-832c-9b0ad82e89cf")
 	)
 	(text "Rev 1.4-schematic-polish  2026-07-27  Hierarchical sheets · functional partition"
 		(exclude_from_sim no)
-		(at 15 256 0.0000)
+		(at 15 198 0.0000)
 		(effects
 			(font
 				(size 0.8 0.8)
 				(italic yes)
 			)
+			(justify left)
 		)
 		(uuid "08dc5436-e710-4c79-8d07-67011bacc9bf")
 	)
 	(text "Symbol standard: IEEE 315 / IEC 60617 approx · Diff: 85 Ω PCIe / 100 Ω REFCLK"
 		(exclude_from_sim no)
-		(at 15 261 0.0000)
+		(at 15 201 0.0000)
 		(effects
 			(font
 				(size 0.8 0.8)
 				(italic yes)
 			)
+			(justify left)
 		)
 		(uuid "caf7b0b5-df23-460b-9090-2fd3cf4f826e")
 	)
@@ -78,59 +83,65 @@
 				(size 1.6 1.6)
 				(bold yes)
 			)
+			(justify left)
 		)
 		(uuid "b6bad012-36e3-49cc-b297-05d16b3d4be5")
 	)
 	(text "REVISION HISTORY"
 		(exclude_from_sim no)
-		(at 15 240 0.0000)
+		(at 15 186 0.0000)
 		(effects
 			(font
 				(size 1.2 1.2)
 				(bold yes)
 			)
+			(justify left)
 		)
 		(uuid "2b0fdab4-2c69-47f0-86cb-1c9ee35568f8")
 	)
 	(text "Rev 1.6-overnight-m3  2026-07-30  Sheet30 sexp repair · dual-SoT policy · hier-pin blocker documented"
 		(exclude_from_sim no)
-		(at 15 241 0.0000)
+		(at 15 189 0.0000)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.8 0.8)
 			)
+			(justify left)
 		)
 		(uuid "a92aefe5-7f5b-4e96-8fb3-0c86c68d1352")
 	)
 	(text "Rev 1.6-industrial  2026-07-30  Presentation sync · title unify · text dedupe · FMC box clear"
 		(exclude_from_sim no)
-		(at 15 246 0.0000)
+		(at 15 192 0.0000)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.8 0.8)
 			)
+			(justify left)
 		)
 		(uuid "99d068a2-5f61-49db-8440-fdf81e0f11d4")
 	)
 	(text "Rev 1.9-brochure+cprA  2026-07-31  Sheet10 L→R / EN lesson / quality-brick callouts — no netlist"
 		(exclude_from_sim no)
-		(at 15 236 0.0000)
+		(at 15 183 0.0000)
 		(effects
 			(font
 				(size 0.8 0.8)
 				(italic yes)
 			)
+			(justify left)
 		)
 		(uuid "a1c0d010-7b2e-4f01-9c3a-00cprlevela0001")
 	)
 	(text "Mode B power: one brick → dual CEM slots (RC ↔ EP) — sheet 10"
 		(exclude_from_sim no)
-		(at 160 123 0.0000)
+		(at 160 103 0.0000)
 		(effects
 			(font
 				(size 0.9 0.9)
 				(italic yes)
 			)
+			(justify left)
 		)
 		(uuid "a1c0d011-7b2e-4f01-9c3a-00cprlevela0002")
 	)
@@ -219,7 +230,7 @@
 		)
 	)
 	(sheet
-		(at 25 120)
+		(at 25 100)
 		(size 100 70)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -235,7 +246,7 @@
 		)
 		(uuid "ad1a566f-835a-4cd6-93d5-e8f789c59d38")
 		(property "Sheetname" "Debug TPs"
-			(at 25 119.2884 0)
+			(at 25 99.2884 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -244,7 +255,7 @@
 			)
 		)
 		(property "Sheetfile" "sheets/30_debug_testpoints.kicad_sch"
-			(at 25 190.5846 0)
+			(at 25 170.5846 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -261,7 +272,7 @@
 		)
 	)
 	(sheet
-		(at 130 120)
+		(at 130 100)
 		(size 100 55)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -277,7 +288,7 @@
 		)
 		(uuid "0394b2e5-935d-4ec4-a3e5-9b5c24d61535")
 		(property "Sheetname" "REFCLK HCSL"
-			(at 130 119.2884 0)
+			(at 130 99.2884 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -286,7 +297,7 @@
 			)
 		)
 		(property "Sheetfile" "sheets/25_refclk_hcsl.kicad_sch"
-			(at 130 175.5846 0)
+			(at 130 155.5846 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -303,7 +314,7 @@
 		)
 	)
 	(sheet
-		(at 135 178)
+		(at 135 158)
 		(size 55 22)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -319,7 +330,7 @@
 		)
 		(uuid "26982b2c-633c-4ef0-945f-097429f2b093")
 		(property "Sheetname" "FMC FUTURE STUB (not in fab)"
-			(at 135 177.2884 0)
+			(at 135 157.2884 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -328,7 +339,7 @@
 			)
 		)
 		(property "Sheetfile" "sheets/41_fmc_expansion.kicad_sch"
-			(at 135 200.5846 0)
+			(at 135 180.5846 0)
 			(effects
 				(font
 					(size 1.27 1.27)

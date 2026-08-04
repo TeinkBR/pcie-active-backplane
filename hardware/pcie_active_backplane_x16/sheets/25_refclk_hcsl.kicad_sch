@@ -1279,11 +1279,12 @@
 	)
 	(text "PHASE6_HCSL_REFCLK: Y1 SiT9365 100MHz HCSL drives PCIE_REFCLK_P/N via R20/R21=0R (populate-by-default for enum-capable GO). DNP R20/R21 only if external host/ALINX REFCLK drives bus."
 		(exclude_from_sim no)
-		(at 12.7 12.7 0.0000)
+		(at 12.7 12.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify left)
 		)
 		(uuid "26a9a8e9-e4b7-48db-b441-4840707ecf20")
 	)
@@ -1300,12 +1301,13 @@
 	)
 	(text "HCSL REFCLK 100 MHz"
 		(exclude_from_sim no)
-		(at 15 12 0.0000)
+		(at 12.7 10.16 0)
 		(effects
 			(font
 				(size 1.8 1.8)
 				(bold yes)
 			)
+			(justify left)
 		)
 		(uuid "11d124cd-3fa2-4cb4-bb6d-f30ee6b61774")
 	)

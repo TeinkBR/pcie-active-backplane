@@ -1,5 +1,5 @@
 ---
-description: Hard gate for schematic PNG/PDF export — reject blank, out-of-page, brand-leak, or unreadable renders; require MCP cosmetic/visual loops before publish
+description: Hard gate for schematic PNG/PDF export — reject blank, out-of-page (content-bbox), wrong MediaBox paper, brand-leak, or unreadable renders; require MCP cosmetic/visual loops before publish
 globs:
   - "**/viz/**"
   - "**/gallery/**"
@@ -11,27 +11,56 @@ alwaysApply: false
 
 Before publishing any schematic PNG or PDF for the TeinkBR PCIe Active Backplane:
 
+## Machine gate (required)
+
+Run the Python adjunct and require `EXPORT_QA PASS` in `viz/reports/export_qa.txt`:
+
+```bash
+python3 viz/reports/run_export_qa.py
+```
+
+This gate **must** check (viewBox-alone is **not** sufficient — it false-PASS when ink clips past the page):
+
+1. **SVG content-bbox** — union bbox of drawn geometry (paths/rects/text/circles) must lie inside the sheet paper inset by **≥5 mm**. Any overflow → **FAIL**.
+2. **PDF MediaBox paper** — each customer per-sheet PDF MediaBox must match that sheet’s KiCad `(paper …)` (A4/A3 mm). Catches stale **A4-of-A3** gallery/viz plots.
+3. **Non-empty** — SVG/PDF/PNG below tiny size threshold → **FAIL**.
+4. **Brand ban** — MatriQ, ADT, R33*, FireBird, AXKU15 (and legacy third-party product strings) → **FAIL**.
+
+Script: [`viz/reports/run_export_qa.py`](../../viz/reports/run_export_qa.py) (publish tree). Phase 3 re-runs after regen until PASS.
+
+## Complements MCP loops (does not replace)
+
+| Layer | What it catches | Tools / artifact |
+|-------|-----------------|------------------|
+| **CAD geometry / readability** | Overlaps, off-sheet symbols/labels, title-block gaps, cosmetic score | `/kicad-mcp-pro/design_review_loop`, `/kicad-mcp-pro/visual_excellence_loop` → `kicad_set_project` (absolute paths), `run_erc` (hier **0**), `sch_visual_qa`, `sch_cosmetic_score` ≥80, `pcb_visual_qa` for silk |
+| **Exported ink vs paper** | Stroked title-block / text that still clips in SVG/PDF even when S-expr QA is clean; wrong plot paper | `run_export_qa.py` → `viz/reports/export_qa.txt` |
+
+Publish requires **both**: MCP visual/ERC evidence **and** `EXPORT_QA PASS`. Export QA is a post-`kicad-cli` adjunct, not a substitute for `sch_visual_qa` / `run_erc`.
+
 ## Reject if
 
-1. **Blank / near-blank** — content bounding box area < 5% of page, or mostly white with no symbols.  
-2. **Out of page** — any symbol, wire, or net label bbox extends outside the drawing frame / page.  
-3. **Hollow hierarchy** — root export shows empty sheet boxes without drilling to children when children were intended.  
-4. **Stacked overlaps** — unreadable piled text on pin rows or title block.  
-5. **Wrong SoT** — flat archival mega-sheet used as customer deliverable.  
-6. **Brand leak** — OCR or filename banners contain MatriQ, ADT, R33*, FireBird, AXKU15 (or legacy third-party product strings) on public renders.  
-7. **Empty Gerber-path previews** — board preview claimed from empty or missing Gerber export path.  
-8. **MCP visual loop skipped** — publish attempted with CLI/Python brand-bbox QA only; missing `sch_cosmetic_score` / `sch_visual_qa` (and `pcb_visual_qa` for board silk) evidence for touched sheets.
+1. **Blank / near-blank** — content bounding box area < 5% of page, or mostly white with no symbols.
+2. **Out of page (content-bbox)** — any drawn geometry outside paper − 5 mm margin (not merely viewBox ≠ paper).
+3. **Wrong PDF paper** — MediaBox paper ≠ sheet `(paper …)`.
+4. **Hollow hierarchy** — root export shows empty sheet boxes without drilling to children when children were intended.
+5. **Stacked overlaps** — unreadable piled text on pin rows or title block.
+6. **Wrong SoT** — flat archival mega-sheet used as customer deliverable.
+7. **Brand leak** — OCR or filename banners contain MatriQ, ADT, R33*, FireBird, AXKU15 (or legacy third-party product strings) on public renders.
+8. **Empty Gerber-path previews** — board preview claimed from empty or missing Gerber export path.
+9. **MCP visual loop skipped** — publish attempted with CLI/Python brand-bbox QA only; missing `sch_cosmetic_score` / `sch_visual_qa` (and `pcb_visual_qa` for board silk) evidence for touched sheets.
 
 ## Pass requires
 
-- Non-empty content bbox inside frame with ≥5 mm margin  
-- Title block readable: TeinkBR · PCIe Active Backplane · sheet · rev (= root history top)  
-- Hierarchical ERC checked on customer root before export (**0 errors** after commissioned edits) — SCH-11  
-- MCP `sch_cosmetic_score` ≥ **80** (stretch 85) **or** documented `no_change` residuals — SCH-02/03  
-- MCP `sch_visual_qa` PASS or waived findings with cite — SCH-04/05  
-- For PCB silk publishes: MCP `pcb_visual_qa` evidence — PCB-01/04/05  
-- File written under `viz/` (or agreed gallery) with SHA recorded  
-- Brand-ban grep clean on visible titles/banners — SCH-10 / PCB-11  
+- `python3 viz/reports/run_export_qa.py` → **EXPORT_QA PASS**
+- Non-empty content bbox inside frame with ≥5 mm margin
+- PDF MediaBox matches each customer sheet paper
+- Title block readable: TeinkBR · PCIe Active Backplane · sheet · rev (= root history top)
+- Hierarchical ERC checked on customer root before export (**0 errors** after commissioned edits) — SCH-11
+- MCP `sch_cosmetic_score` ≥ **80** (stretch 85) **or** documented `no_change` residuals — SCH-02/03
+- MCP `sch_visual_qa` PASS or waived findings with cite — SCH-04/05
+- For PCB silk publishes: MCP `pcb_visual_qa` evidence — PCB-01/04/05
+- File written under `viz/` (or agreed gallery) with SHA recorded
+- Brand-ban grep clean on visible titles/banners — SCH-10 / PCB-11
 - No incomplete MU CEM swap; no hollow U1–U4 reading-map sidebar; RC-perspective Tx/Rx note present on interconnect
 
 ## Board previews
@@ -47,3 +76,4 @@ When copper/sch edits were commissioned: also require DRC `shorting_items = 0` a
 - `docs/research/VISUAL_EXCELLENCE_SOURCES.md`
 - `docs/SCHEMATIC_DRAWING_CONSTRAINTS.md`
 - Skill `pcie-backplane-schematic-drawing`
+- `viz/reports/export_qa_phase2_note.md`
