@@ -1,10 +1,6 @@
 # TeinkBR PCIe Active Backplane
 
-<<<<<<< HEAD
-Dual-slot **Mode B** powered PCIe backplane SKU with **Gen3×16** interconnect intent, and isolated aux 12 V feed.
-=======
 Dual-slot **Mode B** powered PCIe backplane with **Gen3×16 interconnect intent**, fixed RC/EP silk roles, and isolated aux 12 V feed.
->>>>>>> b781ea6 (Publish TeinkBR-branded docs, agent pack, and KiCad-validated viz.)
 
 This board is a **lab carrier / fixture**: protected external power, short CEM interconnect, REFCLK/PERST sideband, and probe points. It is **not** a cable riser clone and **not** a certified CEM adapter.
 
@@ -49,24 +45,18 @@ Lane map uses **Tx↔Rx crossover** between J2 and J3. Roles are **not** strap-s
 2. **Standalone sheet ERC noise** — hierarchical ERC is **0**; opening child sheets alone still reports pin/label noise out of hierarchy context.  
 3. **No SI/lab PASS claims** — Gen3×16 is design intent only.
 
-<<<<<<< HEAD
 ## Closed vs prior publish
 
 - Lanes **8–15 copper** J2↔J3 routed (matched 0–7 length ≈12.44 mm)
 - Aux **12 V PCB path** J4→F2→D3→U6→`VIN_12V` copper complete
 - Hierarchical ERC driven to **0**
 
-=======
 ## Non-goals
 
 Cable-riser clone topologies, PCI-SIG CEM certification, Gen4, hot-plug, bidirectional EP↔RC strap fabric.
->>>>>>> b781ea6 (Publish TeinkBR-branded docs, agent pack, and KiCad-validated viz.)
 
 ## For contributors / agents
 
-<<<<<<< HEAD
-Engineering publish from TeinkBR. See `docs/` for audit trail.
-=======
 Schematic and silk drawing constraints live in:
 
 - [`docs/SCHEMATIC_DRAWING_CONSTRAINTS.md`](docs/SCHEMATIC_DRAWING_CONSTRAINTS.md)
@@ -78,4 +68,3 @@ Schematic and silk drawing constraints live in:
 ## License
 
 MIT — see `LICENSE`. Hardware files are for evaluation and bring-up. No PCI-SIG certification, SI PASS, or hot-plug claims.
->>>>>>> b781ea6 (Publish TeinkBR-branded docs, agent pack, and KiCad-validated viz.)
