@@ -32,10 +32,7 @@ Dual-slot **Mode B** powered PCIe backplane SKU with **Gen3×16** interconnect i
 - Aux **12 V PCB path** J4→F2→D3→U6→`VIN_12V` copper complete
 - Hierarchical ERC driven to **0**
 
-## Non-goals
-
-Cable-riser clone (ADT J1–J6), CEM certification, Gen4, hot-plug, bidirectional EP↔RC strap fabric.
 
 ## License / provenance
 
-Engineering publish from MatriQ / TeinkBR Mode B programme. See `docs/` for audit trail.
+Engineering publish from TeinkBR. See `docs/` for audit trail.
