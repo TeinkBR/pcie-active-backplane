@@ -1,0 +1,8 @@
+Phase 5 EasyEDA/JLC visual mirror — univ_x16 (2026-08-04)
+Source Gerbers: docs/phase6_pcb/outputs/univ_x16_cam/gerbers/
+Fab zip pin:    824847af40a6c6a5f3e9d835b1773082d18c73ce9b995d1f2403fbc80d5564d9  ../jlcpcb_univ_x16_cam.zip
+Gerber subset:  reports/easyeda_mirror_gerbers_subset.zip
+Subset SHA256:  808eba48e4266ae4acde666ec7011c26beee71219f741ad5f1460e3ab7da21c1
+Renderer: node v25.2.1; pcb-stackup 4.2.8; ImageMagick; Chrome path optional
+Status: EXECUTED — board Gerber TOP/BOTTOM mirrors
+Policy: mirror adjunct only — NOT electrical SoT

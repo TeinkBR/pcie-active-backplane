@@ -1,0 +1,31 @@
+(kicad_sch
+  (version 20250114)
+  (generator "martriq-kicad-backplane")
+  (generator_version "9.0")
+  (uuid "b0000000-0000-4000-8000-000000000001")
+  (paper "A4")
+  (title_block
+    (title "00 — Top Block Diagram")
+    (date "2026-07-09")
+    (rev "0.1")
+    (comment 1 "Zone A: AXKU15 module fixture")
+    (comment 2 "Zone B: FireBird EP slot")
+    (comment 3 "Power entry → dual protected rails")
+  )
+  (lib_symbols)
+  (text "VIN_12V → [fuse/eFuse/RPP] → SLOT_12V_AXKU15 + SLOT_12V_FIREBIRD"
+    (at 25.4 50.8 0)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "b0000000-0000-4000-8000-000000000002")
+  )
+  (text "AXKU15 (RC) ←PCIe x8→ FireBird (EP) — REFCLK PERST# GND"
+    (at 25.4 63.5 0)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "b0000000-0000-4000-8000-000000000003")
+  )
+  (text "FMC1/FMC2: DEFERRED v1 — see sheet 40 stub"
+    (at 25.4 76.2 0)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid "b0000000-0000-4000-8000-000000000004")
+  )
+)
