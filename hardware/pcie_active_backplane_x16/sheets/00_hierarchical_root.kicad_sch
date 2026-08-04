@@ -7,7 +7,7 @@
 	(title_block
 		(title "00 — SYSTEM OVERVIEW · Universal PCIe x16 Backplane")
 		(date "2026-08-04")
-		(rev "2.0-univ-x16")
+		(rev "2.1-teinkbr-x16")
 		(company "TeinkBR")
 		(comment 1 "Brochure bar + CPR/SFF Level A power-story callouts on sheet 10 (2026-07-31)")
 		(comment 2 "Customer PDF SoT: hierarchical sheets/* ; exclude flat archival")
@@ -15,7 +15,7 @@
 		(comment 4 "Dual-slot RC↔EP Mode B — not GPU eGPU; copper Level B still human-gated")
 	)
 	(lib_symbols)
-	(text "J2 AXKU15 (RC) ←PCIe Gen3 ×8→ J3 FireBird (EP) — sheet 20"
+	(text "J2 RC ←PCIe Gen3 ×16→ J3 EP — sheet 20"
 		(exclude_from_sim no)
 		(at 160 118 0.0000)
 		(effects
@@ -123,7 +123,7 @@
 		)
 		(uuid "a1c0d010-7b2e-4f01-9c3a-00cprlevela0001")
 	)
-	(text "Mode B power: one brick → dual CEM slots (FPGA RC ↔ FireBird EP) — sheet 10"
+	(text "Mode B power: one brick → dual CEM slots (RC ↔ EP) — sheet 10"
 		(exclude_from_sim no)
 		(at 160 123 0.0000)
 		(effects
@@ -169,7 +169,7 @@
 			)
 		)
 		(instances
-			(project "matriq_univ_pcie_x16"
+			(project "pcie_active_backplane_x16"
 				(path "/0e44def9-eef8-4645-a1e4-7c6d23588f06"
 					(page "2")
 				)
@@ -211,7 +211,7 @@
 			)
 		)
 		(instances
-			(project "matriq_univ_pcie_x16"
+			(project "pcie_active_backplane_x16"
 				(path "/0e44def9-eef8-4645-a1e4-7c6d23588f06"
 					(page "2")
 				)
@@ -253,7 +253,7 @@
 			)
 		)
 		(instances
-			(project "matriq_univ_pcie_x16"
+			(project "pcie_active_backplane_x16"
 				(path "/0e44def9-eef8-4645-a1e4-7c6d23588f06"
 					(page "2")
 				)
@@ -295,7 +295,7 @@
 			)
 		)
 		(instances
-			(project "matriq_univ_pcie_x16"
+			(project "pcie_active_backplane_x16"
 				(path "/0e44def9-eef8-4645-a1e4-7c6d23588f06"
 					(page "2")
 				)
@@ -337,7 +337,7 @@
 			)
 		)
 		(instances
-			(project "matriq_univ_pcie_x16"
+			(project "pcie_active_backplane_x16"
 				(path "/0e44def9-eef8-4645-a1e4-7c6d23588f06"
 					(page "2")
 				)

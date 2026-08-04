@@ -15,37 +15,37 @@ ERC report (2026-07-29T22:37:31+0800, Encoding UTF8)
     @(30.00 mm, 70.00 mm): Wire, length 130.212 mm
 [label_dangling]: Label not connected to anything
     ; error
-    @(30.00 mm, 70.00 mm): Hierarchical Label 'SLOT_12V_AXKU15'
-[pin_not_connected]: Hierarchical label "SLOT_12V_AXKU15" in root sheet cannot be connected to non-existent parent sheet
+    @(30.00 mm, 70.00 mm): Hierarchical Label 'SLOT_RC_12V'
+[pin_not_connected]: Hierarchical label "SLOT_RC_12V" in root sheet cannot be connected to non-existent parent sheet
     ; error
-    @(30.00 mm, 70.00 mm): Hierarchical Label 'SLOT_12V_AXKU15'
+    @(30.00 mm, 70.00 mm): Hierarchical Label 'SLOT_RC_12V'
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(30.00 mm, 80.00 mm): Wire, length 130.289 mm
 [label_dangling]: Label not connected to anything
     ; error
-    @(30.00 mm, 80.00 mm): Hierarchical Label 'SLOT_12V_FIREBIRD'
-[pin_not_connected]: Hierarchical label "SLOT_12V_FIREBIRD" in root sheet cannot be connected to non-existent parent sheet
+    @(30.00 mm, 80.00 mm): Hierarchical Label 'SLOT_EP_12V'
+[pin_not_connected]: Hierarchical label "SLOT_EP_12V" in root sheet cannot be connected to non-existent parent sheet
     ; error
-    @(30.00 mm, 80.00 mm): Hierarchical Label 'SLOT_12V_FIREBIRD'
+    @(30.00 mm, 80.00 mm): Hierarchical Label 'SLOT_EP_12V'
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(30.00 mm, 90.00 mm): Wire, length 130.423 mm
 [label_dangling]: Label not connected to anything
     ; error
-    @(30.00 mm, 90.00 mm): Hierarchical Label 'SLOT_3V3_AXKU15'
-[pin_not_connected]: Hierarchical label "SLOT_3V3_AXKU15" in root sheet cannot be connected to non-existent parent sheet
+    @(30.00 mm, 90.00 mm): Hierarchical Label 'SLOT_RC_3V3'
+[pin_not_connected]: Hierarchical label "SLOT_RC_3V3" in root sheet cannot be connected to non-existent parent sheet
     ; error
-    @(30.00 mm, 90.00 mm): Hierarchical Label 'SLOT_3V3_AXKU15'
+    @(30.00 mm, 90.00 mm): Hierarchical Label 'SLOT_RC_3V3'
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(30.00 mm, 100.00 mm): Wire, length 130.612 mm
 [label_dangling]: Label not connected to anything
     ; error
-    @(30.00 mm, 100.00 mm): Hierarchical Label 'SLOT_3V3_FIREBIRD'
-[pin_not_connected]: Hierarchical label "SLOT_3V3_FIREBIRD" in root sheet cannot be connected to non-existent parent sheet
+    @(30.00 mm, 100.00 mm): Hierarchical Label 'SLOT_EP_3V3'
+[pin_not_connected]: Hierarchical label "SLOT_EP_3V3" in root sheet cannot be connected to non-existent parent sheet
     ; error
-    @(30.00 mm, 100.00 mm): Hierarchical Label 'SLOT_3V3_FIREBIRD'
+    @(30.00 mm, 100.00 mm): Hierarchical Label 'SLOT_EP_3V3'
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(30.00 mm, 110.00 mm): Wire, length 130.856 mm

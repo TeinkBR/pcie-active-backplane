@@ -7,7 +7,7 @@
 	(title_block
 		(title "30 — TEST POINTS / DEBUG")
 		(date "2026-08-04")
-		(rev "2.0-univ-x16")
+		(rev "2.1-teinkbr-x16")
 		(company "TeinkBR")
 		(comment 1 "Bring-up probes: PERST, REFCLK, slot rails")
 		(comment 2 "EWP-13 presentation polish; copper Rule-2 frozen")
@@ -826,7 +826,7 @@
 		)
 		(uuid "72f25c71-8815-472b-a8d6-3b923191ebe8")
 	)
-	(hierarchical_label "SLOT_12V_AXKU15"
+	(hierarchical_label "SLOT_RC_12V"
 		(shape input)
 		(at 30 70 0.0000)
 		(effects
@@ -837,7 +837,7 @@
 		)
 		(uuid "9d1e5d91-f5a2-4c81-800e-0423368ba33d")
 	)
-	(hierarchical_label "SLOT_12V_FIREBIRD"
+	(hierarchical_label "SLOT_EP_12V"
 		(shape input)
 		(at 30 80 0.0000)
 		(effects
@@ -848,7 +848,7 @@
 		)
 		(uuid "ebdde42e-5cbd-4aa3-899b-180882a9d56c")
 	)
-	(hierarchical_label "SLOT_3V3_AXKU15"
+	(hierarchical_label "SLOT_RC_3V3"
 		(shape input)
 		(at 30 90 0.0000)
 		(effects
@@ -859,7 +859,7 @@
 		)
 		(uuid "7d610140-8de2-400a-94f3-c4120fee9b35")
 	)
-	(hierarchical_label "SLOT_3V3_FIREBIRD"
+	(hierarchical_label "SLOT_EP_3V3"
 		(shape input)
 		(at 30 100 0.0000)
 		(effects

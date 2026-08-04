@@ -29,8 +29,8 @@ J2 RC silk  ←── Tx↔Rx lanes 0–15 + REFCLK + PERST# ──→  J3 EP CE
 | Domain | Function |
 |--------|----------|
 | `VIN_12V` | Common 12 V after brick/aux OR |
-| `SLOT_12V_*` | Per-slot 12 V via TPS22810-class switches |
-| `SLOT_3V3_*` | Per-slot 3.3 V via on-board bucks (CEM source) |
+| `SLOT_RC_12V` / `SLOT_EP_12V` | Per-slot 12 V via TPS22810-class switches |
+| `SLOT_RC_3V3` / `SLOT_EP_3V3` | Per-slot 3.3 V via on-board bucks (CEM source) |
 
 See [`POWER.md`](POWER.md).
 
@@ -62,9 +62,10 @@ See [`POWER.md`](POWER.md).
 
 Flat archival schematic (if present) is for netlist/MCP pipelines — **not** the customer PDF SoT.
 
-## Drawing constraints
+## Drawing / copper constraints
 
-Industrial sheet presentation for agents: [`SCHEMATIC_DRAWING_CONSTRAINTS.md`](SCHEMATIC_DRAWING_CONSTRAINTS.md).
+- Schematic: [`SCHEMATIC_DRAWING_CONSTRAINTS.md`](SCHEMATIC_DRAWING_CONSTRAINTS.md) (copper-allowed when commissioned; brand ban; peer adopt list)  
+- PCB silk / SI: [`PCB_LAYOUT_CONSTRAINTS.md`](PCB_LAYOUT_CONSTRAINTS.md)
 
 ## Non-claims
 

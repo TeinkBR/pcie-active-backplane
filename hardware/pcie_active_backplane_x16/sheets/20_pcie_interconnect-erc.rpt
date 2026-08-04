@@ -39,9 +39,9 @@ ERC report (2026-07-29T22:37:31+0800, Encoding UTF8)
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(25.00 mm, 50.00 mm): Vertical Wire, length 46.19 mm
-[pin_not_connected]: Hierarchical label "SLOT_12V_AXKU15" in root sheet cannot be connected to non-existent parent sheet
+[pin_not_connected]: Hierarchical label "SLOT_RC_12V" in root sheet cannot be connected to non-existent parent sheet
     ; error
-    @(25.00 mm, 50.00 mm): Hierarchical Label 'SLOT_12V_AXKU15'
+    @(25.00 mm, 50.00 mm): Hierarchical Label 'SLOT_RC_12V'
 [pin_not_connected]: Pin not connected
     ; error
     @(44.45 mm, 34.29 mm): Symbol J2 Pin A1 [~{PRSNT1}, Passive, Line]
@@ -60,9 +60,9 @@ ERC report (2026-07-29T22:37:31+0800, Encoding UTF8)
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(57.15 mm, 3.81 mm): Wire, length 64.737 mm
-[pin_not_connected]: Hierarchical label "SLOT_12V_FIREBIRD" in root sheet cannot be connected to non-existent parent sheet
+[pin_not_connected]: Hierarchical label "SLOT_EP_12V" in root sheet cannot be connected to non-existent parent sheet
     ; error
-    @(25.00 mm, 60.00 mm): Hierarchical Label 'SLOT_12V_FIREBIRD'
+    @(25.00 mm, 60.00 mm): Hierarchical Label 'SLOT_EP_12V'
 [label_multiple_wires]: Label connects more than one wire at 444500, 495300
     ; warning
     @(44.45 mm, 49.53 mm): Label 'PCIE_TX0_P'
@@ -94,9 +94,9 @@ ERC report (2026-07-29T22:37:31+0800, Encoding UTF8)
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(25.00 mm, 70.00 mm): Vertical Wire, length 66.19 mm
-[pin_not_connected]: Hierarchical label "SLOT_3V3_AXKU15" in root sheet cannot be connected to non-existent parent sheet
+[pin_not_connected]: Hierarchical label "SLOT_RC_3V3" in root sheet cannot be connected to non-existent parent sheet
     ; error
-    @(25.00 mm, 70.00 mm): Hierarchical Label 'SLOT_3V3_AXKU15'
+    @(25.00 mm, 70.00 mm): Hierarchical Label 'SLOT_RC_3V3'
 [label_multiple_wires]: Label connects more than one wire at 444500, 596900
     ; warning
     @(44.45 mm, 59.69 mm): Label 'PCIE_TX2_P'
@@ -157,9 +157,9 @@ ERC report (2026-07-29T22:37:31+0800, Encoding UTF8)
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(59.69 mm, 3.81 mm): Wire, length 83.716 mm
-[pin_not_connected]: Hierarchical label "SLOT_3V3_FIREBIRD" in root sheet cannot be connected to non-existent parent sheet
+[pin_not_connected]: Hierarchical label "SLOT_EP_3V3" in root sheet cannot be connected to non-existent parent sheet
     ; error
-    @(25.00 mm, 80.00 mm): Hierarchical Label 'SLOT_3V3_FIREBIRD'
+    @(25.00 mm, 80.00 mm): Hierarchical Label 'SLOT_EP_3V3'
 [pin_not_connected]: Pin not connected
     ; error
     @(74.93 mm, 39.37 mm): Symbol J2 Pin A6 [JTAG3, Input, Line]
@@ -425,10 +425,10 @@ ERC report (2026-07-29T22:37:31+0800, Encoding UTF8)
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(172.17 mm, -19.05 mm): Vertical Wire, length 0.00 mm
-[multiple_net_names]: Both SLOT_12V_AXKU15 and SLOT_12V_FIREBIRD are attached to the same items; SLOT_12V_AXKU15 will be used in the netlist
+[multiple_net_names]: Both SLOT_RC_12V and SLOT_EP_12V are attached to the same items; SLOT_RC_12V will be used in the netlist
     ; warning
-    @(57.15 mm, 3.81 mm): Label 'SLOT_12V_AXKU15'
-    @(172.17 mm, -19.05 mm): Label 'SLOT_12V_FIREBIRD'
+    @(57.15 mm, 3.81 mm): Label 'SLOT_RC_12V'
+    @(172.17 mm, -19.05 mm): Label 'SLOT_EP_12V'
 [pin_not_connected]: Pin not connected
     ; error
     @(159.47 mm, 69.85 mm): Symbol J3 Pin B46 [PETn7, Input, Line]

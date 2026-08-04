@@ -7,12 +7,12 @@
 	(title_block
 		(title "20 — PCIe Gen3×16 · CEM pin encyclopedia · RC=J2 / EP=J3")
 		(date "2026-08-04")
-		(rev "2.0-univ-x16")
+		(rev "2.1-teinkbr-x16")
 		(company "TeinkBR")
 			(comment 1 "Industrial pin-row language + rev history; not cable riser topology")
 			(comment 2 "Fixed RC=J2 EP=J3 Tx-Rx; lanes 0-15 on PCB fork")
 			(comment 3 "Legacy fab pin ed41676f preserved; no CEM cert/Gen4/hot-plug claims")
-			(comment 4 "J2 = Bus_PCI_Express_x16 + AXKU15_PCIe_Edge_x16")
+			(comment 4 "J2 = Bus_PCI_Express_x16 + RC edge footprint")
 	)
 	(lib_symbols
 		(symbol "Connector:Bus_PCI_Express_x8"
@@ -5039,7 +5039,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "martriq:AXKU15_PCIe_Edge_x16"
+		(property "Footprint" "martriq:RC_PCIe_Edge_x16"
 			(at 59.69 54.61 0.0000)
 			(effects
 				(font
@@ -5370,7 +5370,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FIREBIRD_CEM"
+		(property "Value" "EP_CEM"
 			(at 188.68 140.97 0.0000)
 			(effects
 				(font
@@ -6759,7 +6759,7 @@
 		)
 		(uuid "f6244444-46b0-4bc3-98cf-c3e72f46dfac")
 	)
-	(label "SLOT_12V_AXKU15"
+	(label "SLOT_RC_12V"
 		(at 57.15 12.7 90)
 		(effects
 			(font
@@ -6769,7 +6769,7 @@
 		)
 		(uuid "6a6533df-6e2a-425a-8b3e-f35811660ea5")
 	)
-	(label "SLOT_12V_FIREBIRD"
+	(label "SLOT_EP_12V"
 		(at 155 38.1 90)
 		(effects
 			(font
@@ -6779,7 +6779,7 @@
 		)
 		(uuid "91184f3b-e312-4d85-8836-8a2c213ff96d")
 	)
-	(label "SLOT_3V3_AXKU15"
+	(label "SLOT_RC_3V3"
 		(at 59.69 12.7 90)
 		(effects
 			(font
@@ -6789,7 +6789,7 @@
 		)
 		(uuid "9e1a3f58-a756-4112-ba0c-febe44a88c2d")
 	)
-	(label "SLOT_3V3_FIREBIRD"
+	(label "SLOT_EP_3V3"
 		(at 157.48 38.1 90)
 		(effects
 			(font
@@ -6809,7 +6809,7 @@
 		)
 		(uuid "8a90133d-94ad-40b8-aa32-25b1298e906d")
 	)
-	(hierarchical_label "SLOT_12V_AXKU15"
+	(hierarchical_label "SLOT_RC_12V"
 		(shape input)
 		(at 25 50 0.0000)
 		(effects
@@ -6820,7 +6820,7 @@
 		)
 		(uuid "e7b3a0e7-4aba-4260-bd14-25bcf74ca202")
 	)
-	(hierarchical_label "SLOT_12V_FIREBIRD"
+	(hierarchical_label "SLOT_EP_12V"
 		(shape input)
 		(at 25 60 0.0000)
 		(effects
@@ -6831,7 +6831,7 @@
 		)
 		(uuid "32f02d35-8057-4846-a32e-3e33fabf4a99")
 	)
-	(hierarchical_label "SLOT_3V3_AXKU15"
+	(hierarchical_label "SLOT_RC_3V3"
 		(shape input)
 		(at 25 70 0.0000)
 		(effects
@@ -6842,7 +6842,7 @@
 		)
 		(uuid "87f29997-127f-4fad-aac8-157c781bae80")
 	)
-	(hierarchical_label "SLOT_3V3_FIREBIRD"
+	(hierarchical_label "SLOT_EP_3V3"
 		(shape input)
 		(at 25 80 0.0000)
 		(effects
@@ -6884,7 +6884,7 @@
 		)
 		(uuid "1860c721-1144-4bc5-a3ae-757f11741298")
 	)
-	(text "J2 — AXKU15 edge (RC)"
+	(text "J2 — RC CEM edge"
 		(exclude_from_sim no)
 		(at 37 15 0.0000)
 		(effects
@@ -6895,7 +6895,7 @@
 		)
 		(uuid "118e6dfc-1c60-4618-9ec8-13fffa18867a")
 	)
-	(text "J3 — FireBird CEM (EP)"
+	(text "J3 — EP CEM slot"
 		(exclude_from_sim no)
 		(at 117 40.4 0.0000)
 		(effects
@@ -6939,7 +6939,7 @@
 		)
 		(uuid "3ad903e1-5385-4370-8b5d-90c6bd4a437a")
 	)
-	(text "J2 AXKU15 (RC) drives PERST# + TX; J3 FireBird (EP) receives — VF swap on TX/RX only"
+	(text "J2 RC drives PERST# + TX; J3 EP receives — Tx↔Rx role-swap on lanes (CEM Tx at one seat is Rx at the other)"
 		(exclude_from_sim no)
 		(at 15 134 0.0000)
 		(effects
@@ -6972,7 +6972,7 @@
 		)
 		(uuid "5d8ed794-4d5b-47cc-b724-a883600e1033")
 	)
-	(text "PCIe Gen3 ×8 INTERCONNECT"
+	(text "PCIe Gen3 ×16 INTERCONNECT"
 		(exclude_from_sim no)
 		(at 15 12 0.0000)
 		(effects
@@ -6983,7 +6983,7 @@
 		)
 		(uuid "9939036b-f28f-4c11-afdb-ecdcbe8425d2")
 	)
-	(text "CEM ×8 PIN TABLE (PCI-SIG CEM 5.1) [SPEC]"
+	(text "CEM ×16 PIN TABLE (PCI-SIG CEM 5.1) [SPEC]"
 		(exclude_from_sim no)
 		(at 15 118 0.0000)
 		(effects
@@ -6994,7 +6994,7 @@
 		)
 		(uuid "026c3124-6018-425e-9a11-d67e6c2296b8")
 	)
-	(text "Univ ×16 · Revision History: 20260804 | 2.0-univ-x16 | dual CEM ×16 · RC=J2 EP=J3 Tx↔Rx"
+	(text "TeinkBR ×16 · Revision History: 20260804 | 2.1-teinkbr-x16 | dual CEM ×16 · RC=J2 EP=J3 · Tx↔Rx role-swap"
 		(exclude_from_sim no)
 		(at 25.4 10.16 0)
 		(effects
@@ -7007,7 +7007,7 @@
 		)
 		(uuid "2ba7966d-f2a1-4fb0-9cfe-27cb05f5ff48")
 	)
-	(text "Lane banks 0-7 labeled on sheet; lanes 8-15 net+copper on PCB SoT (fork). Customer pin encyclopedia via CEM x16 bodies."
+	(text "Lane banks 0–3 / 4–7 / 8–11 / 12–15 on pin rows; net labels at pins; sideband group separated. Customer pin encyclopedia via CEM ×16 A/B bodies."
 		(exclude_from_sim no)
 		(at 25.4 13.97 0)
 		(effects
@@ -9744,7 +9744,7 @@
 		)
 	)
 
-	(text "CEM MULTI-UNIT READING MAP (brochure) — electrical ×8 on mechanical ×16"
+	(text "CEM MULTI-UNIT READING MAP — electrical ×16 pin encyclopedia (banks 0–15)"
 		(exclude_from_sim no)
 		(at 220 45.4 0)
 		(effects
@@ -9789,7 +9789,7 @@
 		)
 		(uuid "91e86d3a-f975-499f-931c-a2358f4c1b3a")
 	)
-	(text "U4 RX0–7: PERp/n lanes EP→RC — Gen3×16 intent — lanes 0–15 (FireBird×8 may leave 8–15 unused)"
+	(text "U4 RX0–7: PERp/n lanes EP→RC — Gen3×16 intent — lanes 0–15 (×8 EP cards may leave 8–15 unused)"
 		(exclude_from_sim no)
 		(at 220 77.4 0)
 		(effects
@@ -9811,4 +9811,17 @@
 		(uuid "e7e6138d-69d9-47d2-a20c-be5dc08e2c3b")
 	)
 	(embedded_fonts no)
+	(text "TX↔RX ROLE-SWAP (LOUD): CEM PETp/n at RC seat is PERp/n at EP seat — do not unswap copper without schematic commission"
+		(exclude_from_sim no)
+		(at 40 12 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+				(color 160 20 20 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a7389080-bc81-4a12-9fe8-6228c216a824")
+	)
 )

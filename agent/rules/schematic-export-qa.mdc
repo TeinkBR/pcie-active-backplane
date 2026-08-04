@@ -1,5 +1,5 @@
 ---
-description: Hard gate for schematic PNG/PDF export — reject blank, out-of-page, or unreadable renders
+description: Hard gate for schematic PNG/PDF export — reject blank, out-of-page, brand-leak, or unreadable renders
 globs:
   - "**/viz/**"
   - "**/gallery/**"
@@ -18,15 +18,21 @@ Before publishing any schematic PNG or PDF for the TeinkBR PCIe Active Backplane
 3. **Hollow hierarchy** — root export shows empty sheet boxes without drilling to children when children were intended.  
 4. **Stacked overlaps** — unreadable piled text on pin rows or title block.  
 5. **Wrong SoT** — flat archival mega-sheet used as customer deliverable.  
-6. **Brand leak** — legacy third-party product strings in visible title or banners on public renders.
+6. **Brand leak** — OCR or filename banners contain MatriQ, ADT, R33*, FireBird, AXKU15 (or legacy third-party product strings) on public renders.  
+7. **Empty Gerber-path previews** — board preview claimed from empty or missing Gerber export path.
 
 ## Pass requires
 
 - Non-empty content bbox inside frame with ≥5 mm margin  
 - Title block readable: TeinkBR · PCIe Active Backplane · sheet · rev  
-- Hierarchical ERC checked on customer root before export  
-- File written under `viz/` (or agreed gallery) with SHA recorded
+- Hierarchical ERC checked on customer root before export (shorts = 0 after commissioned edits)  
+- File written under `viz/` (or agreed gallery) with SHA recorded  
+- Brand-ban grep clean on visible titles/banners
 
 ## Board previews
 
 Board images must be **KiCad-authoritative** (PCB SVG/PNG or validated layer render) with non-empty bbox. Do **not** ship fake EasyEDA/JLC viewer chrome, and do **not** claim EasyEDA success when using KiCad renders.
+
+## Copper commission gate
+
+When copper/sch edits were commissioned: also require DRC `shorting_items = 0` and a lanes 0–15 length/skew report path before CAM publish.

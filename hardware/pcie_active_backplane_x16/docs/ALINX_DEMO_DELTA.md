@@ -2,7 +2,7 @@
 
 **Date:** 2026-07-09  
 **Agent:** [`martriq-alinx-demo-doc-auditor`](../../.cursor/agents/martriq-alinx-demo-doc-auditor.md)  
-**Scope:** Compare-only audit; **do not merge** vendor XDMA demo into MartriQ FireBird RC path.
+**Scope:** Compare-only audit; **do not merge** vendor XDMA demo into MartriQ EP RC path.
 
 ---
 
@@ -32,10 +32,10 @@
 
 | Vendor demo | MartriQ RC | Risk if merged |
 |-------------|------------|----------------|
-| XDMA **endpoint** `10EE:903F` | RC + FireBird EP `10EE:0600` | Wrong topology; host sees wrong device class |
+| XDMA **endpoint** `10EE:903F` | RC + EP EP `10EE:0600` | Wrong topology; host sees wrong device class |
 | REFCLK **AA12/AA11** | REFCLK **U12/U11** | Vivado Place 30-739 (wrong MGT quad) |
-| x16 lanes (all 16) | x8 lanes 0–7 | Pin mismatch vs [`axku15_pcie.xdc`](../../../AXKU15_RC_RTL/constraints/axku15_pcie.xdc) |
-| Part `xcku5p-ffvb676` in vendor XCI | `xcku15p-ffve1517` on AXKU15 | Wrong package pin map |
+| x16 lanes (all 16) | x8 lanes 0–7 | Pin mismatch vs [`axku15_pcie.xdc`](../../../RC_RC_RTL/constraints/axku15_pcie.xdc) |
+| Part `xcku5p-ffvb676` in vendor XCI | `xcku15p-ffve1517` on RC | Wrong package pin map |
 | PERST as input `PCIe_rst_n` | PERST# **output** AP10 | Direction inversion on backplane |
 
 ---
@@ -49,17 +49,17 @@
 | PERST# | AP10 (`PCIe_rst_n`) | AP10 (`pcie_perstn`) | Pin **matches**; direction differs (EP vs RC) |
 | Lane 0 RX | H2/H1 | H2/H1 | Match (compare-only) |
 | VID:DID | 10EE:903F | N/A (RC) | EP-only |
-| Gen | Gen3 x16 | Gen3 x8 RC | FireBird is **Gen2 EP** — train to Gen2 on link |
+| Gen | Gen3 x16 | Gen3 x8 RC | EP is **Gen2 EP** — train to Gen2 on link |
 
 Source files:
 - Vendor: `example/01_demo_document/demo/pcie_test_ddr/.../PCIe_xdma_0_0.xci`, `ku5p_PCIe.xdc`, `xilinx_xdma_pcie_x0y0.xdc`
-- MartriQ: [`AXKU15_RC_RTL/constraints/axku15_pcie.xdc`](../../../AXKU15_RC_RTL/constraints/axku15_pcie.xdc)
+- MartriQ: [`RC_RC_RTL/constraints/axku15_pcie.xdc`](../../../RC_RC_RTL/constraints/axku15_pcie.xdc)
 
 ---
 
 ## PCIe lab manual notes (`PCIe速度测试例程.pdf`)
 
-- Lab describes **x16 XDMA** on AXKU15 with PC slot providing REFCLK.
+- Lab describes **x16 XDMA** on RC with PC slot providing REFCLK.
 - Manual text says **x8 connector** on board silk; shipped demo is **x16** — reconcile with ALINX Table 15 + MartriQ XDC, not PDF alone.
 - Requires Windows test-signing + Xilinx driver + `pciespeed` GUI.
 
@@ -67,11 +67,11 @@ Source files:
 
 ## Missing for KiCad backplane (not in demo folder)
 
-- CEM edge finger map, FireBird mechanical, J13 PEG pinout
+- CEM edge finger map, EP mechanical, J13 PEG pinout
 - Slot 12 V / 3.3 V current budget
-- FireBird / CXP / ORCA documentation
+- EP / CXP / ORCA documentation
 
-See [`FIREBIRD_CXP_PINMAP.md`](../../../docs/firebird/FIREBIRD_CXP_PINMAP.md) and [`PINMAP.md`](PINMAP.md).
+See [`EP_CXP_PINMAP.md`](../../../docs/firebird/EP_CXP_PINMAP.md) and [`PINMAP.md`](PINMAP.md).
 
 ---
 

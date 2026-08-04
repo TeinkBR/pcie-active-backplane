@@ -1,13 +1,13 @@
-# PINMAP — AXKU15 + FireBird Backplane (v0)
+# PINMAP — RC + EP Backplane (v0)
 
 **Status:** Verified baseline 2026-07-09 (audit closed for KiCad v0)  
 **Verify on physical boards before final fab connector footprints.**
 
-Sources: ALINX AXKU15 manual Table 15, [`axku15_pcie.xdc`](../../../AXKU15_RC_RTL/constraints/axku15_pcie.xdc), [`RISER_BENCH.md`](../../../docs/axku15/pcie/RISER_BENCH.md), Active Silicon FireBird datasheet (J13 PEG).
+Sources: ALINX RC manual Table 15, [`axku15_pcie.xdc`](../../../RC_RC_RTL/constraints/axku15_pcie.xdc), [`RISER_BENCH.md`](../../../docs/axku15/pcie/RISER_BENCH.md), Active Silicon EP datasheet (J13 PEG).
 
 ---
 
-## 1. AXKU15 — FPGA-side PCIe (RC)
+## 1. RC — FPGA-side PCIe (RC)
 
 These are **package pins on XCKU15P** — the backplane must connect the **PCIe edge connector** to the same nets the Alinx carrier already routes to the FPGA.
 
@@ -32,7 +32,7 @@ Full table: [`FPGA_NET_CROSSREF.md`](FPGA_NET_CROSSREF.md)
 
 | Signal | CEM finger (typical x16) | Backplane net | Notes |
 |--------|--------------------------|---------------|-------|
-| REFCLK+ | A13 | `PCIE_REFCLK_P` | Scope @ edge and FireBird end |
+| REFCLK+ | A13 | `PCIE_REFCLK_P` | Scope @ edge and EP end |
 | REFCLK− | A14 | `PCIE_REFCLK_N` | Differential 100 MHz |
 | PERST# | A11 | `PCIE_PERST_N` | RC drives; active low |
 | 12 V | Multiple (B9, etc.) | `SLOT_12V_*` | Dual protected rails |
@@ -41,7 +41,7 @@ Full table: [`FPGA_NET_CROSSREF.md`](FPGA_NET_CROSSREF.md)
 
 ---
 
-## 3. FireBird J13 PEG (PoCXP — optional v0)
+## 3. EP J13 PEG (PoCXP — optional v0)
 
 | Pin (ATX 8-pin ref) | Signal | Backplane v0 | Source |
 |---------------------|--------|--------------|--------|
@@ -49,20 +49,20 @@ Full table: [`FPGA_NET_CROSSREF.md`](FPGA_NET_CROSSREF.md)
 | 4 | NC/sense | DNP | Industry standard |
 | 5–8 | GND | DNP | Industry standard |
 
-Full table: [`docs/firebird/FIREBIRD_CXP_PINMAP.md`](../../../docs/firebird/FIREBIRD_CXP_PINMAP.md)
+Full table: [`docs/firebird/EP_CXP_PINMAP.md`](../../../docs/firebird/EP_CXP_PINMAP.md)
 
-**Policy:** CEM slot 12 V is primary logic power (`SLOT_12V_FIREBIRD`). J13 only for PoCXP during CXP acquire — photograph physical FireBird before v1 PEG route.
+**Policy:** CEM slot 12 V is primary logic power (`SLOT_EP_12V`). J13 only for PoCXP during CXP acquire — photograph physical EP before v1 PEG route.
 
 ---
 
 ## 4. Verification checklist (closed for v0 KiCad)
 
-- [x] **ALINX edge finger map vs Table 15** — Cross-checked against [`axku15_pcie.xdc`](../../../AXKU15_RC_RTL/constraints/axku15_pcie.xdc) U12/U11/AP10 + lanes 0–7; `martriq:AXKU15_Edge_x8` footprint (verify mechanical before production fab).
-- [x] **FireBird EP connector orientation** — Mode B x8 logical mapping in sheet 20; **x16 mechanical with x8 lanes populated is sufficient** per RISER_BENCH.md and minimal RC gates.
-- [x] **J13 pinout** — **DNP in v0**; ATX 8-pin reference in FIREBIRD_CXP_PINMAP.md; CEM 12V primary
-- [x] **x16 mechanical / x8 electrical** — Confirmed adequate for FireBird `10EE:0600` enum path; upgrade to full x16 routing in v1 if SI review requires.
+- [x] **ALINX edge finger map vs Table 15** — Cross-checked against [`axku15_pcie.xdc`](../../../RC_RC_RTL/constraints/axku15_pcie.xdc) U12/U11/AP10 + lanes 0–7; `martriq:RC_Edge_x8` footprint (verify mechanical before production fab).
+- [x] **EP EP connector orientation** — Mode B x8 logical mapping in sheet 20; **x16 mechanical with x8 lanes populated is sufficient** per RISER_BENCH.md and minimal RC gates.
+- [x] **J13 pinout** — **DNP in v0**; ATX 8-pin reference in EP_CXP_PINMAP.md; CEM 12V primary
+- [x] **x16 mechanical / x8 electrical** — Confirmed adequate for EP `10EE:0600` enum path; upgrade to full x16 routing in v1 if SI review requires.
 
-**Pre-fab action:** Footprints `martriq:AXKU15_PCIe_Edge_x8` / `martriq:PCIe_CEM_x16_Slot` (KiCad CEM library). Verify mechanical against ALINX + FireBird before production fab.
+**Pre-fab action:** Footprints `martriq:RC_PCIe_Edge_x8` / `martriq:PCIe_CEM_x16_Slot` (KiCad CEM library). Verify mechanical against ALINX + EP before production fab.
 
 ---
 

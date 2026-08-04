@@ -1,0 +1,39 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-08-04T10:07:16+0200",
+    "kicad_version": "9.0.4",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/0e44def9-eef8-4645-a1e4-7c6d23588f06",
+            "violations": []
+        },
+        {
+            "path": "/Power Entry/",
+            "uuid_path": "/0e44def9-eef8-4645-a1e4-7c6d23588f06/e5f17b45-70f3-43ba-953f-ba51cb9075fc",
+            "violations": []
+        },
+        {
+            "path": "/Debug TPs/",
+            "uuid_path": "/0e44def9-eef8-4645-a1e4-7c6d23588f06/ad1a566f-835a-4cd6-93d5-e8f789c59d38",
+            "violations": []
+        },
+        {
+            "path": "/REFCLK HCSL/",
+            "uuid_path": "/0e44def9-eef8-4645-a1e4-7c6d23588f06/0394b2e5-935d-4ec4-a3e5-9b5c24d61535",
+            "violations": []
+        },
+        {
+            "path": "/FMC FUTURE STUB (not in fab)/",
+            "uuid_path": "/0e44def9-eef8-4645-a1e4-7c6d23588f06/26982b2c-633c-4ef0-945f-097429f2b093",
+            "violations": []
+        },
+        {
+            "path": "/PCIe Interconnect/",
+            "uuid_path": "/0e44def9-eef8-4645-a1e4-7c6d23588f06/d0ec0913-9993-409f-994b-1c17d7a624e8",
+            "violations": []
+        }
+    ],
+    "source": "00_hierarchical_root.kicad_sch"
+}

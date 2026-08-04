@@ -41,9 +41,9 @@ Lane map uses **Tx↔Rx crossover** between J2 and J3. Roles are **not** strap-s
 
 ## Residuals (read before fab)
 
-1. **Paired `tracks_crossing` on lanes 0–15** — same P/N jog class as prior ×8 fab; DRC **shorting_items = 0**. Not an SI/lab qualification.  
+1. **HS `tracks_crossing` on lanes 0–15** — cleared (uncrossed B.Cu TX jogs). DRC **shorting_items = 0**. Five residual `tracks_crossing` remain on **power** nets only (`VIN_*` / `AUX_*` / `SLOT_RC_3V3`) — not HS. Not an SI/lab qualification.  
 2. **Standalone sheet ERC noise** — hierarchical ERC is **0**; opening child sheets alone still reports pin/label noise out of hierarchy context.  
-3. **No SI/lab PASS claims** — Gen3×16 is design intent only.
+3. **No SI/lab PASS claims** — Gen3×16 is design intent only. Length/skew: `viz/reports/lane_length_skew.md`.
 
 ## Closed vs prior publish
 

@@ -3,54 +3,62 @@ name: pcie-backplane-schematic-drawing
 description: >-
   Draw and polish hierarchical CEM ×16 PCIe active-backplane schematics:
   margins, pin-row alignment, net labels at pins, lane banks, title/rev,
-  no off-sheet overflow, ERC-before-export. Use for TeinkBR PCIe Active
-  Backplane sheet presentation and industrial redraws.
+  Tx↔Rx note, L→R power, ERC-before-export. Connectivity + copper edits
+  allowed when commissioned (ERC shorts=0 + export QA required).
 ---
 
 # PCIe Backplane Schematic Drawing
 
 ## Purpose
 
-Produce **presentation-safe** hierarchical schematics for a dual-CEM powered backplane (RC silk + EP CEM ×16). Connectivity changes are out of scope unless explicitly commissioned.
+Produce industrial hierarchical schematics for a dual-CEM powered backplane (`RC` silk + `EP` CEM ×16). **Connectivity and copper edits are allowed when commissioned**; otherwise prefer presentation-safe redraws. After commissioned edits: ERC shorts = 0 and export QA PASS are mandatory.
+
+## Brand ban (public)
+
+Hard ban on silk, titles, banners, and net *display* names: MatriQ, ADT, R33*, FireBird, AXKU15 → use `RC`/`EP` / `SLOT_RC_*`/`SLOT_EP_*` (AXKU15→RC/J2, FireBird→EP/J3). Peer adopt: RC/EP identity, loud Tx↔Rx note, L→R power, impedance netclasses, CEM hygiene, gallery. Skip proprietary cable-riser IP and wrong topologies.
 
 ## Related
 
 | Artifact | Role |
 |----------|------|
 | `docs/SCHEMATIC_DRAWING_CONSTRAINTS.md` | Human checklist |
+| `docs/PCB_LAYOUT_CONSTRAINTS.md` | Copper / SI / silk |
 | `pcie-backplane-pcb-silk` | Silk / Dwgs rules |
-| `schematic-export-qa` rule | Hard reject blank / OOB exports |
-| `schematic-industrial-drafter` agent | Redraw + export QA only |
+| `schematic-export-qa` rule | Hard reject blank / OOB / brand-leak exports |
+| `schematic-industrial-drafter` agent | Industrial redraw + export QA |
 
 ## Decision process
 
-1. Confirm customer SoT = hierarchical root + children (not flat archival).
-2. Paper size: prefer A3/A2 for sheet 20 interconnect; keep ≥5 mm margin inside frame.
-3. Align CEM A/B pin rows; net labels **at pins**; lane banks 0–15 with even pitch.
-4. Unify title/rev: company **TeinkBR**, product **PCIe Active Backplane**.
-5. Demote future sheets with a clear banner.
-6. Run hierarchical ERC; then export PDF/PNG; run export QA gate.
+1. Confirm customer SoT = hierarchical root + children (not flat archival). Root = navigation; A/B pin encyclopedia on interconnect only.
+2. Paper: A3/A2 for sheet 20; ≥5 mm margin; rev table; no off-frame content.
+3. Sheet 20: align CEM A/B pin rows; net labels **at pins**; lane banks 0–15; sideband group; **permanent Tx↔Rx role-swap note**.
+4. Sheet 10: dual-feed **L→R** (J1 brick + J4 aux → OR/protect → rails → PG/PERST).
+5. Title/rev: company **TeinkBR**, product **PCIe Active Backplane**; RC/EP identity everywhere.
+6. Impedance-aware net naming where practical (`85Ohm-diff_PCIe` class language).
+7. Run hierarchical ERC; export PDF/PNG; run export QA gate (brand OCR reject).
 
 ## Checklist
 
-- [ ] Scope written (presentation vs connectivity)
+- [ ] Scope written (presentation vs commissioned connectivity/copper)
 - [ ] All content inside drawing frame
 - [ ] Pin-row density readable; no stacked text on pins
-- [ ] Lane banks labeled consistently
-- [ ] Title/rev/company consistent across customer sheets
-- [ ] Hierarchical ERC on customer root
-- [ ] Export QA PASS (non-blank, in-bounds bbox)
-- [ ] No SI/lab PASS language in notes or banners
+- [ ] Lane banks labeled; Tx↔Rx note present
+- [ ] Power L→R dual-feed story
+- [ ] Title/rev/company consistent; brand ban clean
+- [ ] Hierarchical ERC shorts = 0 on customer root
+- [ ] Export QA PASS (non-blank, in-bounds, no banned brands)
+- [ ] No SI/lab PASS / CEM cert language
 
 ## Failure modes
 
 - Exporting flat archival as customer PDF
 - Off-page symbols/labels after “fit” without checking bbox
 - Blind sexp regex that moves wires → ERC spikes
-- Branding with third-party cable-riser product names in public notes
+- Third-party cable-riser / card product names in public notes
+- Shipping commissioned edits without ERC + export QA
 
 ## Acceptance
 
-- Constraints doc + PNG/PDF evidence paths
+- Constraints docs + PNG/PDF evidence paths
 - Export QA report PASS
-- Zero intentional netlist changes (unless commissioned)
+- ERC shorts = 0 after any connectivity edit

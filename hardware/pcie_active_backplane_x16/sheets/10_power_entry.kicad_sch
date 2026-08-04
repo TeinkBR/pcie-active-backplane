@@ -3,11 +3,11 @@
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "4678ffae-f1d0-495c-8450-0d668219975d")
-	(paper "A4")
+	(paper "A3")
 	(title_block
 		(title "10 — POWER INPUT & SLOT POWER · Dual-feed 12V (brick+aux)")
 		(date "2026-08-04")
-		(rev "2.0-univ-x16")
+		(rev "2.1-teinkbr-x16")
 		(company "TeinkBR")
 		(comment 1 "L→R: J1 brick → F1/D1 → U1/U2 EN switches → U4/U5 bucks → SLOT_* RC/EP")
 		(comment 2 "CPR/SFF Level A presentation 2026-07-31 — callouts only; no netlist/copper")
@@ -2991,7 +2991,7 @@
 		)
 		(uuid "930c3d4d-3c39-4298-839e-bced9032eac5")
 	)
-	(label "SLOT_12V_AXKU15"
+	(label "SLOT_RC_12V"
 		(at 139.7 46.99 0.0000)
 		(effects
 			(font
@@ -3001,7 +3001,7 @@
 		)
 		(uuid "d26583c4-3633-41cc-a0fc-fa28e65cead9")
 	)
-	(label "SLOT_12V_FIREBIRD"
+	(label "SLOT_EP_12V"
 		(at 139.7 87.63 0.0000)
 		(effects
 			(font
@@ -3011,7 +3011,7 @@
 		)
 		(uuid "1c5437d9-67f8-4894-93ad-e10a1a3c5f41")
 	)
-	(label "SLOT_3V3_AXKU15"
+	(label "SLOT_RC_3V3"
 		(at 139.7 15.24 0.0000)
 		(effects
 			(font
@@ -3021,7 +3021,7 @@
 		)
 		(uuid "ba9e1ad4-bb11-43b8-9f2e-f400aedc379a")
 	)
-	(label "SLOT_3V3_FIREBIRD"
+	(label "SLOT_EP_3V3"
 		(at 139.7 124.46 0.0000)
 		(effects
 			(font
@@ -3042,7 +3042,7 @@
 		)
 		(uuid "708ea656-3817-4ea2-af4e-3d1dff611d2f")
 	)
-	(hierarchical_label "SLOT_12V_AXKU15"
+	(hierarchical_label "SLOT_RC_12V"
 		(shape input)
 		(at 220 42.7 0.0000)
 		(effects
@@ -3053,7 +3053,7 @@
 		)
 		(uuid "cab2ed7d-27b9-4d1f-bd9e-d57613b92cf9")
 	)
-	(hierarchical_label "SLOT_12V_FIREBIRD"
+	(hierarchical_label "SLOT_EP_12V"
 		(shape input)
 		(at 220 55.4 0.0000)
 		(effects
@@ -3064,7 +3064,7 @@
 		)
 		(uuid "9e04fecd-6211-4e48-ae83-eafb45604635")
 	)
-	(hierarchical_label "SLOT_3V3_AXKU15"
+	(hierarchical_label "SLOT_RC_3V3"
 		(shape input)
 		(at 220 68.1 0.0000)
 		(effects
@@ -3075,7 +3075,7 @@
 		)
 		(uuid "ea351936-dae7-44ba-ba55-d40f07122dbf")
 	)
-	(hierarchical_label "SLOT_3V3_FIREBIRD"
+	(hierarchical_label "SLOT_EP_3V3"
 		(shape input)
 		(at 220 80.8 0.0000)
 		(effects
@@ -3193,7 +3193,7 @@
 		)
 		(uuid "22449758-ca6c-4573-97f5-028e3a390c2f")
 	)
-	(text "L→R power story (CPR readability): entry → fuse/TVS → load switch → buck → CEM rails"
+	(text "L→R dual-feed: J1 brick + J4 aux → fuse/TVS/OR → load switch → buck → SLOT_RC_* / SLOT_EP_* rails → PG/PERST"
 		(exclude_from_sim no)
 		(at 15 17 0.0000)
 		(effects
@@ -3459,4 +3459,16 @@
 		)
 	)
 	(embedded_fonts no)
+	(text "DUAL-FEED L→R: J1 brick (primary) + J4 aux isolated OR → VIN_12V → U1/U2 → bucks → SLOT_RC_*/SLOT_EP_*"
+		(exclude_from_sim no)
+		(at 25 12 0)
+		(effects
+			(font
+				(size 2.0 2.0)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "8444f884-d332-4275-8e94-d49bc2caff45")
+	)
 )

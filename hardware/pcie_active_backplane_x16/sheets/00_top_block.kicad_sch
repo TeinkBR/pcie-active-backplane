@@ -8,17 +8,17 @@
     (title "00 — Top Block Diagram")
     (date "2026-07-09")
     (rev "0.1")
-    (comment 1 "Zone A: AXKU15 module fixture")
-    (comment 2 "Zone B: FireBird EP slot")
+    (comment 1 "Zone A: RC seat fixture")
+    (comment 2 "Zone B: EP CEM slot")
     (comment 3 "Power entry → dual protected rails")
   )
   (lib_symbols)
-  (text "VIN_12V → [fuse/eFuse/RPP] → SLOT_12V_AXKU15 + SLOT_12V_FIREBIRD"
+  (text "VIN_12V → [fuse/eFuse/RPP] → SLOT_RC_12V + SLOT_EP_12V"
     (at 25.4 50.8 0)
     (effects (font (size 1.27 1.27)) (justify left))
     (uuid "b0000000-0000-4000-8000-000000000002")
   )
-  (text "AXKU15 (RC) ←PCIe x8→ FireBird (EP) — REFCLK PERST# GND"
+  (text "RC ←PCIe ×16→ EP — REFCLK PERST# GND"
     (at 25.4 63.5 0)
     (effects (font (size 1.27 1.27)) (justify left))
     (uuid "b0000000-0000-4000-8000-000000000003")

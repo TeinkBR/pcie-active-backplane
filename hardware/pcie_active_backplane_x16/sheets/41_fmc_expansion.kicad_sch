@@ -7,7 +7,7 @@
 	(title_block
 		(title "41 — FMC FUTURE STUB (NOT IN FAB)")
 		(date "2026-08-04")
-		(rev "2.0-univ-x16")
+		(rev "2.1-teinkbr-x16")
 		(company "TeinkBR")
 		(comment 1 "Customer PDF demotion — HPC pin forest removed")
 		(comment 2 "Architectural placeholder only; no fab population")
@@ -72,7 +72,7 @@
 		)
 		(uuid "1a6f7a10-3f09-4aad-a009-9a261bacbe15")
 	)
-	(hierarchical_label "SLOT_3V3_AXKU15"
+	(hierarchical_label "SLOT_RC_3V3"
 		(shape input)
 		(at 40 120 0)
 		(effects
@@ -94,7 +94,7 @@
 		)
 		(uuid "7dfa970c-5ed4-4506-a940-d59396f777b1")
 	)
-	(label "SLOT_3V3_AXKU15"
+	(label "SLOT_RC_3V3"
 		(at 80 120 0)
 		(effects
 			(font

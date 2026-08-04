@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Upgrade forked matriq_univ_pcie_x16 SKU: footprint, sch 10/20, PCB copper, identity."""
+"""Upgrade forked pcie_active_backplane_x16 SKU: footprint, sch 10/20, PCB copper, identity."""
 from __future__ import annotations
 
 import re
@@ -14,7 +14,7 @@ STOCK_X16 = Path(
     "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/"
     "Connector_PCBEdge.pretty/BUS_PCIexpress_x16.kicad_mod"
 )
-PCB = ROOT / "matriq_univ_pcie_x16_4layer.kicad_pcb"
+PCB = ROOT / "pcie_active_backplane_x16_4layer.kicad_pcb"
 
 # CEM lane map: lane -> (PETp, PETn, PERp, PERn) pin numbers
 LANE_PINS = {
@@ -43,10 +43,10 @@ def uid() -> str:
 
 def make_x16_footprint() -> Path:
     text = STOCK_X16.read_text()
-    text = text.replace('footprint "BUS_PCIexpress_x16"', 'footprint "AXKU15_PCIe_Edge_x16"', 1)
+    text = text.replace('footprint "BUS_PCIexpress_x16"', 'footprint "RC_PCIe_Edge_x16"', 1)
     text = text.replace(
         '(property "Value" "BUS_PCIexpress_x16"',
-        '(property "Value" "AXKU15_PCIe_Edge_x16"',
+        '(property "Value" "RC_PCIe_Edge_x16"',
         1,
     )
     # refresh pad uuids to avoid collisions with other copies
@@ -54,7 +54,7 @@ def make_x16_footprint() -> Path:
         return f'(uuid "{uid()}")'
 
     text = re.sub(r'\(uuid "[^"]+"\)', _ru, text)
-    out = FP_DIR / "AXKU15_PCIe_Edge_x16.kicad_mod"
+    out = FP_DIR / "RC_PCIe_Edge_x16.kicad_mod"
     out.write_text(text)
     return out
 
@@ -119,7 +119,7 @@ def upgrade_sheet20() -> None:
     )
     sch = sch.replace(
         "Gen3×8 intent only (lanes 8–15 unused)",
-        "Gen3×16 intent — lanes 0–15 wired; FireBird×8 still mates (8–15 unused by that card)",
+        "Gen3×16 intent — lanes 0–15 wired; EP×8 still mates (8–15 unused by that card)",
     )
     sch = sch.replace("PCIe Gen3 ×8 INTERCONNECT", "PCIe Gen3 ×16 INTERCONNECT (Universal SKU)")
 
@@ -129,15 +129,15 @@ def upgrade_sheet20() -> None:
         '(lib_id "Connector:Bus_PCI_Express_x16")\n\t\t(at 59.69 31.75 0)',
         1,
     )
-    # Only the J2 footprint property near AXKU15_EDGE
+    # Only the J2 footprint property near RC_EDGE
     sch = sch.replace(
-        '(property "Value" "AXKU15_EDGE"',
+        '(property "Value" "RC_EDGE"',
         '(property "Value" "RC_EDGE_x16"',
         1,
     )
     sch = sch.replace(
-        '(property "Footprint" "martriq:AXKU15_PCIe_Edge_x8"',
-        '(property "Footprint" "martriq:AXKU15_PCIe_Edge_x16"',
+        '(property "Footprint" "martriq:RC_PCIe_Edge_x8"',
+        '(property "Footprint" "martriq:RC_PCIe_Edge_x16"',
         1,
     )
 
@@ -242,7 +242,7 @@ def upgrade_sheet20() -> None:
     )
     extras.append(
         _text_block(
-            "Lane banks: 0–7 (legacy FireBird path) + 8–15 (universal ×16) | Fixed roles: J2=RC silk · J3=EP silk | Tx↔Rx crossover",
+            "Lane banks: 0–7 (legacy EP path) + 8–15 (universal ×16) | Fixed roles: J2=RC silk · J3=EP silk | Tx↔Rx crossover",
             10.16,
             17.78,
             1.27,
@@ -501,18 +501,18 @@ def upgrade_root_and_pro() -> None:
             continue
         t = p.read_text()
         t2 = t.replace("Gen3×8", "Gen3×16").replace("Gen3 x8", "Gen3 x16")
-        t2 = t2.replace("FireBird backplane", "Universal PCIe Backplane")
+        t2 = t2.replace("EP backplane", "Universal PCIe Backplane")
         if t2 != t:
             p.write_text(t2)
     for pro in [
-        ROOT / "matriq_univ_pcie_x16_4layer.kicad_pro",
-        ROOT / "matriq_univ_pcie_x16.kicad_pro",
+        ROOT / "pcie_active_backplane_x16_4layer.kicad_pro",
+        ROOT / "pcie_active_backplane_x16.kicad_pro",
     ]:
         if not pro.exists():
             continue
         t = pro.read_text()
-        t = t.replace("axku15_firebird_backplane_4layer", "matriq_univ_pcie_x16_4layer")
-        t = t.replace("axku15_firebird_backplane", "matriq_univ_pcie_x16")
+        t = t.replace("axku15_firebird_backplane_4layer", "pcie_active_backplane_x16_4layer")
+        t = t.replace("axku15_firebird_backplane", "pcie_active_backplane_x16")
         # add netclass patterns for lanes 8-15 if 0-7 exist
         if "PCIE_TX7" in t and "PCIE_TX8" not in t:
             t = t.replace("PCIE_TX7*", "PCIE_TX7*\\nPCIE_TX8*\\nPCIE_TX9*\\nPCIE_TX1*")
@@ -522,7 +522,7 @@ def upgrade_root_and_pro() -> None:
     readme.write_text(
         """# MatriQ Universal PCIe Backplane (×16 SKU)
 
-Fork of FireBird×8 commercial_completion. Legacy fab pin `ed41676f…` untouched.
+Fork of EP×8 commercial_completion. Legacy fab pin `ed41676f…` untouched.
 
 - Gen3×16 intent, lanes 0–15, fixed RC(J2)/EP(J3) Tx↔Rx
 - Mode B brick + isolated aux 12 V (J4)
@@ -540,13 +540,13 @@ def upgrade_pcb() -> None:
     # Replace J2 footprint
     j2 = next(fp for fp in board.GetFootprints() if fp.GetReference() == "J2")
     io = pcbnew.PCB_IO_MGR.PluginFind(pcbnew.PCB_IO_MGR.KICAD_SEXP)
-    fp_path = str(FP_DIR / "AXKU15_PCIe_Edge_x16.kicad_mod")
-    newfp = io.FootprintLoad(str(FP_DIR), "AXKU15_PCIe_Edge_x16")
+    fp_path = str(FP_DIR / "RC_PCIe_Edge_x16.kicad_mod")
+    newfp = io.FootprintLoad(str(FP_DIR), "RC_PCIe_Edge_x16")
     if newfp is None:
         # FootprintLoad library path variant
-        newfp = pcbnew.FootprintLoad(str(FP_DIR), "AXKU15_PCIe_Edge_x16")
+        newfp = pcbnew.FootprintLoad(str(FP_DIR), "RC_PCIe_Edge_x16")
     if newfp is None:
-        raise RuntimeError("failed to load AXKU15_PCIe_Edge_x16")
+        raise RuntimeError("failed to load RC_PCIe_Edge_x16")
 
     pos = j2.GetPosition()
     orient = j2.GetOrientation()

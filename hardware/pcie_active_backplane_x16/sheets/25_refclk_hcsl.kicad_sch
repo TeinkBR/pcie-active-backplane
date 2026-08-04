@@ -7,7 +7,7 @@
 	(title_block
 		(title "25 — REFCLK 100 MHz HCSL Option A")
 		(date "2026-08-04")
-		(rev "2.0-univ-x16")
+		(rev "2.1-teinkbr-x16")
 		(company "TeinkBR")
 		(comment 1 "Y1 SiT9365 + R20/R21 0R populate-by-default")
 		(comment 2 "100 Ω differential HCSL REFCLK")
@@ -1233,7 +1233,7 @@
 		)
 		(uuid "7dbcc5ea-51f8-4dfa-a781-4e508d255196")
 	)
-	(label "SLOT_3V3_AXKU15"
+	(label "SLOT_RC_3V3"
 		(at 90.17 68.58 0.0000)
 		(effects
 			(font

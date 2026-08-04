@@ -1,6 +1,6 @@
 # FPGA Net Cross-Reference — Schematic ↔ Vivado XDC
 
-**Source XDC:** [`AXKU15_RC_RTL/constraints/axku15_pcie.xdc`](../../../AXKU15_RC_RTL/constraints/axku15_pcie.xdc)  
+**Source XDC:** [`RC_RC_RTL/constraints/axku15_pcie.xdc`](../../../RC_RC_RTL/constraints/axku15_pcie.xdc)  
 **Use:** KiCad net labels on sheet `20_pcie_interconnect.kicad_sch` **must** match the **Backplane net label** column below.
 
 ---
@@ -52,14 +52,14 @@ RC **TX** → EP **RX** and RC **RX** ← EP **TX**. On the backplane schematic,
 ## Topology reminder
 
 ```text
-AXKU15 FPGA (RC)                    FireBird (EP 10EE:0600)
+RC FPGA (RC)                    EP (EP 10EE:0600)
   TX[n] ───────────────────────────►  RX[n]
   RX[n] ◄───────────────────────────  TX[n]
   PERST# ──────────────────────────►  PERST#
   REFCLK ◄── (100 MHz source) ───►  REFCLK
 ```
 
-On a **Root Complex** carrier, REFCLK is typically **sourced into the RC slot** from a clock oscillator on the carrier or backplane. Confirm Alinx AXKU15 REFCLK source direction in vendor schematic before adding a new oscillator on the backplane.
+On a **Root Complex** carrier, REFCLK is typically **sourced into the RC slot** from a clock oscillator on the carrier or backplane. Confirm Alinx RC REFCLK source direction in vendor schematic before adding a new oscillator on the backplane.
 
 ---
 
@@ -80,7 +80,7 @@ CSR: `0x40010114` — see [`RISER_BENCH.md`](../../../docs/axku15/pcie/RISER_BEN
 ## Audit checklist (for `martriq-kicad-pcie-constraint-auditor`)
 
 - [x] Every `PCIE_TXn_*` / `PCIE_RXn_*` label in schematic matches this table
-- [x] REFCLK labels are U12/U11 side at AXKU15 — not AR32/AT32 (DDR refclk)
-- [x] PERST# direction: out from AXKU15 zone, in to FireBird zone
+- [x] REFCLK labels are U12/U11 side at RC — not AR32/AT32 (DDR refclk)
+- [x] PERST# direction: out from RC zone, in to EP zone
 - [x] No Ethernet/QSFP nets mixed into PCIe sheet
 - [x] Netlist export cross-checked after ERC pass (rev 0.3 — see `netlist_xdc_audit.md`)

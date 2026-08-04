@@ -17,7 +17,7 @@
     (effects (font (size 2.54 2.54) bold) (justify center))
     (uuid "f1000000-0000-4000-8000-000000000010")
   )
-  (text "FMC1/FMC2 HPC on AXKU15 branch only — electrically isolated from PCIe zone"
+  (text "FMC1/FMC2 HPC on RC branch only — electrically isolated from PCIe zone"
     (at 76.2 88.9 0)
     (effects (font (size 1.27 1.27)) (justify center))
     (uuid "f1000000-0000-4000-8000-000000000011")

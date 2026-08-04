@@ -1,2 +1,0 @@
-Found 0 violations
-Saved ERC Report to /Users/jingyili/Downloads/Cursor/matriq-pcie-rc-ep/docs/phase6_pcb/outputs/industrial_viz_univ_x16/reports/erc_hier.rpt

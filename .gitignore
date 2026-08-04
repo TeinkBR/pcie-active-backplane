@@ -4,3 +4,7 @@ node_modules/
 
 viz/_tmp/
 viz/_mcp_export/
+
+hardware/**/out/
+*.bak_pre_*
+.kicad-mcp/

@@ -7,7 +7,7 @@ import uuid
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PCB = ROOT / "matriq_univ_pcie_x16_4layer.kicad_pcb"
+PCB = ROOT / "pcie_active_backplane_x16_4layer.kicad_pcb"
 SHEET20 = ROOT / "sheets" / "20_pcie_interconnect.kicad_sch"
 SHEET10 = ROOT / "sheets" / "10_power_entry.kicad_sch"
 ROOT_SCH = ROOT / "sheets" / "00_hierarchical_root.kicad_sch"
