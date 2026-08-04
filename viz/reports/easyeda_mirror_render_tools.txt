@@ -1,0 +1,4 @@
+pcb-stackup 4.2.8 + whats-that-gerber (Node v25.2.1)
+Chrome headless screenshots with MIRROR ONLY banner
+Source CAM zip SHA-256 55f70dba09da4334e8f98666bc8ed1e4827c439e90be326436f4ba6bd1e52173
+Legacy FireBird×8 fab pin ed41676f… untouched

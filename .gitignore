@@ -1,0 +1,5 @@
+.DS_Store
+**/node_modules/
+**/*-backups/
+*.bak
+fp-info-cache

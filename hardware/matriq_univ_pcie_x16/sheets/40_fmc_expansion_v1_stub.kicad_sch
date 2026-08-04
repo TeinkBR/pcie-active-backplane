@@ -1,0 +1,25 @@
+(kicad_sch
+  (version 20250114)
+  (generator "martriq-kicad-backplane")
+  (generator_version "9.0")
+  (uuid "f1000000-0000-4000-8000-000000000001")
+  (paper "A4")
+  (title_block
+    (title "40 — FMC Expansion (v1 STUB)")
+    (date "2026-07-09")
+    (rev "stub")
+    (comment 1 "NOT IN v0 BOM")
+    (comment 2 "See ARCHITECTURE.md FMC v1 section")
+  )
+  (lib_symbols)
+  (text "DEFERRED TO v1"
+    (at 76.2 69.85 0)
+    (effects (font (size 2.54 2.54) bold) (justify center))
+    (uuid "f1000000-0000-4000-8000-000000000010")
+  )
+  (text "FMC1/FMC2 HPC on AXKU15 branch only — electrically isolated from PCIe zone"
+    (at 76.2 88.9 0)
+    (effects (font (size 1.27 1.27)) (justify center))
+    (uuid "f1000000-0000-4000-8000-000000000011")
+  )
+)
