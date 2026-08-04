@@ -1,0 +1,1113 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "554cd3a8-022b-4440-b251-46a53b8c9709")
+	(paper "A1")
+	(title_block
+		(title "50 — PRODUCT BROCHURE (PRESENTATION ONLY) · PCIe Active Backplane ×16")
+		(date "2026-08-04")
+		(rev "2.3-brochure")
+		(company "TeinkBR")
+		(comment 1 "NOT ELECTRICAL SoT — hier sheets 10/20/25 remain netlist authority")
+		(comment 2 "Gallery hero composite: power L→R + RC↔EP stubs + REFCLK/PERST")
+		(comment 3 "IP fence: no third-party cable-riser clone; diagrammatic only")
+		(comment 4 "Do not link into 00_hierarchical_root; do not fab from this sheet")
+	)
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 20.0000 18.0000) (xy 800.0000 18.0000) (xy 800.0000 55.0000) (xy 20.0000 55.0000) (xy 20.0000 18.0000)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+		)
+		(uuid "7bc5378b-6a3a-4f83-8f03-3ab3f5cb9b4e")
+	)
+	(text "PRESENTATION ONLY — NOT ELECTRICAL SoT"
+		(exclude_from_sim no)
+		(at 25.0000 30.0000 0)
+		(effects
+			(font
+				(size 3.5 3.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "c0804cd2-9b83-48e4-9eb5-21a62ae98be8")
+	)
+	(text "Electrical SoT = hierarchical sheets 10_power_entry / 20_pcie_interconnect / 25_refclk_hcsl"
+		(exclude_from_sim no)
+		(at 25.0000 42.0000 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "5aa58203-d54c-435f-936d-5e24f23da7a2")
+	)
+	(text "TeinkBR · PCIe Active Backplane ×16 · Gallery hero  ·  IP fence: no third-party cable-riser artwork or Gerber clone"
+		(exclude_from_sim no)
+		(at 25.0000 52.0000 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "3df124fc-898f-427e-b3ed-da075649a83e")
+	)
+	(polyline
+		(pts
+			(xy 20.0000 65.0000) (xy 250.0000 65.0000) (xy 250.0000 505.0000) (xy 20.0000 505.0000) (xy 20.0000 65.0000)
+		)
+		(stroke
+			(width 0.508)
+			(type dash)
+		)
+		(uuid "e4f77679-4847-42fe-861e-97c4ceef3c43")
+	)
+	(polyline
+		(pts
+			(xy 260.0000 65.0000) (xy 590.0000 65.0000) (xy 590.0000 505.0000) (xy 260.0000 505.0000) (xy 260.0000 65.0000)
+		)
+		(stroke
+			(width 0.508)
+			(type dash)
+		)
+		(uuid "d5b34c95-5c8a-46d4-8c55-af33ea8c2775")
+	)
+	(polyline
+		(pts
+			(xy 600.0000 65.0000) (xy 800.0000 65.0000) (xy 800.0000 505.0000) (xy 600.0000 505.0000) (xy 600.0000 65.0000)
+		)
+		(stroke
+			(width 0.508)
+			(type dash)
+		)
+		(uuid "ccfc6a22-9c5f-4c11-9662-db43d5be0c18")
+	)
+	(text "POWER  ·  L→R (~30%)"
+		(exclude_from_sim no)
+		(at 28.0000 78.0000 0)
+		(effects
+			(font
+				(size 2.6 2.6)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "1ab86411-5129-4fbf-a6a4-08519dab1c38")
+	)
+	(text "Sheet 10 excerpt (diagrammatic)"
+		(exclude_from_sim no)
+		(at 28.0000 88.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "b058762f-3d27-4162-bea4-bccd2eac9dee")
+	)
+	(polyline
+		(pts
+			(xy 30.0000 100.0000) (xy 95.0000 100.0000) (xy 95.0000 140.0000) (xy 30.0000 140.0000) (xy 30.0000 100.0000)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "31dd29d1-01db-4f5f-ade5-0f721e85e2f9")
+	)
+	(text "J1 brick +12V"
+		(exclude_from_sim no)
+		(at 32.5000 120.8000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f286bce6-4f17-4541-8588-64f424a5e5e9")
+	)
+	(polyline
+		(pts
+			(xy 105.0000 100.0000) (xy 170.0000 100.0000) (xy 170.0000 140.0000) (xy 105.0000 140.0000) (xy 105.0000 100.0000)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "c465ef9c-a718-40eb-a6dc-0d4b195c8976")
+	)
+	(text "J4 aux +12V"
+		(exclude_from_sim no)
+		(at 107.5000 120.8000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5a79ff9b-b064-459a-a5eb-5f582e02966c")
+	)
+	(polyline
+		(pts
+			(xy 30.0000 155.0000) (xy 170.0000 155.0000) (xy 170.0000 195.0000) (xy 30.0000 195.0000) (xy 30.0000 155.0000)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "e831c748-d26a-4ebd-903f-5bea840c5dd2")
+	)
+	(text "Fuse / protect / OR"
+		(exclude_from_sim no)
+		(at 32.5000 175.8000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5bc7fe04-947c-4ef5-a606-238a947e4406")
+	)
+	(polyline
+		(pts
+			(xy 30.0000 210.0000) (xy 95.0000 210.0000) (xy 95.0000 255.0000) (xy 30.0000 255.0000) (xy 30.0000 210.0000)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "ba090411-8f6b-4d44-9039-626edc476f7f")
+	)
+	(text "U1 SW → RC"
+		(exclude_from_sim no)
+		(at 32.5000 233.3000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "19aa7dde-4a5b-4052-8ab2-735511fae26b")
+	)
+	(polyline
+		(pts
+			(xy 105.0000 210.0000) (xy 170.0000 210.0000) (xy 170.0000 255.0000) (xy 105.0000 255.0000) (xy 105.0000 210.0000)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "de5b6b0f-7b72-418d-9936-8fc34a274c40")
+	)
+	(text "U2 SW → EP"
+		(exclude_from_sim no)
+		(at 107.5000 233.3000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "fa8a81f5-3cc1-4315-a4ef-90d8d4f71f9a")
+	)
+	(polyline
+		(pts
+			(xy 30.0000 270.0000) (xy 95.0000 270.0000) (xy 95.0000 315.0000) (xy 30.0000 315.0000) (xy 30.0000 270.0000)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "5f836d3b-b57e-4ef4-aea9-b118dc9891b7")
+	)
+	(text "U4 buck 3V3"
+		(exclude_from_sim no)
+		(at 32.5000 293.3000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "dbcf0ad7-068c-4202-8c28-0f71f0d84465")
+	)
+	(polyline
+		(pts
+			(xy 105.0000 270.0000) (xy 170.0000 270.0000) (xy 170.0000 315.0000) (xy 105.0000 315.0000) (xy 105.0000 270.0000)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "866006e7-8590-4da1-bc79-ad19e65edaec")
+	)
+	(text "U5 buck 3V3"
+		(exclude_from_sim no)
+		(at 107.5000 293.3000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ac66b2b2-e4b4-453c-9f23-7b4d5d04c979")
+	)
+	(polyline
+		(pts
+			(xy 30.0000 330.0000) (xy 95.0000 330.0000) (xy 95.0000 375.0000) (xy 30.0000 375.0000) (xy 30.0000 330.0000)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "f71b1a53-b853-4d63-a3d9-ad834a7029ed")
+	)
+	(text "SLOT_RC_12V"
+		(exclude_from_sim no)
+		(at 32.5000 353.3000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "24dd674e-63ed-4979-acbc-8b279a396b37")
+	)
+	(polyline
+		(pts
+			(xy 105.0000 330.0000) (xy 170.0000 330.0000) (xy 170.0000 375.0000) (xy 105.0000 375.0000) (xy 105.0000 330.0000)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "35a38c61-1c6a-40f0-a12b-b8d985e07a73")
+	)
+	(text "SLOT_EP_12V"
+		(exclude_from_sim no)
+		(at 107.5000 353.3000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f577ef22-9973-4b5c-bb4d-705bc4fce78f")
+	)
+	(polyline
+		(pts
+			(xy 30.0000 390.0000) (xy 95.0000 390.0000) (xy 95.0000 435.0000) (xy 30.0000 435.0000) (xy 30.0000 390.0000)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "25036f0e-0a96-4eb3-8627-890f1c8d1a38")
+	)
+	(text "SLOT_RC_3V3"
+		(exclude_from_sim no)
+		(at 32.5000 413.3000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ed63e90e-7ce8-4637-96e9-1e8516062b8f")
+	)
+	(polyline
+		(pts
+			(xy 105.0000 390.0000) (xy 170.0000 390.0000) (xy 170.0000 435.0000) (xy 105.0000 435.0000) (xy 105.0000 390.0000)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "fa86aba1-6dea-4371-a42d-de59a470b71d")
+	)
+	(text "SLOT_EP_3V3"
+		(exclude_from_sim no)
+		(at 107.5000 413.3000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5d7b1c19-2773-4d2a-9643-c0170ca27058")
+	)
+	(text "VIN_12V domain"
+		(exclude_from_sim no)
+		(at 175.0000 175.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "73237201-9f61-45ae-90b8-e592467f8267")
+	)
+	(text "+12V / +3.3V / GND → CEM fingers"
+		(exclude_from_sim no)
+		(at 28.0000 455.0000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "fc8519a4-49ff-4b3b-ab27-0b40ac4e2e59")
+	)
+	(text "Never 12-only EP · Mode B isolation"
+		(exclude_from_sim no)
+		(at 28.0000 470.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "23b4469f-6a1e-4166-ba33-2d92f7a08215")
+	)
+	(text "L→R: entry → OR → switch → buck → slots"
+		(exclude_from_sim no)
+		(at 28.0000 485.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "6130f13d-5879-4992-8127-6ff8c5785d5d")
+	)
+	(text "RC ↔ EP INTERCONNECT  ·  (~45%)"
+		(exclude_from_sim no)
+		(at 268.0000 78.0000 0)
+		(effects
+			(font
+				(size 2.6 2.6)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d185aee1-96fd-4b72-b4c0-e536d812a419")
+	)
+	(text "Sheet 20 story — bank stubs (not pin encyclopedia)"
+		(exclude_from_sim no)
+		(at 268.0000 88.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "b4ea5441-2836-4403-8cc2-4719f368cf35")
+	)
+	(polyline
+		(pts
+			(xy 275.0000 100.0000) (xy 345.0000 100.0000) (xy 345.0000 470.0000) (xy 275.0000 470.0000) (xy 275.0000 100.0000)
+		)
+		(stroke
+			(width 0.635)
+			(type solid)
+		)
+		(uuid "d8a7906b-4e1f-4cd5-af3c-c6cccbe5b5ae")
+	)
+	(text "J2 RC"
+		(exclude_from_sim no)
+		(at 285.0000 115.0000 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d0e032ad-caa6-4b2c-b311-281d7d26c88d")
+	)
+	(text "Root Complex"
+		(exclude_from_sim no)
+		(at 285.0000 128.0000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "efc50496-29e7-4b9f-86c8-d69b4920f757")
+	)
+	(text "edge / carrier"
+		(exclude_from_sim no)
+		(at 285.0000 140.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "3f39c66d-1a9b-43fb-b4ec-54cd0f874da9")
+	)
+	(polyline
+		(pts
+			(xy 505.0000 100.0000) (xy 575.0000 100.0000) (xy 575.0000 470.0000) (xy 505.0000 470.0000) (xy 505.0000 100.0000)
+		)
+		(stroke
+			(width 0.635)
+			(type solid)
+		)
+		(uuid "ec58c9be-b8c7-4628-8157-6d89b5f2fb77")
+	)
+	(text "J3 EP"
+		(exclude_from_sim no)
+		(at 515.0000 115.0000 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "cd578fb6-ab17-4196-b50e-6bd6e19f52bd")
+	)
+	(text "Endpoint CEM ×16"
+		(exclude_from_sim no)
+		(at 515.0000 128.0000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "56dfe7af-86f1-4720-adf6-b8bed00d7748")
+	)
+	(text "(×8 cards OK)"
+		(exclude_from_sim no)
+		(at 515.0000 140.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "0c39bf11-4908-462a-a2e8-6ec796885aa4")
+	)
+	(polyline
+		(pts
+			(xy 360.0000 155.0000) (xy 490.0000 155.0000) (xy 490.0000 195.0000) (xy 360.0000 195.0000) (xy 360.0000 155.0000)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "143cec66-fca6-4ba8-8177-8088d4f8860b")
+	)
+	(text "Bank 0–3"
+		(exclude_from_sim no)
+		(at 370.0000 165.0000 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a4cf58af-de2f-44d6-a4a5-9979d678b269")
+	)
+	(text "TX↔RX stubs ×4"
+		(exclude_from_sim no)
+		(at 370.0000 180.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "babbe530-a700-4d8c-87ad-ec1415245a37")
+	)
+	(polyline
+		(pts
+			(xy 345.0000 175.0000) (xy 360.0000 175.0000)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(uuid "4eb800cd-c016-4102-8b07-d091893c6805")
+	)
+	(polyline
+		(pts
+			(xy 490.0000 175.0000) (xy 505.0000 175.0000)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(uuid "8329d363-f0de-44c1-9629-d41bc33f71bb")
+	)
+	(polyline
+		(pts
+			(xy 360.0000 220.0000) (xy 490.0000 220.0000) (xy 490.0000 260.0000) (xy 360.0000 260.0000) (xy 360.0000 220.0000)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "ea171d0a-5b18-4c0b-876d-de557911a32c")
+	)
+	(text "Bank 4–7"
+		(exclude_from_sim no)
+		(at 370.0000 230.0000 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "bc509242-1419-4905-83fc-8e84790894f6")
+	)
+	(text "TX↔RX stubs ×4"
+		(exclude_from_sim no)
+		(at 370.0000 245.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "5c789193-f3dd-455b-a04f-358621138abc")
+	)
+	(polyline
+		(pts
+			(xy 345.0000 240.0000) (xy 360.0000 240.0000)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(uuid "a3e84b30-4452-453a-a358-c01eb8ea74cc")
+	)
+	(polyline
+		(pts
+			(xy 490.0000 240.0000) (xy 505.0000 240.0000)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(uuid "8643c170-2d40-4bbf-b491-5e6884955bd2")
+	)
+	(polyline
+		(pts
+			(xy 360.0000 285.0000) (xy 490.0000 285.0000) (xy 490.0000 325.0000) (xy 360.0000 325.0000) (xy 360.0000 285.0000)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "c915d22c-bc8f-41e4-8205-a69cf04fa334")
+	)
+	(text "Bank 8–11"
+		(exclude_from_sim no)
+		(at 370.0000 295.0000 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f43958d8-1017-4d47-9dc4-28e744719545")
+	)
+	(text "TX↔RX stubs ×4"
+		(exclude_from_sim no)
+		(at 370.0000 310.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "0706fcec-9cf9-4b91-971c-15db5a3bd72e")
+	)
+	(polyline
+		(pts
+			(xy 345.0000 305.0000) (xy 360.0000 305.0000)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(uuid "e6c4ed42-2816-4324-b32c-c328f40bf196")
+	)
+	(polyline
+		(pts
+			(xy 490.0000 305.0000) (xy 505.0000 305.0000)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(uuid "865af29a-868f-4a03-adc7-ad80947e5ae3")
+	)
+	(polyline
+		(pts
+			(xy 360.0000 350.0000) (xy 490.0000 350.0000) (xy 490.0000 390.0000) (xy 360.0000 390.0000) (xy 360.0000 350.0000)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "55dd7b0d-9c03-4488-9260-a422f2f967d4")
+	)
+	(text "Bank 12–15"
+		(exclude_from_sim no)
+		(at 370.0000 360.0000 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4ca60063-f30c-498f-bb14-7cb995f409b6")
+	)
+	(text "TX↔RX stubs ×4"
+		(exclude_from_sim no)
+		(at 370.0000 375.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "d8c79b1d-8955-47ff-a789-babf1704bac8")
+	)
+	(polyline
+		(pts
+			(xy 345.0000 370.0000) (xy 360.0000 370.0000)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(uuid "960f6250-8244-48c9-8f1c-fa5572b47d16")
+	)
+	(polyline
+		(pts
+			(xy 490.0000 370.0000) (xy 505.0000 370.0000)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(uuid "9e0fda52-28cf-48e6-a9e8-aac3068791f9")
+	)
+	(polyline
+		(pts
+			(xy 360.0000 410.0000) (xy 490.0000 410.0000) (xy 490.0000 485.0000) (xy 360.0000 485.0000) (xy 360.0000 410.0000)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+		)
+		(uuid "e8bc8157-adc5-422d-8ed1-72b168059918")
+	)
+	(text "Tx↔Rx CROSS"
+		(exclude_from_sim no)
+		(at 370.0000 425.0000 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "2ec315cd-0184-4724-a129-e2e08bb7007b")
+	)
+	(text "RC-perspective nets"
+		(exclude_from_sim no)
+		(at 370.0000 440.0000 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f7d3305e-f1ba-400a-94ca-f70fcbe48f01")
+	)
+	(text "RC TX → EP RX"
+		(exclude_from_sim no)
+		(at 370.0000 455.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "168a51c4-56ab-4869-9efc-05fec381e6a1")
+	)
+	(text "EP TX → RC RX"
+		(exclude_from_sim no)
+		(at 370.0000 468.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "76bfd15f-1948-40cb-a26f-e3757afa4623")
+	)
+	(text "AC-cap on TX: on endpoint cards (backplane DC-transparent)"
+		(exclude_from_sim no)
+		(at 268.0000 490.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "2ec665bd-3b3e-44c8-9f6c-8408e42f617c")
+	)
+	(text "REFCLK / PERST  ·  (~25%)"
+		(exclude_from_sim no)
+		(at 608.0000 78.0000 0)
+		(effects
+			(font
+				(size 2.4 2.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6ee55942-28d8-4722-a456-12af2211fd70")
+	)
+	(text "Sheet 25 + sideband callouts"
+		(exclude_from_sim no)
+		(at 608.0000 88.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "cf8b3c6d-6ee7-451d-96bb-d195e6d6ae31")
+	)
+	(polyline
+		(pts
+			(xy 610.0000 100.0000) (xy 790.0000 100.0000) (xy 790.0000 210.0000) (xy 610.0000 210.0000) (xy 610.0000 100.0000)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(uuid "784f332b-66f5-4d06-84cd-a863015a253c")
+	)
+	(text "Y1  100 MHz HCSL"
+		(exclude_from_sim no)
+		(at 620.0000 118.0000 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "e4412c16-d6af-4ec6-ae58-e195f31218f4")
+	)
+	(text "Option A · SiT9365-class"
+		(exclude_from_sim no)
+		(at 620.0000 135.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "5c491bb9-acc8-41e8-bdc6-513c889f185e")
+	)
+	(text "PCIE_REFCLK_P/N"
+		(exclude_from_sim no)
+		(at 620.0000 152.0000 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "bf5055a1-7f6e-4baa-9f8f-9c97196de6e2")
+	)
+	(text "Common clock → both slots"
+		(exclude_from_sim no)
+		(at 620.0000 168.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "4edae979-db79-4a39-934c-1938dc64feb2")
+	)
+	(text "NO multi-drop Y-split"
+		(exclude_from_sim no)
+		(at 620.0000 185.0000 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "19dfa500-96dd-4b66-bf0e-94754c079b3a")
+	)
+	(text "Series policy on sheet 25"
+		(exclude_from_sim no)
+		(at 620.0000 200.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "986d0549-6492-4d72-acad-830cb2c29ee0")
+	)
+	(polyline
+		(pts
+			(xy 610.0000 230.0000) (xy 790.0000 230.0000) (xy 790.0000 330.0000) (xy 610.0000 330.0000) (xy 610.0000 230.0000)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+		)
+		(uuid "3c0bde78-e536-4c08-9743-66ec6d32426e")
+	)
+	(text "PERST#"
+		(exclude_from_sim no)
+		(at 620.0000 250.0000 0)
+		(effects
+			(font
+				(size 2.0 2.0)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "1e825ace-c659-47df-8e32-4f732dbe0fc3")
+	)
+	(text "RC → EP (platform reset)"
+		(exclude_from_sim no)
+		(at 620.0000 270.0000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left)
+		)
+		(uuid "7d55b09f-648d-4523-b5cd-55904f68c272")
+	)
+	(text "Hold until rails + REFCLK stable"
+		(exclude_from_sim no)
+		(at 620.0000 288.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "bd16e759-d311-4712-bf45-73a4f2fe292e")
+	)
+	(text "(timing on SoT — no fake numbers)"
+		(exclude_from_sim no)
+		(at 620.0000 305.0000 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "059b44dc-931a-4822-9ff6-fa23b5be50d1")
+	)
+	(text "PCIE_PERST_N"
+		(exclude_from_sim no)
+		(at 620.0000 320.0000 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a6202a99-d550-4c07-af15-aa8f60777a82")
+	)
+	(polyline
+		(pts
+			(xy 610.0000 350.0000) (xy 790.0000 350.0000) (xy 790.0000 455.0000) (xy 610.0000 455.0000) (xy 610.0000 350.0000)
+		)
+		(stroke
+			(width 0.508)
+			(type dash)
+		)
+		(uuid "2f43ced4-57bc-408f-9681-ccfd24edb53e")
+	)
+	(text "PG / sequencing footnote"
+		(exclude_from_sim no)
+		(at 620.0000 368.0000 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "589c5b1b-3ab8-498e-a12b-b7ea1d08d06e")
+	)
+	(text "1. Brick + optional aux"
+		(exclude_from_sim no)
+		(at 620.0000 388.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "1aee5a6e-cb5f-4aac-ba91-008f9fab5ab6")
+	)
+	(text "2. Slot 12V → bucks → 3V3"
+		(exclude_from_sim no)
+		(at 620.0000 405.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "9dd16cd2-5782-4b7f-b78a-0d693f90b44f")
+	)
+	(text "3. REFCLK stable"
+		(exclude_from_sim no)
+		(at 620.0000 422.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "040f757f-8779-46c1-8466-515cfd63e8dd")
+	)
+	(text "4. Deassert PERST# → enum"
+		(exclude_from_sim no)
+		(at 620.0000 439.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "64243fe1-480d-4303-b815-cba20d519f39")
+	)
+	(text "Cold-mate only · no hot-plug"
+		(exclude_from_sim no)
+		(at 608.0000 475.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "fcf44919-049f-4ee0-abc5-950fdffd6bfe")
+	)
+	(text "No SI/lab PASS · no CEM cert"
+		(exclude_from_sim no)
+		(at 608.0000 490.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "b98505b1-2d33-4c1f-8cfe-8b2a21f65132")
+	)
+	(polyline
+		(pts
+			(xy 20.0000 515.0000) (xy 800.0000 515.0000)
+		)
+		(stroke
+			(width 0.381)
+			(type solid)
+		)
+		(uuid "60076b99-b576-4095-abda-56c5c789c0d1")
+	)
+	(text "SoT: sheets/10_power_entry · 20_pcie_interconnect · 25_refclk_hcsl"
+		(exclude_from_sim no)
+		(at 20.0000 528.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "fa9e6942-44c5-401b-8e45-70ce96beb69f")
+	)
+	(text "TeinkBR · PCIe Active Backplane · Rev 2.3-brochure · 2026-08-04 · Gallery hero — not fab package"
+		(exclude_from_sim no)
+		(at 20.0000 542.0000 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "a00051fe-65dd-4824-94b8-6efa3b2528c4")
+	)
+	(text "IP FENCE: independent TeinkBR redraw · open-peer presentation patterns only"
+		(exclude_from_sim no)
+		(at 20.0000 556.0000 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "0e9b34fe-3ade-45c5-aad6-650bfecdc75e")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

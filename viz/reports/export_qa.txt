@@ -19,6 +19,9 @@ OK viz/pdf/per_sheet/30_debug_testpoints.pdf p0 MediaBox=297.00x210.01mm matches
 OK 41_fmc_expansion.svg content-bbox [10.000,10.000,287.771,200.007] inside A4 inset 5mm viewBox=297.0022x210.0072 size=299598
 OK viz/pdf/41_fmc_expansion.pdf p0 MediaBox=297.00x210.01mm matches sch paper A4 size=52868
 OK viz/pdf/per_sheet/41_fmc_expansion.pdf p0 MediaBox=297.00x210.01mm matches sch paper A4 size=52868
+OK 50_product_brochure_A1.svg content-bbox [20.000,18.000,800.000,556.697] inside A1 inset 5mm viewBox=840.9940x594.0044 size=626583
+OK viz/pdf/50_product_brochure_A1.pdf p0 MediaBox=840.99x594.00mm matches sch paper A1 size=149469
+OK viz/pdf/brochure_product_A1.pdf p0 MediaBox=840.99x594.00mm matches sch paper A1 size=149469
 OK render 00_hierarchical_root.png size=108977
 OK render 10_power_entry.png size=167718
 OK render 20_pcie_interconnect.png size=403989
@@ -36,12 +39,15 @@ OK render sch_20_pcie.png size=403989
 OK render sch_25_refclk.png size=76343
 OK render sch_30_debug.png size=67032
 OK render sch_41_fmc.png size=71087
+OK render sch_brochure_product.png size=259999
 OK render 00_hierarchical_root.pdf size=106019
 OK render 10_power_entry.pdf size=154140
 OK render 20_pcie_interconnect.pdf size=386562
 OK render 25_refclk_hcsl.pdf size=70370
 OK render 30_debug_testpoints.pdf size=56017
 OK render 41_fmc_expansion.pdf size=52868
+OK render 50_product_brochure_A1.pdf size=149469
+OK render brochure_product_A1.pdf size=149469
 OK customer_sheets.pdf multipage mixed papers=['A4', 'A3', 'A3', 'A4', 'A4', 'A4'] size=823486
 OK hierarchical_full.pdf multipage mixed papers=['A4', 'A3', 'A3', 'A4', 'A4', 'A4'] size=823486
 OK 00_hierarchical_root-Debug TPs.svg size=65574 (stub/non-primary)

@@ -5,11 +5,13 @@
 
 ## How to view
 
-1. Schematics (correct paper per sheet): [`pdf/per_sheet/`](pdf/per_sheet/) — A4 root/refclk/debug/FMC; **A3** `10_power_entry` / `20_pcie_interconnect`
-2. Multipage bundle: [`pdf/customer_sheets.pdf`](pdf/customer_sheets.pdf) (= [`hierarchical_full.pdf`](pdf/hierarchical_full.pdf)) — **mixed A4+A3** pages rebuilt from `per_sheet/` (not a silent A4 dump of A3 children)
-3. PNG gallery: [`img/`](img/) — `sch_*.png`, KiCad board previews (`pcb_top.png`, `pcb_bottom.png`, silk)
-4. Integrity: [`SHA256SUMS`](SHA256SUMS)
-5. Export QA: [`reports/export_qa.txt`](reports/export_qa.txt) must read **EXPORT_QA PASS** (content-bbox)
+1. **Gallery hero (product story):** [`img/sch_brochure_product.png`](img/sch_brochure_product.png) + [`pdf/brochure_product_A1.pdf`](pdf/brochure_product_A1.pdf) — A1 PRESENTATION ONLY composite; **not** electrical SoT
+2. Hierarchy map (not product story): [`img/sch_00_root.png`](img/sch_00_root.png)
+3. Schematics (correct paper per sheet): [`pdf/per_sheet/`](pdf/per_sheet/) — A4 root/refclk/debug/FMC; **A3** `10_power_entry` / `20_pcie_interconnect`
+4. Multipage bundle: [`pdf/customer_sheets.pdf`](pdf/customer_sheets.pdf) (= [`hierarchical_full.pdf`](pdf/hierarchical_full.pdf)) — **mixed A4+A3** pages rebuilt from `per_sheet/` (not a silent A4 dump of A3 children)
+5. PNG gallery: [`img/`](img/) — `sch_*.png`, KiCad board previews (`pcb_top.png`, `pcb_bottom.png`, silk)
+6. Integrity: [`SHA256SUMS`](SHA256SUMS)
+7. Export QA: [`reports/export_qa.txt`](reports/export_qa.txt) must read **EXPORT_QA PASS** (content-bbox)
 
 ## Board previews
 

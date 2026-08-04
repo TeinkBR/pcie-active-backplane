@@ -47,6 +47,17 @@ CUSTOMER_SHEETS = (
     "41_fmc_expansion",
 )
 
+# Gallery-hero brochure (presentation-only; lives under brochure/, not sheets/)
+BROCHURE_SHEETS: dict[str, Path] = {
+    "50_product_brochure_A1": (
+        REPO
+        / "hardware"
+        / "pcie_active_backplane_x16"
+        / "brochure"
+        / "50_product_brochure_A1.kicad_sch"
+    ),
+}
+
 BRAND_BAN = re.compile(
     r"MatriQ|matriq|ADT[\s\-_/]|R33(?:VF)?|FireBird|AXKU15",
     re.IGNORECASE,
@@ -421,10 +432,11 @@ def check_customer_svg(
     svg_dir: Path,
     sheets_dir: Path,
     margin: float,
+    sch_path: Path | None = None,
 ) -> list[str]:
     lines: list[str] = []
     svg_path = svg_dir / f"{sheet}.svg"
-    sch_path = sheets_dir / f"{sheet}.kicad_sch"
+    sch_path = sch_path or (sheets_dir / f"{sheet}.kicad_sch")
 
     if not svg_path.is_file():
         lines.append(f"FAIL {sheet}.svg missing")
@@ -510,9 +522,10 @@ def check_customer_pdf(
     pdf_dir: Path,
     sheets_dir: Path,
     also_per_sheet: bool = True,
+    sch_path: Path | None = None,
 ) -> list[str]:
     lines: list[str] = []
-    sch_path = sheets_dir / f"{sheet}.kicad_sch"
+    sch_path = sch_path or (sheets_dir / f"{sheet}.kicad_sch")
     paper = parse_paper_from_sch(sch_path) if sch_path.is_file() else None
     if not paper:
         lines.append(f"FAIL {sheet} PDF: cannot read sch paper")
@@ -525,6 +538,9 @@ def check_customer_pdf(
     candidates = [pdf_dir / f"{sheet}.pdf"]
     if also_per_sheet:
         candidates.append(pdf_dir / "per_sheet" / f"{sheet}.pdf")
+    # Brochure hero alias used by gallery publish
+    if sheet == "50_product_brochure_A1":
+        candidates.append(pdf_dir / "brochure_product_A1.pdf")
 
     seen: set[Path] = set()
     for pdf_path in candidates:
@@ -653,6 +669,21 @@ def run(args: argparse.Namespace) -> int:
             if line.startswith("FAIL"):
                 fail += 1
         for line in check_customer_pdf(sheet, args.pdf_dir, args.sheets_dir):
+            lines.append(line)
+            if line.startswith("FAIL"):
+                fail += 1
+
+    # Brochure hero (presentation-only; sch under brochure/)
+    for sheet, sch_path in BROCHURE_SHEETS.items():
+        for line in check_customer_svg(
+            sheet, args.svg_dir, args.sheets_dir, args.margin, sch_path=sch_path
+        ):
+            lines.append(line)
+            if line.startswith("FAIL"):
+                fail += 1
+        for line in check_customer_pdf(
+            sheet, args.pdf_dir, args.sheets_dir, also_per_sheet=False, sch_path=sch_path
+        ):
             lines.append(line)
             if line.startswith("FAIL"):
                 fail += 1

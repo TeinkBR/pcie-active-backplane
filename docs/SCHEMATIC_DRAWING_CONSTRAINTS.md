@@ -72,6 +72,18 @@ Internal aliases map **AXKU15 → RC (J2)** and **FireBird → EP (J3)**. Skip p
 - Future / stub sheets (e.g. FMC) carry a clear demotion banner.
 - CEM hygiene: A/B rows, CEM pin names; keepouts on Cmts/Dwgs not silk; re-type pins for backplane ERC.
 
+## Brochure hero (gallery #1 — presentation only)
+
+- **Allowed:** standalone A1 composite at `hardware/pcie_active_backplane_x16/brochure/50_product_brochure_A1.kicad_sch` as the gallery **hero** product story.
+- **Must stay out of hierarchy:** do **not** add a sheet symbol on `00_hierarchical_root`; brochure is **not** electrical SoT / netlist / fab authority.
+- Loud banner: **PRESENTATION ONLY — electrical SoT = hierarchical sheets 10 / 20 / 25**.
+- Region map ~30 / 45 / 25: power L→R · RC↔EP bank stubs + Tx↔Rx (RC-perspective) · REFCLK/PERST callouts.
+- Mandatory callouts: Tx→Rx cross · AC-cap on TX · REFCLK 100 MHz HCSL (no multi-drop) · PERST# · +12V/+3.3V/GND · permanent NOT ELECTRICAL SoT stamp.
+- Diagrammatic CEM silhouettes / bank stubs OK; **no** incomplete MU CEM; **no** hollow U1–U4 reading map; **no** ADT/R33*/CPR clone.
+- Gallery: hero PNG/PDF = brochure; `sch_00_root` = hierarchy map (not product story).
+- MCP on brochure only: cosmetic ≥80 + `sch_visual_qa` + content-bbox export QA. **Deny** as brochure pass: `project_quality_gate*`, connectivity_gate, pcb_transfer, hier ERC on brochure. Hier root ERC must remain **0**.
+- Citations: `docs/research/BROCHURE_SCHEMATIC_SOURCES.md`; skill `pcie-backplane-brochure-drawing`; agent `brochure-schematic-drafter`.
+
 ## Mandatory MCP visual excellence loop (not CLI-only)
 
 CLI export / brand OCR is an adjunct — **not** a substitute for MCP loops.
@@ -97,8 +109,11 @@ Do **not** claim SI/lab PASS or CEM cert from drawing polish.
 ## Related
 
 - `docs/research/VISUAL_EXCELLENCE_SOURCES.md` — citations + SCH-*/PCB-* checklist
+- `docs/research/BROCHURE_SCHEMATIC_SOURCES.md` — brochure peer + standards index
 - `docs/PCB_LAYOUT_CONSTRAINTS.md` — copper / silk / SI documentation
 - `agent/skills/pcie-backplane-schematic-drawing/SKILL.md`
+- `agent/skills/pcie-backplane-brochure-drawing/SKILL.md`
 - `agent/skills/pcie-backplane-pcb-silk/SKILL.md`
 - `agent/agents/schematic-industrial-drafter.md`
+- `agent/agents/brochure-schematic-drafter.md`
 - `agent/rules/schematic-export-qa.mdc`

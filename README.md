@@ -29,8 +29,8 @@ Hardware and FPGA engineers who need a powered dual-CEM fixture to:
 2. Power tree: [`docs/POWER.md`](docs/POWER.md)  
 3. Lab sequence: [`docs/BRINGUP.md`](docs/BRINGUP.md)  
 4. Open CAD: `hardware/pcie_active_backplane_x16/` (SoT PCB `*_4layer.kicad_pcb`)  
-5. Previews: [`viz/README.md`](viz/README.md) — KiCad-authoritative board + sheet renders  
-6. GitHub browse mirror: [`gallery/`](gallery/) — synced from `viz/` (`img/`, `pdf/`, `pdf/per_sheet/`)
+5. Previews: [`viz/README.md`](viz/README.md) — **hero** = brochure product story; SoT sheets remain hierarchical 10/20/25  
+6. GitHub browse mirror: [`gallery/`](gallery/) — synced from `viz/` (`img/`, `pdf/`, `pdf/per_sheet/`); hero [`gallery/img/sch_brochure_product.png`](gallery/img/sch_brochure_product.png)
 
 ## Roles (fixed silk)
 
@@ -65,9 +65,12 @@ Cable-riser clone topologies, PCI-SIG CEM certification, Gen4, hot-plug, bidirec
 Schematic and silk drawing constraints live in:
 
 - [`docs/SCHEMATIC_DRAWING_CONSTRAINTS.md`](docs/SCHEMATIC_DRAWING_CONSTRAINTS.md)
+- [`docs/research/BROCHURE_SCHEMATIC_SOURCES.md`](docs/research/BROCHURE_SCHEMATIC_SOURCES.md)
 - [`agent/skills/pcie-backplane-schematic-drawing/SKILL.md`](agent/skills/pcie-backplane-schematic-drawing/SKILL.md)
+- [`agent/skills/pcie-backplane-brochure-drawing/SKILL.md`](agent/skills/pcie-backplane-brochure-drawing/SKILL.md)
 - [`agent/skills/pcie-backplane-pcb-silk/SKILL.md`](agent/skills/pcie-backplane-pcb-silk/SKILL.md)
 - [`agent/agents/schematic-industrial-drafter.md`](agent/agents/schematic-industrial-drafter.md)
+- [`agent/agents/brochure-schematic-drafter.md`](agent/agents/brochure-schematic-drafter.md)
 - [`agent/rules/schematic-export-qa.mdc`](agent/rules/schematic-export-qa.mdc)
 
 ## License
