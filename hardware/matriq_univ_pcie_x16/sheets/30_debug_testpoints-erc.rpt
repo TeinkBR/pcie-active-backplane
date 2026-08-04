@@ -1,0 +1,101 @@
+ERC report (2026-07-29T22:37:31+0800, Encoding UTF8)
+
+***** Sheet /
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.00 mm, 60.00 mm): Wire, length 130.19 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(30.00 mm, 60.00 mm): Hierarchical Label 'VIN_12V'
+[pin_not_connected]: Hierarchical label "VIN_12V" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(30.00 mm, 60.00 mm): Hierarchical Label 'VIN_12V'
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.00 mm, 70.00 mm): Wire, length 130.212 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(30.00 mm, 70.00 mm): Hierarchical Label 'SLOT_12V_AXKU15'
+[pin_not_connected]: Hierarchical label "SLOT_12V_AXKU15" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(30.00 mm, 70.00 mm): Hierarchical Label 'SLOT_12V_AXKU15'
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.00 mm, 80.00 mm): Wire, length 130.289 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(30.00 mm, 80.00 mm): Hierarchical Label 'SLOT_12V_FIREBIRD'
+[pin_not_connected]: Hierarchical label "SLOT_12V_FIREBIRD" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(30.00 mm, 80.00 mm): Hierarchical Label 'SLOT_12V_FIREBIRD'
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.00 mm, 90.00 mm): Wire, length 130.423 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(30.00 mm, 90.00 mm): Hierarchical Label 'SLOT_3V3_AXKU15'
+[pin_not_connected]: Hierarchical label "SLOT_3V3_AXKU15" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(30.00 mm, 90.00 mm): Hierarchical Label 'SLOT_3V3_AXKU15'
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.00 mm, 100.00 mm): Wire, length 130.612 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(30.00 mm, 100.00 mm): Hierarchical Label 'SLOT_3V3_FIREBIRD'
+[pin_not_connected]: Hierarchical label "SLOT_3V3_FIREBIRD" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(30.00 mm, 100.00 mm): Hierarchical Label 'SLOT_3V3_FIREBIRD'
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.00 mm, 110.00 mm): Wire, length 130.856 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(30.00 mm, 110.00 mm): Hierarchical Label 'PCIE_REFCLK_P'
+[pin_not_connected]: Hierarchical label "PCIE_REFCLK_P" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(30.00 mm, 110.00 mm): Hierarchical Label 'PCIE_REFCLK_P'
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.00 mm, 120.00 mm): Wire, length 131.156 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(30.00 mm, 120.00 mm): Hierarchical Label 'PCIE_PERST_N'
+[pin_not_connected]: Hierarchical label "PCIE_PERST_N" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(30.00 mm, 120.00 mm): Hierarchical Label 'PCIE_PERST_N'
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.00 mm, 130.00 mm): Wire, length 131.511 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(30.00 mm, 130.00 mm): Hierarchical Label 'GND'
+[pin_not_connected]: Hierarchical label "GND" in root sheet cannot be connected to non-existent parent sheet
+    ; error
+    @(30.00 mm, 130.00 mm): Hierarchical Label 'GND'
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(160.19 mm, 59.69 mm): Symbol TP1 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(160.19 mm, 72.39 mm): Symbol TP2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(160.19 mm, 85.09 mm): Symbol TP3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(160.19 mm, 97.79 mm): Symbol TP4 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(160.19 mm, 110.49 mm): Symbol TP8 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(160.19 mm, 123.19 mm): Symbol TP5 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(160.19 mm, 135.89 mm): Symbol TP6 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(160.19 mm, 148.59 mm): Symbol TP7 Pin 1 [1, Passive, Line]
+
+ ** ERC messages: 32  Errors 16  Warnings 16
