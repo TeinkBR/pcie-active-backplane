@@ -1,3 +1,6 @@
 gallery/reports/easyeda_tools/
 node_modules/
 .DS_Store
+
+viz/_tmp/
+viz/_mcp_export/

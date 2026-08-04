@@ -1,7 +1,8 @@
-# Backplane Bring-Up — Stages A / B / C
+# Bring-up — TeinkBR PCIe Active Backplane
 
-**Hardware:** Custom `matriq_univ_pcie_x16` v0  
-**Handoff agents:** [`martriq-kicad-bringup-validator`](../../../.cursor/agents/martriq-kicad-bringup-validator.md) → [`axku15-pcie-riser-hardware-auditor`](../../../.cursor/agents/axku15-pcie-riser-hardware-auditor.md) → [`axku15-quick-riser-enum-bench`](../../../.cursor/agents/axku15-quick-riser-enum-bench.md)
+Concise lab sequence. **No SI/lab PASS claims** — stages gate mechanical/power/sideband readiness only.
+
+**Hardware:** `hardware/pcie_active_backplane_x16/`
 
 ---
 
@@ -9,21 +10,21 @@
 
 **Power OFF.** Bench unpowered.
 
-| Step | Check | Pass criterion |
-|------|-------|----------------|
-| A1 | Shorts | No short `VIN_12V` → GND; no short between AXKU15/FireBird 12 V domains |
-| A2 | Continuity GND | < 0.5 Ω entry → both zones |
-| A3 | Fuse/eFuse | Correct rating; not blown |
-| A4 | Reverse-polarity | Simulate with DMM diode test if Schottky/MOSFET OR-ing |
+| Step | Check | Criterion |
+|------|-------|-----------|
+| A1 | Shorts | No short `VIN_12V` → GND; no short between RC/EP 12 V domains |
+| A2 | GND continuity | < 0.5 Ω entry → both zones |
+| A3 | Fuse / eFuse | Correct rating; not blown |
+| A4 | Reverse-polarity path | Diode/MOSFET OR orientation sane |
 
-**Power ON** (no FireBird, no AXKU15, or boards unpowered from slot — **entry only**).
+**Power ON** (cards unpowered or not installed — **entry only**).
 
-| Step | Check | Pass criterion |
-|------|-------|----------------|
-| A5 | `TP12V_IN` | 12 V ±5% |
-| A6 | `TP12V_A` / `TP12V_B` | Both rails present; no collapse under 100 mA load test |
-| A7 | `TP3V3` | 3.3 V ±5% if generated on backplane |
-| A8 | Power-good | PG signal asserts per design |
+| Step | Check | Criterion |
+|------|-------|-----------|
+| A5 | `TP12V_IN` / entry | 12 V ±5% |
+| A6 | Per-slot 12 V TPs | Present; no collapse under light load |
+| A7 | Per-slot 3.3 V | 3.3 V ±5% if generated on backplane |
+| A8 | Power-good | PG asserts per design |
 
 **Abort:** smoke, hot fuse, rail > ±10%, backfeed between domains.
 
@@ -31,38 +32,36 @@
 
 ## Stage B — Sideband (REFCLK / PERST#)
 
-**Preconditions:** Stage A PASS; AXKU15 JTAG programmed with RC bitstream using U12/U11 REFCLK ([`axku15_pcie.xdc`](../../../AXKU15_RC_RTL/constraints/axku15_pcie.xdc)).
+**Preconditions:** Stage A OK; RC programmed or ready with REFCLK constraints.
 
-| Step | Tool | Probe | Pass criterion |
-|------|------|-------|----------------|
-| B1 | DMM | REFCLK continuity edge ↔ FireBird end | < 2 Ω |
+| Step | Tool | Probe | Criterion |
+|------|------|-------|-----------|
+| B1 | DMM | REFCLK continuity RC↔EP | < 2 Ω |
 | B2 | DMM | PERST# continuity | < 2 Ω |
-| B3 | Scope | `TP_REFCLK` | ~100 MHz; not dead |
-| B4 | Scope | `TP_PERST` | Deassert (high) ≥100 ms after 12 V stable (CEM timing) |
-| B5 | DMM | Slot 12 V / 3.3 V at FireBird end | In spec |
+| B3 | Scope | REFCLK TP | ~100 MHz class; not dead |
+| B4 | Scope | PERST TP | Deassert (high) after 12 V stable (CEM timing class) |
+| B5 | DMM | Slot 12 V / 3.3 V at EP | In spec |
 
-**Does NOT prove:** lane SI, Gen2/Gen3 training, CXP path.
+**Does not prove:** lane SI, Gen2/Gen3 training, camera/data path.
 
 ---
 
-## Stage C — PCIe enumeration (FireBird)
+## Stage C — PCIe enumerate (class example)
 
-**Preconditions:** Stage B PASS; ORCA **OFF**; CXP disconnected.
+**Preconditions:** Stage B OK; data links (camera, etc.) disconnected if unused.
 
-| Step | Action | Pass criterion |
-|------|--------|----------------|
-| C1 | Mate FireBird on backplane (not host slot) | Mechanical seated |
-| C2 | J13 PEG | Apply 12 V **only if** required per [`PINMAP.md`](PINMAP.md) |
-| C3 | JTAG program | `axku15_rc.bit` or `axku15_minimal_rc.bit` |
-| C4 | Wait ≥30 s | Observe LEDs |
-| C5 | LED gate | D8 blink, **D7 ON**, **D11 ON** |
-| C6 | Optional CSR | Read `0x40010114` via hw_axi |
+| Step | Action | Criterion |
+|------|--------|-----------|
+| C1 | Mate RC + EP (cold) | Mechanically seated to silk roles |
+| C2 | Aux PEG / brick | Apply only if card requires per pinmap |
+| C3 | Program RC bitstream | KU15P-class RC image |
+| C4 | Wait ≥30 s | Observe card LEDs / host `lspci` |
+| C5 | Enum gate | EP appears or card link LEDs indicate train |
 
 | Outcome | Next |
 |---------|------|
-| D7+D11 PASS | CXP / camera phases per closed-loop plan |
-| D7 OFF | [`axku15-pcie-riser-hardware-auditor`](../../../.cursor/agents/axku15-pcie-riser-hardware-auditor.md) — SI / lane swap |
-| D7 ON, D11 OFF | PERST timing, FireBird power, RTL enum |
+| Enum OK | Application / camera phases per your closed-loop plan |
+| No link | Lane polarity, PERST timing, EP power, RC bitstream |
 
 ---
 
@@ -71,11 +70,11 @@
 ```text
 Date:
 Backplane rev:
-Stage A: PASS/FAIL — notes:
-Stage B: PASS/FAIL — REFCLK MHz, PERST ms:
-Stage C: PASS/FAIL — D7/D11/D8:
+Stage A: OK/FAIL — notes:
+Stage B: OK/FAIL — REFCLK MHz, PERST ms:
+Stage C: OK/FAIL — enum evidence:
 Bitstream:
-J13 PEG used: Y/N
+Aux/PEG used: Y/N
 ```
 
-Save logs to `hardware/matriq_univ_pcie_x16/reports/bringup_YYYYMMDD.md`.
+Save logs under `hardware/pcie_active_backplane_x16/reports/bringup_YYYYMMDD.md`.

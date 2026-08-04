@@ -1,0 +1,71 @@
+# Architecture — TeinkBR PCIe Active Backplane
+
+**CAD:** `hardware/pcie_active_backplane_x16/`  
+**SoT PCB:** `*_4layer.kicad_pcb`  
+**Rev intent:** Gen3×16 interconnect · Mode B power · fixed RC/EP silk
+
+## Purpose
+
+Provide a **lab backplane / fixture** with:
+
+1. Protected external 12 V entry (brick + isolated aux)  
+2. Independent protected slot power for RC (J2) and EP (J3)  
+3. Short controlled PCIe interconnect (lanes 0–15 + REFCLK + PERST# + sideband)  
+4. Probe-friendly debug test points  
+5. Optional FMC expansion sheet (not required for basic RC↔EP)
+
+## Topology
+
+```text
+External 12 V (J1 brick) ──┐
+                           ├─ VIN_12V ── U1/U2 load switches ── per-slot 12 V / 3V3 bucks
+Optional aux 12 V (J4) ────┘              (isolated OR — no uncontrolled paralleling)
+
+J2 RC silk  ←── Tx↔Rx lanes 0–15 + REFCLK + PERST# ──→  J3 EP CEM ×16
+```
+
+## Mode B power tree
+
+| Domain | Function |
+|--------|----------|
+| `VIN_12V` | Common 12 V after brick/aux OR |
+| `SLOT_12V_*` | Per-slot 12 V via TPS22810-class switches |
+| `SLOT_3V3_*` | Per-slot 3.3 V via on-board bucks (CEM source) |
+
+See [`POWER.md`](POWER.md).
+
+## REFCLK / PERST
+
+- REFCLK: HCSL-class path on dedicated sheet; continuity RC↔EP required before enumerate  
+- PERST#: deassert after rails stable (CEM timing class; verify on bench)  
+- Sideband: SMBus/JTAG presence is limited / debug-oriented — not a full cable-riser map
+
+## Lane map summary
+
+| Item | Choice |
+|------|--------|
+| Link | Gen3 ×16 **intent** J2↔J3 lanes 0–15 |
+| Polarity | Tx↔Rx crossover between seats |
+| Roles | Fixed silk **RC=J2 / EP=J3** — no bidirectional strap |
+| ×8 EP cards | Mate; lanes 8–15 unused by that card |
+
+## Hierarchical sheets
+
+| Sheet | File |
+|-------|------|
+| Root | `sheets/00_hierarchical_root.kicad_sch` |
+| Power | `sheets/10_power_entry.kicad_sch` |
+| PCIe interconnect | `sheets/20_pcie_interconnect.kicad_sch` |
+| REFCLK | `sheets/25_refclk_hcsl.kicad_sch` |
+| Debug TPs | `sheets/30_debug_testpoints.kicad_sch` |
+| FMC (future/stub) | `sheets/41_fmc_expansion.kicad_sch` |
+
+Flat archival schematic (if present) is for netlist/MCP pipelines — **not** the customer PDF SoT.
+
+## Drawing constraints
+
+Industrial sheet presentation for agents: [`SCHEMATIC_DRAWING_CONSTRAINTS.md`](SCHEMATIC_DRAWING_CONSTRAINTS.md).
+
+## Non-claims
+
+No CEM cert · no Gen4 · no hot-plug · no invented lab SI PASS.

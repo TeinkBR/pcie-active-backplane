@@ -1,0 +1,138 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "325de5ca-7fcd-49b8-9ec8-7772479672bd")
+	(paper "A4")
+	(title_block
+		(title "41 — FMC FUTURE STUB (NOT IN FAB)")
+		(date "2026-08-04")
+		(rev "2.0-univ-x16")
+		(company "TeinkBR")
+		(comment 1 "Customer PDF demotion — HPC pin forest removed")
+		(comment 2 "Architectural placeholder only; no fab population")
+		(comment 3 "Full HPC symbols archived under .kicad-mcp/commercial_iter8_20260730/")
+		(comment 4 "Hier labels retained for sheet continuity")
+	)
+	(lib_symbols)
+	(text "FMC EXPANSION — FUTURE ONLY"
+		(exclude_from_sim no)
+		(at 30 40 0)
+		(effects
+			(font
+				(size 2.5 2.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4156e708-eb68-4b3c-881b-eba83e10e354")
+	)
+	(text "Not in commercial fab package. Samtec ASP-134602-01 HPC (FMC1/FMC2) is an architecture stub."
+		(exclude_from_sim no)
+		(at 30 55 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "f1015b34-90a5-4928-a9bc-9fa2b2c7ecd9")
+	)
+	(text "Do not interpret this sheet as implemented mezzanine interconnect. Prefer a pinout table in a later ECO."
+		(exclude_from_sim no)
+		(at 30 65 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+				(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "1b00dec1-48e9-4782-8ce6-67b635b64bbb")
+	)
+	(text "CUSTOMER PDF: demoted stub · full HPC graphic archived (commercial_iter8)"
+		(exclude_from_sim no)
+		(at 30 80 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "87e412eb-a768-4507-95b9-e92ac387c029")
+	)
+	(polyline
+		(pts
+			(xy 25 30) (xy 270 30) (xy 270 100) (xy 25 100) (xy 25 30)
+		)
+		(stroke
+			(width 0.508)
+			(type dash)
+		)
+		(uuid "1a6f7a10-3f09-4aad-a009-9a261bacbe15")
+	)
+	(hierarchical_label "SLOT_3V3_AXKU15"
+		(shape input)
+		(at 40 120 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "654da7f7-a0eb-44df-a0d9-d468e0bc476d")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 40 130 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7dfa970c-5ed4-4506-a940-d59396f777b1")
+	)
+	(label "SLOT_3V3_AXKU15"
+		(at 80 120 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "944aef95-4b4e-439d-9c81-fc25b43a7c05")
+	)
+	(label "GND"
+		(at 80 130 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c066de43-c6a5-457c-b40b-f813ef4617c8")
+	)
+	(wire
+		(pts
+			(xy 40 120) (xy 80 120)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e37e863e-5e69-4954-8cbe-763ef76e09eb")
+	)
+	(wire
+		(pts
+			(xy 40 130) (xy 80 130)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba12fd32-71fc-4e3a-9368-1dfdca87c3d6")
+	)
+	(embedded_fonts no)
+)

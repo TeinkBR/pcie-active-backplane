@@ -1,0 +1,16 @@
+TeinkBR PCIe Active Backplane — KiCad export QA
+PASS	10_power_entry.png	unique=773	nonwhite_frac=1.000	size=1123x794
+PASS	20_pcie_interconnect.png	unique=835	nonwhite_frac=1.000	size=1587x1123
+PASS	pcb_b_cu.png	unique=165	nonwhite_frac=0.096	size=1123x794
+PASS	pcb_bottom.png	unique=173	nonwhite_frac=0.071	size=863x623
+PASS	pcb_f_cu.png	unique=193	nonwhite_frac=0.133	size=1123x794
+PASS	pcb_silk_top.png	unique=201	nonwhite_frac=0.048	size=863x623
+PASS	pcb_top.png	unique=376	nonwhite_frac=0.139	size=863x623
+PASS	sch_00_root.png	unique=365	nonwhite_frac=1.000	size=1123x794
+PASS	sch_10_power.png	unique=773	nonwhite_frac=1.000	size=1123x794
+PASS	sch_20_pcie.png	unique=835	nonwhite_frac=1.000	size=1587x1123
+PASS	sch_25_refclk.png	unique=360	nonwhite_frac=1.000	size=1123x794
+PASS	sch_30_debug.png	unique=369	nonwhite_frac=1.000	size=1123x794
+PASS	sch_41_fmc.png	unique=271	nonwhite_frac=1.000	size=1123x794
+
+SUMMARY fails=0

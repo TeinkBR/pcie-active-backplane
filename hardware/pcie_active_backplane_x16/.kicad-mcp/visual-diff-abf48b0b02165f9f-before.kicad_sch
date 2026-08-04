@@ -1,0 +1,353 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "0e44def9-eef8-4645-a1e4-7c6d23588f06")
+	(paper "A4")
+	(title_block
+		(title "00 — SYSTEM OVERVIEW")
+		(date "2026-07-31")
+		(rev "1.9-brochure")
+		(company "TeinkBR")
+		(comment 1 "Brochure bar + CPR/SFF Level A power-story callouts on sheet 10 (2026-07-31)")
+		(comment 2 "Customer PDF SoT: hierarchical sheets/* ; exclude flat archival")
+		(comment 3 "Sheet 41 = FUTURE stub only (HPC forest archived)")
+		(comment 4 "Dual-slot RC↔EP Mode B — not GPU eGPU; copper Level B still human-gated")
+	)
+	(lib_symbols)
+	(text "J2 AXKU15 (RC) ←PCIe Gen3 ×8→ J3 FireBird (EP) — sheet 20"
+		(exclude_from_sim no)
+		(at 160 118 0.0000)
+		(effects
+			(font
+				(size 1 1)
+				(italic yes)
+			)
+		)
+		(uuid "ddc2342b-5198-4e9f-819b-ee2e674792e2")
+	)
+	(text "Customer PDF SoT = hierarchical sheets · flat .kicad_sch = netlist/fab archival only (not customer PDF)"
+		(exclude_from_sim no)
+		(at 15 118 0.0000)
+		(effects
+			(font
+				(size 1 1)
+				(italic yes)
+			)
+		)
+		(uuid "baeb4d2a-5bf1-4021-99d6-3bd5c44978c1")
+	)
+	(text "Rev 1.5-industrial-audit  2026-07-29  ERC-clean hier baseline · block boxes · TP in-bounds"
+		(exclude_from_sim no)
+		(at 15 251 0.0000)
+		(effects
+			(font
+				(size 0.8 0.8)
+				(italic yes)
+			)
+		)
+		(uuid "784374b3-4be6-4429-832c-9b0ad82e89cf")
+	)
+	(text "Rev 1.4-schematic-polish  2026-07-27  Hierarchical sheets · functional partition"
+		(exclude_from_sim no)
+		(at 15 256 0.0000)
+		(effects
+			(font
+				(size 0.8 0.8)
+				(italic yes)
+			)
+		)
+		(uuid "08dc5436-e710-4c79-8d07-67011bacc9bf")
+	)
+	(text "Symbol standard: IEEE 315 / IEC 60617 approx · Diff: 85 Ω PCIe / 100 Ω REFCLK"
+		(exclude_from_sim no)
+		(at 15 261 0.0000)
+		(effects
+			(font
+				(size 0.8 0.8)
+				(italic yes)
+			)
+		)
+		(uuid "caf7b0b5-df23-460b-9090-2fd3cf4f826e")
+	)
+	(text "BLOCK DIAGRAM — hierarchical export root"
+		(exclude_from_sim no)
+		(at 15 12 0.0000)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+		)
+		(uuid "b6bad012-36e3-49cc-b297-05d16b3d4be5")
+	)
+	(text "REVISION HISTORY"
+		(exclude_from_sim no)
+		(at 15 240 0.0000)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(bold yes)
+			)
+		)
+		(uuid "2b0fdab4-2c69-47f0-86cb-1c9ee35568f8")
+	)
+	(text "Rev 1.6-overnight-m3  2026-07-30  Sheet30 sexp repair · dual-SoT policy · hier-pin blocker documented"
+		(exclude_from_sim no)
+		(at 15 241 0.0000)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a92aefe5-7f5b-4e96-8fb3-0c86c68d1352")
+	)
+	(text "Rev 1.6-industrial  2026-07-30  Presentation sync · title unify · text dedupe · FMC box clear"
+		(exclude_from_sim no)
+		(at 15 246 0.0000)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "99d068a2-5f61-49db-8440-fdf81e0f11d4")
+	)
+	(text "Rev 1.9-brochure+cprA  2026-07-31  Sheet10 L→R / EN lesson / quality-brick callouts — no netlist"
+		(exclude_from_sim no)
+		(at 15 236 0.0000)
+		(effects
+			(font
+				(size 0.8 0.8)
+				(italic yes)
+			)
+		)
+		(uuid "a1c0d010-7b2e-4f01-9c3a-00cprlevela0001")
+	)
+	(text "Mode B power: one brick → dual CEM slots (FPGA RC ↔ FireBird EP) — sheet 10"
+		(exclude_from_sim no)
+		(at 160 123 0.0000)
+		(effects
+			(font
+				(size 0.9 0.9)
+				(italic yes)
+			)
+		)
+		(uuid "a1c0d011-7b2e-4f01-9c3a-00cprlevela0002")
+	)
+	(sheet
+		(at 25 25)
+		(size 120 80)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e5f17b45-70f3-43ba-953f-ba51cb9075fc")
+		(property "Sheetname" "Power Entry"
+			(at 25 24.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "10_power_entry.kicad_sch"
+			(at 25 105.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "matriq_univ_pcie_x16"
+				(path "/0e44def9-eef8-4645-a1e4-7c6d23588f06"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160 25)
+		(size 120 90)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d0ec0913-9993-409f-994b-1c17d7a624e8")
+		(property "Sheetname" "PCIe Interconnect"
+			(at 160 24.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "20_pcie_interconnect.kicad_sch"
+			(at 160 115.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "matriq_univ_pcie_x16"
+				(path "/0e44def9-eef8-4645-a1e4-7c6d23588f06"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25 120)
+		(size 100 70)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ad1a566f-835a-4cd6-93d5-e8f789c59d38")
+		(property "Sheetname" "Debug TPs"
+			(at 25 119.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "30_debug_testpoints.kicad_sch"
+			(at 25 190.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "matriq_univ_pcie_x16"
+				(path "/0e44def9-eef8-4645-a1e4-7c6d23588f06"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 130 120)
+		(size 100 55)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0394b2e5-935d-4ec4-a3e5-9b5c24d61535")
+		(property "Sheetname" "REFCLK HCSL"
+			(at 130 119.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "25_refclk_hcsl.kicad_sch"
+			(at 130 175.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "matriq_univ_pcie_x16"
+				(path "/0e44def9-eef8-4645-a1e4-7c6d23588f06"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 135 178)
+		(size 55 22)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "26982b2c-633c-4ef0-945f-097429f2b093")
+		(property "Sheetname" "FMC FUTURE STUB (not in fab)"
+			(at 135 177.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "41_fmc_expansion.kicad_sch"
+			(at 135 200.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "matriq_univ_pcie_x16"
+				(path "/0e44def9-eef8-4645-a1e4-7c6d23588f06"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

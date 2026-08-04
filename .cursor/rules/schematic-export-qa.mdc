@@ -1,0 +1,32 @@
+---
+description: Hard gate for schematic PNG/PDF export — reject blank, out-of-page, or unreadable renders
+globs:
+  - "**/viz/**"
+  - "**/gallery/**"
+  - "**/*.kicad_sch"
+alwaysApply: false
+---
+
+# Schematic Export QA Gate
+
+Before publishing any schematic PNG or PDF for the TeinkBR PCIe Active Backplane:
+
+## Reject if
+
+1. **Blank / near-blank** — content bounding box area < 5% of page, or mostly white with no symbols.  
+2. **Out of page** — any symbol, wire, or net label bbox extends outside the drawing frame / page.  
+3. **Hollow hierarchy** — root export shows empty sheet boxes without drilling to children when children were intended.  
+4. **Stacked overlaps** — unreadable piled text on pin rows or title block.  
+5. **Wrong SoT** — flat archival mega-sheet used as customer deliverable.  
+6. **Brand leak** — legacy third-party product strings in visible title or banners on public renders.
+
+## Pass requires
+
+- Non-empty content bbox inside frame with ≥5 mm margin  
+- Title block readable: TeinkBR · PCIe Active Backplane · sheet · rev  
+- Hierarchical ERC checked on customer root before export  
+- File written under `viz/` (or agreed gallery) with SHA recorded
+
+## Board previews
+
+Board images must be **KiCad-authoritative** (PCB SVG/PNG or validated layer render) with non-empty bbox. Do **not** ship fake EasyEDA/JLC viewer chrome, and do **not** claim EasyEDA success when using KiCad renders.
