@@ -1,0 +1,270 @@
+# Pipeline v3 agent 1 — schematic-semantic-parser
+# TeinkBR lexicon ONLY. Invented QSFP/DDR/FPGA datapath → FAIL.
+pipeline: docs_pipeline_microtasks_v3
+agent: schematic-semantic-parser
+product: TeinkBR PCIe Active Backplane Gen3×16
+product_lock: powered dual-slot PCIe CEM active backplane; NO QSFP/DDR/FPGA fabric
+source_inventory: docs/pipeline/repo_inventory.yaml
+forbidden_hits: []
+pass:
+  hierarchy_complete: true
+  teinkbr_lexicon_only: true
+  no_invented_qsfp_ddr_fpga: true
+
+sheets:
+  - sheet_id: "00"
+    file: hardware/pcie_active_backplane_x16/sheets/00_hierarchical_root.kicad_sch
+    role: hierarchy_nav
+    blocks:
+      - id: hier_power
+        kind: sheet_symbol
+        summary: Child sheet Power Entry
+        evidence: Sheetname "Power Entry" → sheets/10_power_entry.kicad_sch
+      - id: hier_pcie
+        kind: sheet_symbol
+        summary: Child sheet PCIe Interconnect
+        evidence: Sheetname "PCIe Interconnect" → sheets/20_pcie_interconnect.kicad_sch
+      - id: hier_refclk
+        kind: sheet_symbol
+        summary: Child sheet REFCLK HCSL
+        evidence: Sheetname "REFCLK HCSL" → sheets/25_refclk_hcsl.kicad_sch
+      - id: hier_debug
+        kind: sheet_symbol
+        summary: Child sheet Debug TPs
+        evidence: Sheetname "Debug TPs" → sheets/30_debug_testpoints.kicad_sch
+      - id: hier_fmc_stub
+        kind: sheet_symbol
+        summary: FMC future stub (not in fab)
+        evidence: Sheetname "FMC FUTURE STUB (not in fab)" → sheets/41_fmc_expansion.kicad_sch
+    interfaces: []
+    flows:
+      - from: root
+        to: "10"
+        medium: hierarchy
+        evidence: sheet symbol Power Entry
+      - from: root
+        to: "20"
+        medium: hierarchy
+        evidence: sheet symbol PCIe Interconnect
+      - from: root
+        to: "25"
+        medium: hierarchy
+        evidence: sheet symbol REFCLK HCSL
+      - from: root
+        to: "30"
+        medium: hierarchy
+        evidence: sheet symbol Debug TPs
+      - from: root
+        to: "41"
+        medium: hierarchy
+        evidence: sheet symbol FMC stub
+
+  - sheet_id: "10"
+    file: hardware/pcie_active_backplane_x16/sheets/10_power_entry.kicad_sch
+    role: power_entry
+    blocks:
+      - id: j1_brick_12v
+        kind: connector
+        refs: [J1]
+        summary: External 12 V brick entry (Barrel_Jack)
+        evidence: "J1 Value 12V_IN"
+      - id: j4_aux_12v
+        kind: connector
+        refs: [J4]
+        summary: Optional aux 12 V floppy-style entry
+        evidence: "J4 Value AUX_12V_FLOPPY"
+      - id: input_protection
+        kind: protection
+        refs: [F1, F2, D1, D3]
+        summary: Fuses and Schottky OR/aux path into VIN_12V
+        evidence: "F1/F2 10A; D1 SS34; D3 OR_AUX_SS34"
+      - id: load_switches
+        kind: power_switch
+        refs: [U1, U2, U6]
+        summary: TPS22810-class load switches for slot/aux domains
+        evidence: "U1/U2/U6 TPS22810*"
+      - id: bucks_3v3
+        kind: regulator
+        refs: [U4, U5]
+        summary: Per-slot 3V3 bucks (TPS54302)
+        evidence: "U4/U5 TPS54302"
+      - id: slot_rails
+        kind: power_domain
+        refs: []
+        summary: SLOT_RC_12V / SLOT_EP_12V / SLOT_RC_3V3 / SLOT_EP_3V3
+        evidence: hierarchical_label + label nets
+      - id: status_pg
+        kind: indicator
+        refs: [D2, R1, R2]
+        summary: PG LED / bias resistors
+        evidence: "D2 PG LED"
+    interfaces:
+      - VIN_12V
+      - VIN_12V_AUX
+      - SLOT_RC_12V
+      - SLOT_EP_12V
+      - SLOT_RC_3V3
+      - SLOT_EP_3V3
+      - GND
+    flows:
+      - from: J1
+        to: VIN_12V
+        medium: power
+        evidence: brick entry labels
+      - from: J4
+        to: VIN_12V
+        medium: power
+        evidence: aux OR path VIN_12V_AUX → VIN_12V
+      - from: VIN_12V
+        to: SLOT_RC_12V
+        medium: power
+        evidence: U1 switch domain
+      - from: VIN_12V
+        to: SLOT_EP_12V
+        medium: power
+        evidence: U2 switch domain
+      - from: VIN_12V
+        to: SLOT_RC_3V3
+        medium: power
+        evidence: U4 buck
+      - from: VIN_12V
+        to: SLOT_EP_3V3
+        medium: power
+        evidence: U5 buck
+
+  - sheet_id: "20"
+    file: hardware/pcie_active_backplane_x16/sheets/20_pcie_interconnect.kicad_sch
+    role: pcie_interconnect
+    blocks:
+      - id: j2_rc_cem_x16
+        kind: connector
+        refs: [J2]
+        summary: HOST / RC CEM ×16 seat
+        evidence: "J2 Value RC_CEM_X16 lib Bus_PCI_Express_x16"
+      - id: j3_ep_cem_x16
+        kind: connector
+        refs: [J3]
+        summary: EP add-in CEM ×16 seat
+        evidence: "J3 Value EP_CEM lib Bus_PCI_Express_x16"
+      - id: pcie_lanes_0_15
+        kind: interconnect
+        refs: [J2, J3]
+        summary: Gen3×16 lane fabric with Tx↔Rx role-swap between seats
+        evidence: labels PCIE_TX0..15_* and PCIE_RX0..15_* on both seats
+      - id: perst
+        kind: sideband
+        refs: [J2, J3]
+        summary: PERST# between RC and EP
+        evidence: label PCIE_PERST_N
+      - id: refclk_passthru_labels
+        kind: sideband
+        refs: [J2, J3]
+        summary: REFCLK differential labels present on interconnect sheet
+        evidence: PCIE_REFCLK_P / PCIE_REFCLK_N
+      - id: slot_power_on_seats
+        kind: power_domain
+        refs: [J2, J3]
+        summary: Slot 12V/3V3 rails land on CEM seats
+        evidence: SLOT_RC_* / SLOT_EP_* labels
+    interfaces:
+      - PCIE_TX0_P..PCIE_TX15_N
+      - PCIE_RX0_P..PCIE_RX15_N
+      - PCIE_REFCLK_P
+      - PCIE_REFCLK_N
+      - PCIE_PERST_N
+      - SLOT_RC_12V
+      - SLOT_EP_12V
+      - SLOT_RC_3V3
+      - SLOT_EP_3V3
+      - GND
+    flows:
+      - from: J2
+        to: J3
+        medium: pcie_gen3_x16_tx_rx_swap
+        evidence: lane labels 0–15 Tx↔Rx between RC and EP
+      - from: J2
+        to: J3
+        medium: perst
+        evidence: PCIE_PERST_N
+      - from: sheet_25
+        to: J2_J3
+        medium: refclk
+        evidence: PCIE_REFCLK_* labels (source on sheet 25)
+
+  - sheet_id: "25"
+    file: hardware/pcie_active_backplane_x16/sheets/25_refclk_hcsl.kicad_sch
+    role: refclk_hcsl
+    blocks:
+      - id: y1_hcsl_100m
+        kind: clock
+        refs: [Y1]
+        summary: 100 MHz HCSL REFCLK oscillator
+        evidence: "Y1 Value SiT9365-100M-HCSL"
+      - id: refclk_coupling
+        kind: passive
+        refs: [C20, R20, R21, R22]
+        summary: HCSL coupling / series / bias network
+        evidence: C20 0.1uF; R20/R21 0R; R22 10k
+    interfaces:
+      - PCIE_REFCLK_P
+      - PCIE_REFCLK_N
+      - SLOT_RC_3V3
+    flows:
+      - from: Y1
+        to: PCIE_REFCLK_P_N
+        medium: hcsl_clock
+        evidence: oscillator to REFCLK labels
+      - from: SLOT_RC_3V3
+        to: Y1
+        medium: power
+        evidence: SLOT_RC_3V3 label on sheet
+
+  - sheet_id: "30"
+    file: hardware/pcie_active_backplane_x16/sheets/30_debug_testpoints.kicad_sch
+    role: debug_testpoints
+    blocks:
+      - id: debug_tps
+        kind: testpoint_bank
+        refs: [TP1, TP2, TP3, TP4, TP5, TP6, TP7, TP8]
+        summary: Probe points for VIN/slot rails, REFCLK, PERST, GND
+        evidence: TP1..TP8 values TP12V_IN / TP12V_A/B / TP3V3_A/B / TP_REFCLK / TP_PERST / TP_GND
+    interfaces:
+      - VIN_12V
+      - SLOT_RC_12V
+      - SLOT_EP_12V
+      - SLOT_RC_3V3
+      - SLOT_EP_3V3
+      - PCIE_REFCLK_P
+      - PCIE_PERST_N
+      - GND
+    flows:
+      - from: power_and_sideband_nets
+        to: TPx
+        medium: probe
+        evidence: hierarchical labels to testpoints
+
+  - sheet_id: "41"
+    file: hardware/pcie_active_backplane_x16/sheets/41_fmc_expansion.kicad_sch
+    role: fmc_stub
+    blocks:
+      - id: fmc_future_stub
+        kind: stub
+        refs: []
+        summary: Future FMC expansion placeholder; not in fab
+        evidence: sheet title + SLOT_RC_3V3/GND labels only; no populated FMC connector refs
+    interfaces:
+      - SLOT_RC_3V3
+      - GND
+    flows: []
+
+architecture_summary:
+  hero_topology: |
+    HOST / RC (J2)
+        |  PCIe Gen3×16 (board fabric, Tx↔Rx role-swap)
+    EP add-in (J3)
+    Side channels: Power (J1/J4…), REFCLK (Y1), PERST#
+  non_claims:
+    - No QSFP28 / optical fabric
+    - No DDR4 / memory datapath
+    - No on-board FPGA GTY/AXI fabric
+    - No CEM certification / Gen4 / hot-plug claims

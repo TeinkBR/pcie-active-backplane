@@ -1,0 +1,186 @@
+# Pipeline v3 agent 7 — system-architecture-extractor
+# TeinkBR-real blocks only. Flows only if evidenced in sheet_semantics.yaml.
+pipeline: docs_pipeline_microtasks_v3
+agent: system-architecture-extractor
+product: TeinkBR PCIe Active Backplane Gen3×16
+product_lock: powered dual-slot PCIe CEM Gen3×16 active backplane; NO QSFP/DDR/FPGA fabric
+sources:
+  semantics: docs/pipeline/sheet_semantics.yaml
+  importance: docs/pipeline/importance.yaml
+pass:
+  every_block_has_sheet_id: true
+  flows_evidenced_only: true
+  no_invented_qsfp_ddr_fpga: true
+
+hero_topology: |
+  HOST / RC (J2)
+      |  PCIe Gen3×16 (board fabric, Tx↔Rx role-swap)
+  EP add-in (J3)
+  Side channels: Power (J1/J4…), REFCLK (Y1), PERST#
+
+blocks:
+  - id: host_rc_j2
+    label: HOST / RC
+    refs: [J2]
+    sheet: "20"
+    kind: connector
+    hero: true
+    priority: P0
+    summary: CEM ×16 host/root-complex seat
+    evidence: sheet_semantics j2_rc_cem_x16
+
+  - id: ep_j3
+    label: EP add-in
+    refs: [J3]
+    sheet: "20"
+    kind: connector
+    hero: true
+    priority: P0
+    summary: CEM ×16 endpoint add-in seat
+    evidence: sheet_semantics j3_ep_cem_x16
+
+  - id: pcie_x16_fabric
+    label: PCIe Gen3×16
+    refs: [J2, J3]
+    sheet: "20"
+    kind: interconnect
+    hero: true
+    priority: P0
+    summary: Lane 0–15 board fabric with Tx↔Rx role-swap between seats
+    evidence: sheet_semantics pcie_lanes_0_15
+
+  - id: power_entry
+    label: Power entry
+    refs: [J1, J4]
+    sheet: "10"
+    kind: connector
+    hero: true
+    priority: P1
+    summary: External 12 V brick (J1) + optional aux 12 V (J4)
+    evidence: sheet_semantics j1_brick_12v + j4_aux_12v
+
+  - id: slot_power
+    label: Slot rails
+    refs: []
+    sheet: "10"
+    kind: power_domain
+    hero: true
+    priority: P1
+    summary: SLOT_RC_12V / SLOT_EP_12V / SLOT_RC_3V3 / SLOT_EP_3V3 to CEM seats
+    evidence: sheet_semantics slot_rails; lands on J2/J3 (sheet 20)
+
+  - id: refclk_y1
+    label: REFCLK 100 MHz
+    refs: [Y1]
+    sheet: "25"
+    kind: clock
+    hero: true
+    priority: P2
+    summary: SiT9365-class 100 MHz HCSL oscillator → PCIE_REFCLK_P/N
+    evidence: sheet_semantics y1_hcsl_100m
+
+  - id: perst
+    label: PERST#
+    refs: [J2, J3]
+    sheet: "20"
+    kind: sideband
+    hero: true
+    priority: P2
+    summary: PCIE_PERST_N between RC and EP
+    evidence: sheet_semantics perst
+
+# Non-hero SoT blocks retained for sheet mapping (not drawn on cover)
+support_blocks:
+  - id: load_switches
+    sheet: "10"
+    priority: P1
+    hero: false
+  - id: bucks_3v3
+    sheet: "10"
+    priority: P1
+    hero: false
+  - id: input_protection
+    sheet: "10"
+    priority: P3
+    hero: false
+  - id: refclk_coupling
+    sheet: "25"
+    priority: P3
+    hero: false
+  - id: debug_tps
+    sheet: "30"
+    priority: P3
+    hero: false
+  - id: fmc_future_stub
+    sheet: "41"
+    priority: P4
+    hero: false
+    note: Future stub — not in fab; do not hero
+
+flows:
+  - from: host_rc_j2
+    to: ep_j3
+    medium: pcie_gen3_x16_tx_rx_swap
+    sheet: "20"
+    evidence: lane labels 0–15 Tx↔Rx between RC and EP
+
+  - from: host_rc_j2
+    to: ep_j3
+    medium: perst
+    sheet: "20"
+    evidence: PCIE_PERST_N
+
+  - from: power_entry
+    to: slot_power
+    medium: power
+    sheet: "10"
+    evidence: J1/J4 → VIN_12V → switches/bucks → SLOT_*
+
+  - from: slot_power
+    to: host_rc_j2
+    medium: power
+    sheet: "20"
+    evidence: SLOT_RC_* labels on J2
+
+  - from: slot_power
+    to: ep_j3
+    medium: power
+    sheet: "20"
+    evidence: SLOT_EP_* labels on J3
+
+  - from: refclk_y1
+    to: host_rc_j2
+    medium: hcsl_clock
+    sheets: ["25", "20"]
+    evidence: Y1 → PCIE_REFCLK_*; labels land on interconnect seats
+
+  - from: refclk_y1
+    to: ep_j3
+    medium: hcsl_clock
+    sheets: ["25", "20"]
+    evidence: common-clock REFCLK labels on J2/J3
+
+  - from: slot_power
+    to: refclk_y1
+    medium: power
+    sheet: "25"
+    evidence: SLOT_RC_3V3 feeds Y1 VDD
+
+non_claims:
+  - No QSFP28 / optical fabric
+  - No DDR4 / memory datapath
+  - No on-board FPGA GTY/AXI fabric
+  - No CEM certification / Gen4 / hot-plug claims
+
+hero_budget:
+  max_blocks: 8
+  max_labels: 12
+  max_callouts: 3
+  selected_block_ids:
+    - host_rc_j2
+    - pcie_x16_fabric
+    - ep_j3
+    - power_entry
+    - slot_power
+    - refclk_y1
+    - perst

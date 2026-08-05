@@ -1,0 +1,186 @@
+# Pipeline v3 agent 2 — architecture-block-ranker
+# Rank real TeinkBR blocks only. No QSFP/DDR/FPGA invention.
+pipeline: docs_pipeline_microtasks_v3
+agent: architecture-block-ranker
+product: TeinkBR PCIe Active Backplane Gen3×16
+source_semantics: docs/pipeline/sheet_semantics.yaml
+skill: sch-block-importance-score
+pass:
+  p0_includes_j2_j3_lanes: true
+  power_refclk_perst_above_stubs: true
+  no_invented_blocks: true
+
+blocks:
+  - id: j2_rc_cem_x16
+    sheet: "20"
+    priority: P0
+    score: 100
+    hero_candidate: true
+    rationale: Host/RC CEM ×16 seat — primary product interface
+
+  - id: j3_ep_cem_x16
+    sheet: "20"
+    priority: P0
+    score: 100
+    hero_candidate: true
+    rationale: EP CEM ×16 seat — primary product interface
+
+  - id: pcie_lanes_0_15
+    sheet: "20"
+    priority: P0
+    score: 98
+    hero_candidate: true
+    rationale: Gen3×16 Tx↔Rx board fabric between J2 and J3
+
+  - id: j1_brick_12v
+    sheet: "10"
+    priority: P1
+    score: 88
+    hero_candidate: true
+    rationale: External 12 V brick power entry
+
+  - id: j4_aux_12v
+    sheet: "10"
+    priority: P1
+    score: 82
+    hero_candidate: true
+    rationale: Isolated aux 12 V entry (dual-feed story)
+
+  - id: load_switches
+    sheet: "10"
+    priority: P1
+    score: 80
+    hero_candidate: false
+    rationale: TPS22810 switches into per-slot 12 V domains
+
+  - id: bucks_3v3
+    sheet: "10"
+    priority: P1
+    score: 80
+    hero_candidate: false
+    rationale: Per-slot 3V3 bucks feeding CEM Vaux-class rails
+
+  - id: slot_rails
+    sheet: "10"
+    priority: P1
+    score: 85
+    hero_candidate: true
+    rationale: SLOT_RC_* / SLOT_EP_* product power boundary
+
+  - id: y1_hcsl_100m
+    sheet: "25"
+    priority: P2
+    score: 72
+    hero_candidate: true
+    rationale: 100 MHz HCSL REFCLK source required for link
+
+  - id: perst
+    sheet: "20"
+    priority: P2
+    score: 70
+    hero_candidate: true
+    rationale: PERST# sideband between RC and EP
+
+  - id: refclk_passthru_labels
+    sheet: "20"
+    priority: P2
+    score: 68
+    hero_candidate: false
+    rationale: REFCLK lands on interconnect; source owned by sheet 25
+
+  - id: input_protection
+    sheet: "10"
+    priority: P3
+    score: 55
+    hero_candidate: false
+    rationale: Fuse/OR protection — important electrically, secondary on hero
+
+  - id: debug_tps
+    sheet: "30"
+    priority: P3
+    score: 48
+    hero_candidate: false
+    rationale: Bring-up probes; not architecture hero blocks
+
+  - id: status_pg
+    sheet: "10"
+    priority: P3
+    score: 42
+    hero_candidate: false
+    rationale: PG LED indicator only
+
+  - id: refclk_coupling
+    sheet: "25"
+    priority: P3
+    score: 45
+    hero_candidate: false
+    rationale: Passives around Y1; fold into REFCLK story
+
+  - id: hier_power
+    sheet: "00"
+    priority: P3
+    score: 40
+    hero_candidate: false
+    rationale: Navigation only
+
+  - id: hier_pcie
+    sheet: "00"
+    priority: P3
+    score: 40
+    hero_candidate: false
+    rationale: Navigation only
+
+  - id: hier_refclk
+    sheet: "00"
+    priority: P3
+    score: 40
+    hero_candidate: false
+    rationale: Navigation only
+
+  - id: hier_debug
+    sheet: "00"
+    priority: P4
+    score: 25
+    hero_candidate: false
+    rationale: Nav to support sheet
+
+  - id: hier_fmc_stub
+    sheet: "00"
+    priority: P4
+    score: 10
+    hero_candidate: false
+    rationale: Points at non-fab stub
+
+  - id: fmc_future_stub
+    sheet: "41"
+    priority: P4
+    score: 5
+    hero_candidate: false
+    rationale: Future FMC stub — demote vs J2/J3/power/REFCLK/PERST
+
+demotions:
+  - topic: CEM JTAG pin names on J2/J3 symbols
+    priority: P4
+    note: Pin noise only; no EEPROM/JTAG fabric block in SoT — do not hero
+  - topic: EEPROM
+    priority: P4
+    note: Not present as a discrete SoT block; do not invent
+
+layout_hints:
+  sheet20_layout_agent:
+    focus: [j2_rc_cem_x16, j3_ep_cem_x16, pcie_lanes_0_15, perst]
+  sheet10_layout_agent:
+    focus: [j1_brick_12v, j4_aux_12v, load_switches, bucks_3v3, slot_rails]
+  sideband_agent:
+    focus: [y1_hcsl_100m, refclk_coupling]
+  hero_page_composer_budget:
+    max_blocks: 8
+    preferred_ids:
+      - j2_rc_cem_x16
+      - j3_ep_cem_x16
+      - pcie_lanes_0_15
+      - j1_brick_12v
+      - j4_aux_12v
+      - slot_rails
+      - y1_hcsl_100m
+      - perst

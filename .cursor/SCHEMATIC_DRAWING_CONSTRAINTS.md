@@ -44,14 +44,28 @@ Internal aliases map **AXKU15 → RC (J2)** and **FireBird → EP (J3)**. Skip p
 - Revision history table on interconnect sheets when space allows; **title rev = root history top**.
 - No off-frame content.
 
+### A3 fill target (sheets 10 / 20)
+
+- Prefer **fill + rebalance** over shrinking paper.
+- **Ink bbox** of schematic content (exclude worksheet border, full-page background, and title-block chrome) must cover **≥55%** of paper area, **or** document a dated waive with measured % in `viz/reports/`.
+- Reject corner-pack: after polish, top-left quadrant must not hold nearly all ink while mid/right stay empty (see `sch-a3-page-composer`).
+- Owner agent: `sch-page-composer`.
+
+### Annotation budget
+
+- **Sheet 10:** ≤**2** power-story text blocks (no duplicate L→R banners); couple domain labels to outlets.
+- **Sheet 20:** ≤**3** loud notes (Tx↔Rx + RC-perspective counts as one; quiet commission/status; optional SI pointer). Geometry must read louder than red/blue prose.
+- Skill: `sch-annotation-budget`.
+
 ## Connector / pin presentation (sheet 20) — SCH-08/09
 
 - CEM ×16 bodies: present **A-row and B-row** clearly; pin numbers readable (pin encyclopedia density).
 - Place **net labels at pins** (not only at a distant bus stub); lanes **0–15**.
 - Group lanes in banks (0–3, 4–7, 8–11, 12–15) with **4 visible bank headers**; consistent vertical pitch.
 - Sideband group (REFCLK / PERST / power) visually separated from high-speed banks.
-- **One permanent loud Tx↔Rx role-swap note** + explicit **RC-perspective** annotation (CEM Tx at one seat is Rx at the other; do not follow card-module naming blindly).
+- **One permanent loud Tx↔Rx role-swap note** + explicit **RC-perspective** annotation (CEM Tx at one seat is Rx at the other; do not follow card-module naming blindly); total loud notes on this sheet ≤**3** (annotation budget).
 - **Remove** hollow free-text U1–U4 “CEM MULTI-UNIT READING MAP” sidebar.
+- Spread J2/J3 + banks across A3 (page composer); do not leave the encyclopedia corner-packed.
 - Keep stock `Bus_PCI_Express_x16` — **do not** swap incomplete `PCIe_CEM_x16_MU_x8elec`.
 - No overlapping stacked free-text on pin rows; **0** `P3: orthogonalized` agent strings.
 - Root sheet = navigation only; A/B pin rows belong on interconnect, not the root.
@@ -88,7 +102,7 @@ Internal aliases map **AXKU15 → RC (J2)** and **FireBird → EP (J3)**. Skip p
 
 CLI export / brand OCR is an adjunct — **not** a substitute for MCP loops.
 
-1. `kicad_set_project` with the sheet under edit.  
+1. `kicad_set_project` with the sheet under edit — **absolute path to the named child** (`mcp-sch-score-filter`). Ignore flat archival mega-sch for customer SoT scores.  
 2. `sch_cosmetic_score` — target ≥80 (stretch 85); fix worst category first.  
 3. Cosmetic fixers (`sch_align_to_grid`, `sch_straighten_wires`, `sch_resolve_label_overlaps`, …): require `connectivity_preserved=true` before `apply=true`.  
 4. `sch_render_png` / `sch_render_visual_diff` when available → re-score.  
@@ -114,6 +128,11 @@ Do **not** claim SI/lab PASS or CEM cert from drawing polish.
 - `agent/skills/pcie-backplane-schematic-drawing/SKILL.md`
 - `agent/skills/pcie-backplane-brochure-drawing/SKILL.md`
 - `agent/skills/pcie-backplane-pcb-silk/SKILL.md`
+- `agent/skills/sch-a3-page-composer/SKILL.md`
+- `agent/skills/sch-pin-encyclopedia-layout/SKILL.md`
+- `agent/skills/sch-annotation-budget/SKILL.md`
+- `agent/skills/mcp-sch-score-filter/SKILL.md`
 - `agent/agents/schematic-industrial-drafter.md`
+- `agent/agents/sch-page-composer.md`
 - `agent/agents/brochure-schematic-drafter.md`
 - `agent/rules/schematic-export-qa.mdc`

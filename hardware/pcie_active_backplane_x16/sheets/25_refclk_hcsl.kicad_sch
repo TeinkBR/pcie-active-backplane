@@ -3,16 +3,16 @@
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "a25refc1-1000-4c10-9f00-000000000025")
-	(paper "A4")
+	(paper "A3")
 	(title_block
-		(title "25 — REFCLK 100 MHz HCSL Option A")
-		(date "2026-08-04")
+		(title "25 — REFCLK HCSL · Infrastructure CLOCK")
+		(date "2026-08-05")
 		(rev "2.1-teinkbr-x16")
 		(company "TeinkBR")
-		(comment 1 "Y1 SiT9365 + R20/R21 0R populate-by-default")
-		(comment 2 "100 Ω differential HCSL REFCLK")
-		(comment 3 "EWP-13 presentation polish; copper Rule-2 frozen")
-		(comment 4 "Sheet job: common-clock REFCLK source")
+		(comment 1 "Y1 SiT9365 100 MHz HCSL · R20/R21 0R populate-by-default")
+		(comment 2 "POWER: SLOT_RC_3V3 from sheet 10 · RESET/PERST on sheet 20")
+		(comment 3 "SIDEBAND: PCIE_REFCLK_P/N → sheet 20 CEM · no lane edits here")
+		(comment 4 "Infrastructure layer — CLOCK primary")
 	)
 	(lib_symbols
 		(symbol "Oscillator:SiT9365xx-xBx-xxE"
@@ -686,16 +686,16 @@
 	)
 	(symbol
 		(lib_id "Oscillator:SiT9365xx-xBx-xxE")
-		(at 80.01 60.96 0)
+		(at 177.80 127.00 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "1acc6fb1-4327-47ae-8c1a-443432c0a22b")
+		(uuid "a25a1000-0001-4c10-9f01-000000000001")
 		(property "Reference" "Y1"
-			(at 80.01 54.61 0)
+			(at 165.10 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -704,7 +704,7 @@
 			)
 		)
 		(property "Value" "SiT9365-100M-HCSL"
-			(at 80.01 67.31 0)
+			(at 165.10 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -713,12 +713,13 @@
 			)
 		)
 		(property "Footprint" "Oscillator:Oscillator_SMD_SiTime_PQFD-6L_3.2x2.5mm"
-			(at 80.01 60.96 0)
+			(at 177.80 127.00 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
+					(hide yes)
 			)
 		)
 		(pin "1"
@@ -750,7 +751,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 87.63 68.58 0)
+		(at 228.60 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -759,16 +760,17 @@
 		(fields_autoplaced no)
 		(uuid "aeb7daed-abb5-4ab5-baf9-8b3a39ef51ef")
 		(property "Reference" "#FLG_V"
-			(at 87.63 62.23 0)
+			(at 228.60 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+					(hide yes)
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 87.63 74.93 0)
+			(at 231.14 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -777,12 +779,13 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.63 68.58 0)
+			(at 228.60 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
+					(hide yes)
 			)
 		)
 		(pin "1"
@@ -799,7 +802,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 53.34 0)
+		(at 177.80 106.68 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -808,16 +811,17 @@
 		(fields_autoplaced no)
 		(uuid "0b4a0651-a9fc-4917-bf3b-a9136a60cdf6")
 		(property "Reference" "#PWR_G"
-			(at 72.39 46.99 0)
+			(at 177.80 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+					(hide yes)
 			)
 		)
 		(property "Value" "GND"
-			(at 72.39 59.69 0)
+			(at 180.34 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -826,12 +830,13 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 53.34 0)
+			(at 177.80 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
+					(hide yes)
 			)
 		)
 		(pin "1"
@@ -848,7 +853,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 87.63 53.34 0)
+		(at 228.60 106.68 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -857,16 +862,17 @@
 		(fields_autoplaced no)
 		(uuid "f328388d-f42c-4bd9-8de7-a879706d0bc7")
 		(property "Reference" "#FLG_G"
-			(at 87.63 46.99 0)
+			(at 228.60 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+					(hide yes)
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 87.63 59.69 0)
+			(at 231.14 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -875,12 +881,13 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.63 53.34 0)
+			(at 228.60 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
+					(hide yes)
 			)
 		)
 		(pin "1"
@@ -897,7 +904,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 97.79 60.96 0)
+		(at 203.20 127.00 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -906,7 +913,7 @@
 		(fields_autoplaced no)
 		(uuid "3a1491bc-3b9a-439a-bfb3-e4b7cddc58ab")
 		(property "Reference" "C20"
-			(at 97.79 54.61 0)
+			(at 205.74 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -915,7 +922,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 97.79 67.31 0)
+			(at 205.74 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -924,12 +931,13 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 97.79 60.96 0)
+			(at 203.20 127.00 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
+					(hide yes)
 			)
 		)
 		(pin "1"
@@ -949,7 +957,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 62.23 64.77 0)
+		(at 154.94 130.81 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -958,7 +966,7 @@
 		(fields_autoplaced no)
 		(uuid "93c80ea3-47fe-46f5-95eb-1b42aa472def")
 		(property "Reference" "R22"
-			(at 62.23 58.42 0)
+			(at 147.32 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -967,7 +975,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 62.23 71.12 0)
+			(at 147.32 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -976,12 +984,13 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 62.23 64.77 0)
+			(at 154.94 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
+					(hide yes)
 			)
 		)
 		(pin "1"
@@ -1001,7 +1010,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 105.41 63.5 90)
+		(at 215.90 129.54 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1010,7 +1019,7 @@
 		(fields_autoplaced no)
 		(uuid "ff7154d4-4945-479a-a7a3-4cab3bc3450c")
 		(property "Reference" "R20"
-			(at 105.41 57.15 0)
+			(at 214.63 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1019,7 +1028,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 105.41 69.85 0)
+			(at 214.63 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1028,12 +1037,13 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 105.41 63.5 0)
+			(at 215.90 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
+					(hide yes)
 			)
 		)
 		(pin "1"
@@ -1053,7 +1063,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 105.41 58.42 90)
+		(at 215.90 124.46 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1062,7 +1072,7 @@
 		(fields_autoplaced no)
 		(uuid "a6dfd58c-d9df-45f5-bb1f-3c1d97edc3ff")
 		(property "Reference" "R21"
-			(at 105.41 52.07 0)
+			(at 214.63 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1071,7 +1081,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 105.41 64.77 0)
+			(at 214.63 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1080,12 +1090,13 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 105.41 58.42 0)
+			(at 215.90 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
+					(hide yes)
 			)
 		)
 		(pin "1"
@@ -1105,7 +1116,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 68.58) (xy 87.63 68.58)
+			(xy 177.80 134.62) (xy 228.60 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1115,7 +1126,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 53.34) (xy 72.39 53.34)
+			(xy 177.80 119.38) (xy 177.80 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1125,7 +1136,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 53.34) (xy 87.63 53.34)
+			(xy 177.80 106.68) (xy 228.60 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1135,7 +1146,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 68.58) (xy 97.79 68.58)
+			(xy 177.80 134.62) (xy 203.20 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1145,7 +1156,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 68.58) (xy 97.79 64.77)
+			(xy 203.20 134.62) (xy 203.20 130.81)
 		)
 		(stroke
 			(width 0)
@@ -1155,7 +1166,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 53.34) (xy 97.79 53.34)
+			(xy 203.20 106.68) (xy 203.20 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1165,17 +1176,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 53.34) (xy 97.79 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50685126-4d6d-41ed-b28d-8c52ed780101")
-	)
-	(wire
-		(pts
-			(xy 69.85 60.96) (xy 62.23 60.96)
+			(xy 167.64 127.00) (xy 154.94 127.00)
 		)
 		(stroke
 			(width 0)
@@ -1185,7 +1186,17 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 68.58) (xy 80.01 68.58)
+			(xy 154.94 134.62) (xy 154.94 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a25a2000-0001-4000-8000-000000000001")
+	)
+	(wire
+		(pts
+			(xy 154.94 134.62) (xy 177.80 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1195,7 +1206,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 63.5) (xy 101.6 63.5)
+			(xy 187.96 129.54) (xy 212.09 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1205,7 +1216,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 63.5) (xy 125.73 63.5)
+			(xy 219.71 129.54) (xy 236.22 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1215,7 +1226,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 58.42) (xy 101.6 58.42)
+			(xy 187.96 124.46) (xy 212.09 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1225,7 +1236,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 58.42) (xy 125.73 58.42)
+			(xy 219.71 124.46) (xy 236.22 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1233,8 +1244,18 @@
 		)
 		(uuid "7dbcc5ea-51f8-4dfa-a781-4e508d255196")
 	)
+	(wire
+		(pts
+			(xy 177.80 106.68) (xy 203.20 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50685126-4d6d-41ed-b28d-8c52ed780101")
+	)
 	(label "SLOT_RC_3V3"
-		(at 90.17 68.58 0.0000)
+		(at 190.50 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1244,7 +1265,7 @@
 		(uuid "c7fb651a-7eef-47d1-b1ab-cd8442e26e9c")
 	)
 	(label "PCIE_REFCLK_P"
-		(at 125.73 63.5 0.0000)
+		(at 236.22 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1254,7 +1275,7 @@
 		(uuid "9a015785-61f1-46f8-a0a1-31f3efd10d85")
 	)
 	(label "PCIE_REFCLK_N"
-		(at 125.73 58.42 0.0000)
+		(at 236.22 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1264,12 +1285,12 @@
 		(uuid "51dbf244-d00f-4b8c-8e53-04762021cbd9")
 	)
 	(no_connect
-		(at 72.39 63.5)
+		(at 170.18 129.54)
 		(uuid "c564777e-5b81-41ef-89ce-319df2887739")
 	)
 	(polyline
 		(pts
-			(xy 55 45) (xy 130 45) (xy 130 80) (xy 55 80) (xy 55 45)
+			(xy 139.70 96.52) (xy 251.46 96.52) (xy 251.46 152.40) (xy 139.70 152.40) (xy 139.70 96.52)
 		)
 		(stroke
 			(width 0.254)
@@ -1277,39 +1298,123 @@
 		)
 		(uuid "fee7e413-8e91-4d30-9087-c7e4d15c0495")
 	)
-	(text "PHASE6_HCSL_REFCLK: Y1 SiT9365 100MHz HCSL drives PCIE_REFCLK_P/N via R20/R21=0R (populate-by-default for enum-capable GO). DNP R20/R21 only if external host/ALINX REFCLK drives bus."
+	(text "INFRASTRUCTURE · CLOCK (primary)"
 		(exclude_from_sim no)
-		(at 12.7 12.7 0)
+		(at 15.24 15.24 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2.54 2.54)
+					(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "11d124cd-3fa2-4cb4-bb6d-f30ee6b61774")
+	)
+	(text "Y1 SiT9365 100 MHz HCSL → PCIE_REFCLK_P/N via R20/R21=0R (populate-by-default). DNP series only if external host REFCLK drives the bus."
+		(exclude_from_sim no)
+		(at 15.24 20.32 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+					(italic yes)
 			)
 			(justify left)
 		)
 		(uuid "26a9a8e9-e4b7-48db-b441-4840707ecf20")
 	)
-	(text "Y1 SIT9365AI-4B3-33N100.000000X · R20/R21 0 Ω populate · 100 Ω diff"
+	(text "CLOCK"
 		(exclude_from_sim no)
-		(at 57 42 0.0000)
-		(effects
-			(font
-				(size 0.9 0.9)
-				(italic yes)
-			)
-		)
-		(uuid "1e99c393-dbba-4563-9d26-121de89f94ab")
-	)
-	(text "HCSL REFCLK 100 MHz"
-		(exclude_from_sim no)
-		(at 12.7 10.16 0)
+		(at 142.24 99.06 0)
 		(effects
 			(font
 				(size 1.8 1.8)
+					(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a25a3001-c1c0-4000-8000-000000000001")
+	)
+	(text "Y1 SIT9365AI-4B3-33N100.000000X · 100 Ω diff HCSL"
+		(exclude_from_sim no)
+		(at 154.94 99.06 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+					(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "1e99c393-dbba-4563-9d26-121de89f94ab")
+	)
+	(text "POWER — Y1 VDD = SLOT_RC_3V3 (sheet 10 bucks / slot rails). Decouple C20 at oscillator."
+		(exclude_from_sim no)
+		(at 292.10 114.30 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+					(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "a25a3002-f000-4000-8000-000000000002")
+	)
+	(text "RESET — PERST# RC↔EP sideband lives on sheet 20 (not driven on this sheet)."
+		(exclude_from_sim no)
+		(at 292.10 121.92 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+					(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "a25a3003-2500-4000-8000-000000000003")
+	)
+	(text "SIDEBAND — PCIE_REFCLK_P/N land on sheet 20 CEM pins; common-clock fabric with PERST#."
+		(exclude_from_sim no)
+		(at 292.10 129.54 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+					(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "a25a3004-5b00-4000-8000-000000000004")
+	)
+	(text "→ sheet 20"
+		(exclude_from_sim no)
+		(at 236.22 119.38 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+					(italic yes)
+			)
+			(justify left)
+		)
+		(uuid "a25a3005-0a70-4000-8000-000000000005")
+	)
+	(text "INFRASTRUCTURE RELATIONS"
+		(exclude_from_sim no)
+		(at 292.10 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 				(bold yes)
 			)
 			(justify left)
 		)
-		(uuid "11d124cd-3fa2-4cb4-bb6d-f30ee6b61774")
+		(uuid "a25a3006-4e10-4000-8000-000000000006")
+	)
+	(polyline
+		(pts
+			(xy 287.02 101.60) (xy 406.40 101.60) (xy 406.40 144.78) (xy 287.02 144.78) (xy 287.02 101.60)
+		)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(uuid "a25a4001-4e10-4000-8000-000000000001")
 	)
 	(sheet_instances
 		(path "/"

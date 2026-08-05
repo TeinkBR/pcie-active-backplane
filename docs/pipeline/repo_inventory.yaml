@@ -1,0 +1,241 @@
+pipeline: docs_pipeline_microtasks_v3
+agent: repo-map-agent
+product: TeinkBR PCIe Active Backplane Gen3×16
+product_lock: powered dual-slot PCIe CEM active backplane; NO QSFP/DDR/FPGA fabric
+repo_root: /Users/jingyili/Downloads/Cursor/matriq-pcie-active-backplane
+cad_root: hardware/pcie_active_backplane_x16
+customer_sheets:
+- sheet_id: '00'
+  file: hardware/pcie_active_backplane_x16/sheets/00_hierarchical_root.kicad_sch
+  exists: true
+  role_hint: hierarchy_nav
+- sheet_id: '10'
+  file: hardware/pcie_active_backplane_x16/sheets/10_power_entry.kicad_sch
+  exists: true
+  role_hint: power_entry
+- sheet_id: '20'
+  file: hardware/pcie_active_backplane_x16/sheets/20_pcie_interconnect.kicad_sch
+  exists: true
+  role_hint: pcie_interconnect
+- sheet_id: '25'
+  file: hardware/pcie_active_backplane_x16/sheets/25_refclk_hcsl.kicad_sch
+  exists: true
+  role_hint: refclk_hcsl
+- sheet_id: '30'
+  file: hardware/pcie_active_backplane_x16/sheets/30_debug_testpoints.kicad_sch
+  exists: true
+  role_hint: debug_testpoints
+- sheet_id: '41'
+  file: hardware/pcie_active_backplane_x16/sheets/41_fmc_expansion.kicad_sch
+  exists: true
+  role_hint: fmc_stub
+extra_cad:
+- hardware/pcie_active_backplane_x16/pcie_active_backplane_x16.kicad_sch
+- hardware/pcie_active_backplane_x16/pcie_active_backplane_x16.kicad_pro
+- hardware/pcie_active_backplane_x16/pcie_active_backplane_x16_4layer.kicad_pro
+- hardware/pcie_active_backplane_x16/brochure/50_product_brochure_A1.kicad_sch
+docs:
+- docs/ARCHITECTURE.md
+- docs/BRINGUP.md
+- docs/PCB_LAYOUT_CONSTRAINTS.md
+- docs/POWER.md
+- docs/SCHEMATIC_DRAWING_CONSTRAINTS.md
+- docs/USAGE.md
+- docs/research/BROCHURE_SCHEMATIC_SOURCES.md
+- docs/research/VISUAL_EXCELLENCE_SOURCES.md
+viz:
+  readme: viz/README.md
+  svg:
+  - viz/svg/00_hierarchical_root-Debug TPs.svg
+  - viz/svg/00_hierarchical_root-FMC FUTURE STUB (not in fab).svg
+  - viz/svg/00_hierarchical_root-PCIe Interconnect.svg
+  - viz/svg/00_hierarchical_root-Power Entry.svg
+  - viz/svg/00_hierarchical_root-REFCLK HCSL.svg
+  - viz/svg/00_hierarchical_root.svg
+  - viz/svg/10_power_entry.svg
+  - viz/svg/20_pcie_interconnect.svg
+  - viz/svg/25_refclk_hcsl.svg
+  - viz/svg/30_debug_testpoints.svg
+  - viz/svg/41_fmc_expansion.svg
+  - viz/svg/50_product_brochure_A1.svg
+  - viz/svg/board_B_Cu.svg
+  - viz/svg/board_Edge_Cuts.svg
+  - viz/svg/board_F_Cu.svg
+  - viz/svg/board_F_Silkscreen.svg
+  - viz/svg/pcb_bottom.svg
+  - viz/svg/pcb_silk_top.svg
+  - viz/svg/pcb_top.svg
+  img:
+  - viz/img/00_hierarchical_root.png
+  - viz/img/10_power_entry.png
+  - viz/img/20_pcie_interconnect.png
+  - viz/img/25_refclk_hcsl.png
+  - viz/img/30_debug_testpoints.png
+  - viz/img/41_fmc_expansion.png
+  - viz/img/pcb_b_cu.png
+  - viz/img/pcb_bottom.png
+  - viz/img/pcb_f_cu.png
+  - viz/img/pcb_silk_top.png
+  - viz/img/pcb_top.png
+  - viz/img/sch_00_root.png
+  - viz/img/sch_10_power.png
+  - viz/img/sch_20_pcie.png
+  - viz/img/sch_25_refclk.png
+  - viz/img/sch_30_debug.png
+  - viz/img/sch_41_fmc.png
+  - viz/img/sch_brochure_product.png
+  pdf:
+  - viz/pdf/00_hierarchical_root.pdf
+  - viz/pdf/10_power_entry.pdf
+  - viz/pdf/20_pcie_interconnect.pdf
+  - viz/pdf/25_refclk_hcsl.pdf
+  - viz/pdf/30_debug_testpoints.pdf
+  - viz/pdf/41_fmc_expansion.pdf
+  - viz/pdf/50_product_brochure_A1.pdf
+  - viz/pdf/brochure_product_A1.pdf
+  - viz/pdf/customer_sheets.pdf
+  - viz/pdf/hierarchical_full.pdf
+  reports:
+  - viz/reports/brochure_visual_excellence.md
+  - viz/reports/cam.cli.txt
+  - viz/reports/design_review_baseline.md
+  - viz/reports/design_review_rework.md
+  - viz/reports/drc.cli.txt
+  - viz/reports/drc.json
+  - viz/reports/erc_hier.cli.txt
+  - viz/reports/erc_hier.json
+  - viz/reports/erc_hier.rpt
+  - viz/reports/erc_hier_mcp.json
+  - viz/reports/erc_sheet20.cli.txt
+  - viz/reports/export.cli.txt
+  - viz/reports/export_qa.txt
+  - viz/reports/export_qa_phase2_note.md
+  - viz/reports/fab_zip_sha256.txt
+  - viz/reports/industrial_loop1_baseline.md
+  - viz/reports/lane_length_skew.json
+  - viz/reports/lane_length_skew.md
+  - viz/reports/mcp_failure_analysis.md
+  - viz/reports/pcb_sha256.txt
+  - viz/reports/pcb_silk_phase2.md
+  - viz/reports/run_export_qa.py
+  - viz/reports/stackup.md
+  - viz/reports/visual_excellence_phase3.md
+gallery:
+  readme: gallery/README.md
+  svg:
+  - gallery/svg/50_product_brochure_A1.svg
+  img:
+  - gallery/img/00_hierarchical_root.png
+  - gallery/img/10_power_entry.png
+  - gallery/img/20_pcie_interconnect.png
+  - gallery/img/25_refclk_hcsl.png
+  - gallery/img/30_debug_testpoints.png
+  - gallery/img/41_fmc_expansion.png
+  - gallery/img/pcb_b_cu.png
+  - gallery/img/pcb_bottom.png
+  - gallery/img/pcb_f_cu.png
+  - gallery/img/pcb_silk_top.png
+  - gallery/img/pcb_top.png
+  - gallery/img/sch_00_root.png
+  - gallery/img/sch_10_power.png
+  - gallery/img/sch_20_pcie.png
+  - gallery/img/sch_25_refclk.png
+  - gallery/img/sch_30_debug.png
+  - gallery/img/sch_41_fmc.png
+  - gallery/img/sch_brochure_product.png
+  pdf:
+  - gallery/pdf/00_hierarchical_root.pdf
+  - gallery/pdf/10_power_entry.pdf
+  - gallery/pdf/20_pcie_interconnect.pdf
+  - gallery/pdf/25_refclk_hcsl.pdf
+  - gallery/pdf/30_debug_testpoints.pdf
+  - gallery/pdf/41_fmc_expansion.pdf
+  - gallery/pdf/50_product_brochure_A1.pdf
+  - gallery/pdf/brochure_product_A1.pdf
+  - gallery/pdf/customer_sheets.pdf
+  - gallery/pdf/hierarchical_full.pdf
+  reports:
+  - gallery/reports/brochure_visual_excellence.md
+  - gallery/reports/drc.json
+  - gallery/reports/erc_hier.cli.txt
+  - gallery/reports/erc_hier.rpt
+  - gallery/reports/erc_report.json
+  - gallery/reports/erc_sheet20.cli.txt
+  - gallery/reports/export_qa.txt
+  - gallery/reports/export_qa_phase2_note.md
+  - gallery/reports/fab_zip_sha256.txt
+  - gallery/reports/pcb_sha256.txt
+  - gallery/reports/stackup.md
+  - gallery/reports/visual_excellence_phase3.md
+agent_tree:
+  agents:
+  - agent/agents/architecture-block-ranker.md
+  - agent/agents/brochure-copy-agent.md
+  - agent/agents/brochure-schematic-drafter.md
+  - agent/agents/hero-page-composer.md
+  - agent/agents/hero-parity-agent.md
+  - agent/agents/kicad-design-review.md
+  - agent/agents/release-agent.md
+  - agent/agents/repo-map-agent.md
+  - agent/agents/sch-page-composer.md
+  - agent/agents/schematic-industrial-drafter.md
+  - agent/agents/schematic-semantic-parser.md
+  - agent/agents/sheet10-layout-agent.md
+  - agent/agents/sheet20-layout-agent.md
+  - agent/agents/sideband-agent.md
+  - agent/agents/svg-audit-agent.md
+  - agent/agents/system-architecture-extractor.md
+  skills:
+  - agent/skills/gallery-industrial-package
+  - agent/skills/mcp-brochure-architecture-check
+  - agent/skills/mcp-sch-score-filter
+  - agent/skills/pcie-backplane-brochure-drawing
+  - agent/skills/pcie-backplane-pcb-silk
+  - agent/skills/pcie-backplane-schematic-drawing
+  - agent/skills/sch-a3-page-composer
+  - agent/skills/sch-annotation-budget
+  - agent/skills/sch-block-importance-score
+  - agent/skills/sch-industrial-layout-rules
+  - agent/skills/sch-overview-extraction
+  - agent/skills/sch-pin-encyclopedia-layout
+  rules:
+  - agent/rules/schematic-export-qa.mdc
+cursor_mirror:
+  agents:
+  - .cursor/agents/architecture-block-ranker.md
+  - .cursor/agents/brochure-copy-agent.md
+  - .cursor/agents/brochure-schematic-drafter.md
+  - .cursor/agents/hero-page-composer.md
+  - .cursor/agents/hero-parity-agent.md
+  - .cursor/agents/kicad-design-review.md
+  - .cursor/agents/release-agent.md
+  - .cursor/agents/repo-map-agent.md
+  - .cursor/agents/sch-page-composer.md
+  - .cursor/agents/schematic-industrial-drafter.md
+  - .cursor/agents/schematic-semantic-parser.md
+  - .cursor/agents/sheet10-layout-agent.md
+  - .cursor/agents/sheet20-layout-agent.md
+  - .cursor/agents/sideband-agent.md
+  - .cursor/agents/svg-audit-agent.md
+  - .cursor/agents/system-architecture-extractor.md
+  skills:
+  - .cursor/skills/gallery-industrial-package
+  - .cursor/skills/mcp-brochure-architecture-check
+  - .cursor/skills/mcp-sch-score-filter
+  - .cursor/skills/pcie-backplane-brochure-drawing
+  - .cursor/skills/pcie-backplane-pcb-silk
+  - .cursor/skills/pcie-backplane-schematic-drawing
+  - .cursor/skills/sch-a3-page-composer
+  - .cursor/skills/sch-annotation-budget
+  - .cursor/skills/sch-block-importance-score
+  - .cursor/skills/sch-industrial-layout-rules
+  - .cursor/skills/sch-overview-extraction
+  - .cursor/skills/sch-pin-encyclopedia-layout
+  rules:
+  - .cursor/rules/schematic-export-qa.mdc
+pass:
+  sheets_00_10_20_25_30_41_indexed: true
+  docs_indexed: true
+  viz_indexed: true
+  gallery_indexed: true
+  agent_indexed: true

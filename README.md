@@ -19,7 +19,8 @@ Hardware and FPGA engineers who need a powered dual-CEM fixture to:
 | KiCad 9 project (hierarchical sheets + 4-layer PCB) | `hardware/pcie_active_backplane_x16/` |
 | JLCPCB-oriented Gerbers + drill | `gerbers/` |
 | Schematic / board visualization | `viz/` |
-| GitHub gallery mirror of `viz/` | `gallery/` |
+| GitHub gallery (cover + engineering + mirrors) | `gallery/` |
+| Pipeline v3 artifacts (semantics, parity, IVS) | `docs/pipeline/` |
 | Usage, architecture, bring-up, power | `docs/` |
 | Agent drawing skills / export QA | `agent/` |
 
@@ -29,8 +30,8 @@ Hardware and FPGA engineers who need a powered dual-CEM fixture to:
 2. Power tree: [`docs/POWER.md`](docs/POWER.md)  
 3. Lab sequence: [`docs/BRINGUP.md`](docs/BRINGUP.md)  
 4. Open CAD: `hardware/pcie_active_backplane_x16/` (SoT PCB `*_4layer.kicad_pcb`)  
-5. Previews: [`viz/README.md`](viz/README.md) — **hero** = brochure product story; SoT sheets remain hierarchical 10/20/25  
-6. GitHub browse mirror: [`gallery/`](gallery/) — synced from `viz/` (`img/`, `pdf/`, `pdf/per_sheet/`); hero [`gallery/img/sch_brochure_product.png`](gallery/img/sch_brochure_product.png)
+5. Previews: [`viz/README.md`](viz/README.md) — SoT sheets hierarchical 10/20/25; architecture cover under `gallery/00_cover/`  
+6. GitHub browse mirror: [`gallery/`](gallery/) — industrial package: cover [`gallery/00_cover/teinkbr_architecture_overview.svg`](gallery/00_cover/teinkbr_architecture_overview.svg), engineering [`gallery/engineering/`](gallery/engineering/), README [`gallery/README.md`](gallery/README.md)
 
 ## Roles (fixed silk)
 

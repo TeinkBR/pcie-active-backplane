@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">TeinkBR PCIe Active Backplane - Product Architecture</title>
+  <desc id="desc">HOST/RC J2 to EP J3 via PCIe Gen3 x16 fabric; side channels Power J1/J4, REFCLK Y1, PERST#</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8eef3"/>
+      <stop offset="45%" stop-color="#d5e0ea"/>
+      <stop offset="100%" stop-color="#c5d4e2"/>
+    </linearGradient>
+    <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2f5f7a"/>
+      <stop offset="100%" stop-color="#3a7a6a"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#2a3a48"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g stroke="#b7c6d4" stroke-width="0.6" opacity="0.45">
+    <path d="M0 120 H1200 M0 240 H1200 M0 360 H1200 M0 480 H1200 M0 600 H1200"/>
+    <path d="M150 0 V675 M300 0 V675 M450 0 V675 M600 0 V675 M750 0 V675 M900 0 V675 M1050 0 V675"/>
+  </g>
+  <text x="56" y="64" fill="#1a2a36" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700">TeinkBR</text>
+  <text x="56" y="96" fill="#3a5266" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16">PCIe Active Backplane | Gen3 x16</text>
+  <text x="56" y="120" fill="#5a7080" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Powered dual-slot CEM interconnect for host RC to endpoint add-in cards</text>
+  <rect x="70" y="210" width="230" height="130" rx="4" fill="#f7fafc" stroke="#2f5f7a" stroke-width="2.5"/>
+  <text x="185" y="280" text-anchor="middle" fill="#1a2a36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">HOST / RC (J2)</text>
+  <rect x="390" y="230" width="260" height="90" rx="4" fill="url(#fabric)" stroke="#1f4658" stroke-width="2"/>
+  <text x="520" y="282" text-anchor="middle" fill="#f7fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">PCIe Gen3 x16</text>
+  <rect x="740" y="210" width="230" height="130" rx="4" fill="#f7fafc" stroke="#2f5f7a" stroke-width="2.5"/>
+  <text x="855" y="280" text-anchor="middle" fill="#1a2a36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">EP add-in (J3)</text>
+  <line x1="300" y1="275" x2="382" y2="275" stroke="#2a3a48" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="650" y1="275" x2="732" y2="275" stroke="#2a3a48" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="70" y="430" width="280" height="100" rx="4" fill="#f4f8f5" stroke="#3a7a6a" stroke-width="2"/>
+  <text x="210" y="488" text-anchor="middle" fill="#1a2a36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Power (J1 / J4)</text>
+  <rect x="400" y="430" width="240" height="100" rx="4" fill="#f8f5ef" stroke="#8a6a3a" stroke-width="2"/>
+  <text x="520" y="488" text-anchor="middle" fill="#1a2a36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">REFCLK (Y1)</text>
+  <rect x="690" y="430" width="240" height="100" rx="4" fill="#f7f2f5" stroke="#7a4a62" stroke-width="2"/>
+  <text x="810" y="488" text-anchor="middle" fill="#1a2a36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">PERST#</text>
+  <path d="M210 430 V360 H185" fill="none" stroke="#3a7a6a" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M210 360 H855" fill="none" stroke="#3a7a6a" stroke-width="1.25" stroke-dasharray="5 4" opacity="0.55"/>
+  <path d="M855 360 V340" fill="none" stroke="#3a7a6a" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M520 430 V340" fill="none" stroke="#8a6a3a" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M810 430 V340" fill="none" stroke="#7a4a62" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="1000" y="210" width="160" height="44" rx="3" fill="#1a2a36"/>
+  <text x="1080" y="237" text-anchor="middle" fill="#f0f4f8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Dual CEM seats</text>
+  <rect x="1000" y="268" width="160" height="44" rx="3" fill="#1a2a36"/>
+  <text x="1080" y="295" text-anchor="middle" fill="#f0f4f8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Powered backplane</text>
+  <rect x="1000" y="326" width="160" height="44" rx="3" fill="#1a2a36"/>
+  <text x="1080" y="353" text-anchor="middle" fill="#f0f4f8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Common REFCLK</text>
+  <text x="56" y="620" fill="#4a6070" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">SoT sheets 10 / 20 / 25 | No QSFP / DDR / FPGA | No CEM certification claim</text>
+  <text x="56" y="644" fill="#6a8090" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">architecture_manifest.yaml + brochure_text.md | Pipeline v3</text>
+</svg>
