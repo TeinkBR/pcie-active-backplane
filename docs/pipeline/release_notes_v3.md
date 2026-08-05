@@ -3,7 +3,7 @@
 **Product:** TeinkBR PCIe Active Backplane Gen3×16  
 **Pipeline:** `docs_pipeline_microtasks_v3`  
 **Date:** 2026-08-05  
-**Commit:** _(filled after publish commit)_
+**Commit:** 
 
 ## Gates
 
