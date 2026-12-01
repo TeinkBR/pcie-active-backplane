@@ -40,7 +40,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+			(property "Footprint" "revb:Renesas_NLG24P3_VQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2661,7 +2661,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
+		(property "Footprint" "revb:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
 			(at 36.83 26.67 0)
 			(effects
 				(font
@@ -3578,7 +3578,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm"
+		(property "Footprint" "revb:L_Bourns_SRP7028A_7.3x6.6mm"
 			(at 144.78 27.94 0)
 			(effects
 				(font
@@ -5419,7 +5419,7 @@
 				)
 			)
 		)
-		(property "Value" "9DBL0242BKILF"
+		(property "Value" "9DBL0242CKILF"
 			(at 45.72 98.12 0)
 			(effects
 				(font
@@ -5427,7 +5427,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+		(property "Footprint" "revb:Renesas_NLG24P3_VQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
 			(at 45.72 73.66 0)
 			(effects
 				(font
@@ -5454,7 +5454,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Renesas 9DBL0242BKILF"
+		(property "MPN" "Renesas 9DBL0242CKILF (BKILF is obsolete)"
 			(at 45.72 73.66 0)
 			(effects
 				(font
@@ -6240,7 +6240,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e6613d65-f116-5498-b837-93cd53599b4b")
 		(property "Reference" "R12"
 			(at 120.626 57.42 0)
@@ -6305,7 +6305,7 @@
 				(hide yes)
 			)
 		)
-		(property "Note" "both fitted = mid level = bypass (fanout) mode"
+		(property "Note" "Pin is internally biased to VDD/2 = bypass. Fit this alone for HIBW"
 			(at 118.11 58.42 0)
 			(effects
 				(font
@@ -6359,7 +6359,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "c2f9ff04-df35-5089-84b4-6cce8c6709b3")
 		(property "Reference" "R13"
 			(at 135.866 57.42 0)
@@ -6416,6 +6416,15 @@
 			)
 		)
 		(property "LCSC" ""
+			(at 133.35 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Note" "Fit this alone for LOBW (PLL low bandwidth)"
 			(at 133.35 58.42 0)
 			(effects
 				(font
@@ -10143,7 +10152,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PESD3V3S1BL"
+		(property "Value" "ESD 3.3V uni"
 			(at 331.7 119.61 0)
 			(effects
 				(font
@@ -10179,7 +10188,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Nexperia PESD3V3S1BL"
+		(property "MPN" "TBD: unidirectional 3.3 V ESD diode, SOD-323 (choose in BOM phase)"
 			(at 322.58 118.11 0)
 			(effects
 				(font
@@ -10290,7 +10299,7 @@
 	)
 	(symbol
 		(lib_id "revb:R")
-		(at 350.52 116.84 0)
+		(at 351.79 116.84 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10298,7 +10307,7 @@
 		(dnp no)
 		(uuid "0c64322a-af87-56ae-a464-9e52e17a0385")
 		(property "Reference" "R16"
-			(at 353.036 115.84 0)
+			(at 354.306 115.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10307,7 +10316,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 353.036 118.34 0)
+			(at 354.306 118.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10316,7 +10325,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 350.52 116.84 0)
+			(at 351.79 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10325,7 +10334,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 350.52 116.84 0)
+			(at 351.79 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10334,7 +10343,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 350.52 116.84 0)
+			(at 351.79 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10343,7 +10352,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 350.52 116.84 0)
+			(at 351.79 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10352,7 +10361,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 350.52 116.84 0)
+			(at 351.79 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10376,7 +10385,7 @@
 		)
 	)
 	(label "HOLD_EP"
-		(at 350.52 113.03 90)
+		(at 351.79 113.03 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10388,7 +10397,7 @@
 	)
 	(hierarchical_label "PERST_EP_N"
 		(shape output)
-		(at 350.52 120.65 270)
+		(at 351.79 120.65 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10400,7 +10409,7 @@
 	)
 	(symbol
 		(lib_id "revb:TestPoint")
-		(at 365.76 107.95 0)
+		(at 367.03 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10408,7 +10417,7 @@
 		(dnp no)
 		(uuid "af210a5c-4eee-5ac2-b875-34329c9c17de")
 		(property "Reference" "TP5"
-			(at 367.26 105.299 0)
+			(at 368.53 105.299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10417,7 +10426,7 @@
 			)
 		)
 		(property "Value" "REFCLK_RC_P"
-			(at 367.26 107.799 0)
+			(at 368.53 107.799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10426,7 +10435,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 365.76 107.95 0)
+			(at 367.03 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10435,7 +10444,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 365.76 107.95 0)
+			(at 367.03 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10444,7 +10453,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 365.76 107.95 0)
+			(at 367.03 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10453,7 +10462,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 365.76 107.95 0)
+			(at 367.03 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10462,7 +10471,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 365.76 107.95 0)
+			(at 367.03 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10484,7 +10493,7 @@
 	)
 	(hierarchical_label "REFCLK_RC_P"
 		(shape output)
-		(at 365.76 107.95 270)
+		(at 367.03 107.95 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10496,7 +10505,7 @@
 	)
 	(symbol
 		(lib_id "revb:TestPoint")
-		(at 384.81 107.95 0)
+		(at 386.08 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10504,7 +10513,7 @@
 		(dnp no)
 		(uuid "69b9e03f-9ff9-5f7c-999b-f4a08e7a14d1")
 		(property "Reference" "TP6"
-			(at 386.31 105.299 0)
+			(at 387.58 105.299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10513,7 +10522,7 @@
 			)
 		)
 		(property "Value" "3V3_AON"
-			(at 386.31 107.799 0)
+			(at 387.58 107.799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10522,7 +10531,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 384.81 107.95 0)
+			(at 386.08 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10531,7 +10540,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 384.81 107.95 0)
+			(at 386.08 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10540,7 +10549,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 384.81 107.95 0)
+			(at 386.08 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10549,7 +10558,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 384.81 107.95 0)
+			(at 386.08 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10558,7 +10567,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 384.81 107.95 0)
+			(at 386.08 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10580,7 +10589,7 @@
 	)
 	(hierarchical_label "3V3_AON"
 		(shape output)
-		(at 384.81 107.95 270)
+		(at 386.08 107.95 270)
 		(fields_autoplaced yes)
 		(effects
 			(font

@@ -49,7 +49,7 @@ From `TPS25982_SLVSEI3D.pdf` (Rev. D, May 2026), pages 5-6 and 55-57:
 - Pinout matches the prompt exactly: IN 1/2/3/16 + pad 25; GND 4/5/14 + pad 26; EN/UVLO 6; ITIMER 7; ILIM 8; IMON 9; RETRY_DLY 10; NRETRY 11; LDSTRT 12; PG 13; dVdt 15; OUT 17-24.
 - Body 4.0 × 4.0 mm (3.9-4.1), 0.5 mm pitch, 0.8-1.0 mm high.
 - Land pattern (example board layout):
-  - 24 pads of 0.575 × 0.24 mm, R0.05. Pad-row centerline span 3.825 mm (pad centers at ±1.625 mm).
+  - 24 pads of 0.575 × 0.24 mm, R0.05. The (3.825) dimension is **centre-to-centre of opposite pad rows**, so pad centres sit at ±1.9125 mm. This corrects an earlier note that said ±1.625; the pads extend 0.2 mm beyond the 4.0 mm body.
   - Pin 1 at top left. Pins 1-6 run down the left side, 7-12 along the bottom, 13-18 up the right side, 19-24 along the top, counter-clockwise.
   - **Pad 25 (IN): 2.7 × 1.45 mm, center offset +0.625 mm** toward the pin 1/24 side. 6 vias Ø0.2 on a 1.1 × 1.1 grid.
   - **Pad 26 (GND): 2.7 × 0.85 mm, center offset −0.925 mm.** 3 vias Ø0.2 at 1.1 mm pitch.
@@ -129,3 +129,14 @@ User-supplied Samtec prints, checked 2026-12-01:
   - **Decision (user, 2026-12-01): FFSD ribbon cable mating, so the header stays FTS-150-01-L-D (-01, 3.05 mm post).** The CLP socket suggestion is withdrawn. Mating cables are Samtec FFSD 2×50 1.27 mm assemblies, length and ends ordered per use. Footprint unchanged.
 
 Until then, Phase B builds both footprints from the numbers above and marks them "pending vendor cross-check".
+
+## 8. 9DBL0242 clock buffer (Renesas 9DBL02x2/04x2/06x1/08x1C datasheet, from renesas.com)
+
+Saved as `rev-b-inputs/clock/vendor/Renesas_9DBL02x2-08x1C_datasheet.pdf`.
+
+- **Orderable part: 9DBL0242CKILF** (tray) / CKILFT (reel). **9DBL0242BKILF is listed as obsolete**, so the design was changed to CKILF. Renesas notes that its timing business moved to SiTime; documents stay on renesas.com through late 2026.
+- 24-pin pinout (9DBL02x2 column) matches the symbol: FB_DNC 1/2, CLK_IN 4/5, vOE0# 15, vOE1# 19, CKPWRGD_PD# 22 (internal 120 kΩ pull-up), HIBW_BYPM_LOBW# 24, EPAD 25 = GND.
+- **9DBL0x4x = integrated 100 Ω output terminations** (0x5x = 85 Ω). This matches the REFCLK_100 netclass, with no external output resistors.
+- **HIBW_BYPM_LOBW# is internally biased to VDD/2 (bypass)**. The two 10 kΩ strap resistors are now **DNP options**: fit to 3V3 for HIBW, or to GND for LOBW.
+- Input requirements: V_CROSS 150-900 mV, V_SWING ≥ 300 mV differential, slew 0.4-8 V/ns. An HCSL oscillator with 33 Ω series and 49.9 Ω shunt resistors meets this; LVDS (1.2 V common mode) would not.
+- **Package: NLG24P3** (datasheet p.29, Rev.06 May 2025): 4.0 × 4.0 × 0.9 mm, 0.5 pitch, **EP 2.60 × 2.60**. Recommended land: 0.25 × 0.55 mm pads (rows 3.20 inner / 4.30 outer), 0.30 mm EP-to-pad gap. The stock KiCad footprint's 0.825 mm pads differ, so a vendor-exact footprint was built. (The NLG24P4 drawing found by search, with EP 2.50, is a different variant and is not used.)

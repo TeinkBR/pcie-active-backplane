@@ -69,7 +69,7 @@ CK9DBL = _add(S.box('9DBL0242', [{
           ('13', 'DIF0', 'output'), ('14', 'DIF0#', 'output'), ('17', 'DIF1', 'output'), ('18', 'DIF1#', 'output'),
           None, ('11', 'NC', 'no_connect'), ('12', 'NC', 'no_connect'), ('20', 'NC', 'no_connect'),
           ('6', 'GNDDIG', 'power_in'), ('25', 'EPAD', 'power_in')]}],
-    fp='Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm',
+    fp='revb:Renesas_NLG24P3_VQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm',
     ds='https://www.renesas.com/en/document/dst/9dbl02x2-datasheet',
     desc='2-output 3.3 V PCIe zero-delay/fanout buffer, LP-HCSL with integrated 100 ohm terminations'))
 
@@ -108,7 +108,7 @@ def _fmc_units():
 
 
 FMC = _add(S.box('FMC_HPC_Carrier', _fmc_units(), ref='J',
-                 fp='Connector_Samtec:Samtec_FMC_ASP-134486-01_10x40_P1.27mm_Vertical',
+                 fp='revb:Samtec_FMC_ASP-134486-01_10x40_P1.27mm_Vertical',
                  desc='VITA 57.1 FMC HPC carrier connector (5 units: AB, CD, EF, GH, JK)'))
 HDR2x50 = _add(S.box('Conn_02x50_Odd_Even', [{
     'L': [(str(2 * i + 1), f'Pin_{2 * i + 1}', 'passive') for i in range(50)],
@@ -122,12 +122,12 @@ FP = dict(
     C0805='Capacitor_SMD:C_0805_2012Metric', C1206='Capacitor_SMD:C_1206_3216Metric',
     C1210='Capacitor_SMD:C_1210_3225Metric', CP='Capacitor_SMD:CP_Elec_10x10.5',
     LED='LED_SMD:LED_0603_1608Metric', FB='Inductor_SMD:L_0805_2012Metric',
-    L='Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm', TP='TestPoint:TestPoint_Pad_D1.5mm',
+    L='revb:L_Bourns_SRP7028A_7.3x6.6mm', TP='TestPoint:TestPoint_Pad_D1.5mm',
     SOT23='Package_TO_SOT_SMD:SOT-23', SOT236='Package_TO_SOT_SMD:SOT-23-6',
     SMC='Diode_SMD:D_SMC', SOD323='Diode_SMD:D_SOD-323',
-    PFUSE='Fuse:Fuse_1812_4532Metric', FUSE='Fuse:Fuseholder_Blade_Mini_Keystone_3568',
-    EPS='Connector_Molex:Molex_Mini-Fit_Jr_5566-08A_2x04_P4.20mm_Vertical',
-    PEG6='Connector_Molex:Molex_Mini-Fit_Jr_5566-06A_2x03_P4.20mm_Vertical',
+    PFUSE='revb:Fuse_1812_4532Metric', FUSE='Fuse:Fuseholder_Blade_Mini_Keystone_3568',
+    EPS='revb:Molex_Mini-Fit_Jr_5566-08A_2x04_P4.20mm_Vertical',
+    PEG6='revb:Molex_Mini-Fit_Jr_5566-06A_2x03_P4.20mm_Vertical',
     H1x04='Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical',
     H1x02='Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical',
     H2x04_127='Connector_PinHeader_1.27mm:PinHeader_2x04_P1.27mm_Vertical',
@@ -180,7 +180,8 @@ def buck(vin, vout, pg, tag, l_val='6.8uH', rfbt='100k', rfbb='43.2k', n_out=4, 
     sw, boot, vcc, fbn = f'{tag}_SW', f'{tag}_BOOT', f'{tag}_VCC', f'{tag}_FB'
     parts = [
         Comp(LMR, 'LMR33640ADDA', {'1': 'GND', '2': vin, '3': en or vin, '4': pg, '5': fbn, '6': vcc,
-                                   '7': boot, '8': sw, '9': 'GND'}, mpn='TI LMR33640ADDAR', fixed=fixed),
+                                   '7': boot, '8': sw, '9': 'GND'}, 'revb:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias',
+             mpn='TI LMR33640ADDAR', fixed=fixed),
         c(vin, 'GND', '10uF 25V X7R', FP['C1206']), c(vin, 'GND', '220nF 50V'),
         c(vcc, 'GND', '1uF 16V'), c(boot, sw, '100nF 16V'),
         Comp(L, l_val, {'1': sw, '2': vout}, FP['L'], mpn=f'Bourns SRP7028A-{l_val.replace("uH", "R").replace(".", "")}M'),
@@ -275,15 +276,15 @@ def clock_reset():
         r('OSC_OE', '3V3_AON', '10k'), c('3V3_AON', 'GND', '100nF'),
         r('OSC_P', 'CLKIN_P', '33'), r('OSC_N', 'CLKIN_N', '33'),
         r('CLKIN_P', 'GND', '49.9 1%'), r('CLKIN_N', 'GND', '49.9 1%'),
-        Comp(CK9DBL, '9DBL0242BKILF', {
+        Comp(CK9DBL, '9DBL0242CKILF', {
             '1': None, '2': None, '3': 'VDDR', '4': 'CLKIN_P', '5': 'CLKIN_N', '6': 'GND', '7': 'CK_SDATA',
             '8': 'VDDD', '9': 'CK_SCLK', '10': 'VDDO', '11': None, '12': None, '13': 'REFCLK_RC_P',
             '14': 'REFCLK_RC_N', '15': 'GND', '16': 'VDDA', '17': 'REFCLK_EP_P', '18': 'REFCLK_EP_N', '19': 'GND',
             '20': None, '21': 'VDDO', '22': 'AON_PG', '23': None, '24': 'CK_BW', '25': 'GND'},
-            mpn='Renesas 9DBL0242BKILF'),
+            mpn='Renesas 9DBL0242CKILF (BKILF is obsolete)'),
         r('CK_SDATA', '3V3_AON', '10k'), r('CK_SCLK', '3V3_AON', '10k'),
-        r('CK_BW', '3V3_AON', '10k', note='both fitted = mid level = bypass (fanout) mode'),
-        r('CK_BW', 'GND', '10k'),
+        r('CK_BW', '3V3_AON', '10k', dnp=True, note='Pin is internally biased to VDD/2 = bypass. Fit this alone for HIBW'),
+        r('CK_BW', 'GND', '10k', dnp=True, note='Fit this alone for LOBW (PLL low bandwidth)'),
         *[x for rail in ('VDDR', 'VDDD', 'VDDA', 'VDDO') for x in (
             Comp(FB, '120R 1A', {'1': '3V3_AON', '2': rail}, FP['FB'], mpn='Murata BLM21PG121SN1D'),
             c(rail, 'GND', '100nF'), flag(rail))],
@@ -300,7 +301,7 @@ def clock_reset():
              note='RESET button pulls both MR nets low'),
         # FPGA hold of J3 PERST#: open-drain from AXKU15, ESD clamp, 1k series
         Comp(C1x02, 'FPGA_HOLD_EP', {'1': 'HOLD_EP', '2': 'GND'}, FP['H1x02'], ref='J'),
-        Comp(TVS, 'PESD3V3S1BL', {'1': 'HOLD_EP', '2': 'GND'}, FP['SOD323'], mpn='Nexperia PESD3V3S1BL'),
+        Comp(TVS, 'ESD 3.3V uni', {'1': 'HOLD_EP', '2': 'GND'}, FP['SOD323'], mpn='TBD: unidirectional 3.3 V ESD diode, SOD-323 (choose in BOM phase)'),
         r('HOLD_EP', 'PERST_EP_N', '1k'),
         tp('REFCLK_RC_P'), tp('3V3_AON'),
     ]

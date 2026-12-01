@@ -1,10 +1,17 @@
 (fp_lib_table
   (version 7)
   (lib
+    (name revb)
+    (type KiCad)
+    (uri "${KIPRJMOD}/footprints/revb.pretty")
+    (descr "Rev B project footprints (vendor-derived and envelope-model copies)")
+    (options "")
+  )
+  (lib
     (name martriq)
     (type KiCad)
     (uri "${KIPRJMOD}/footprints/martriq.pretty")
-    (descr "MartriQ backplane custom footprints")
+    (descr "Rev A custom footprints (archive only; not used by rev B)")
     (options "")
   )
 )

@@ -1,0 +1,69 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-01T13:24:29+0100",
+    "kicad_version": "9.0.4",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4",
+            "violations": []
+        },
+        {
+            "path": "/power_input/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8",
+            "violations": []
+        },
+        {
+            "path": "/clock_reset/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669",
+            "violations": []
+        },
+        {
+            "path": "/sideband_ui/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/f780b2c6-2db7-59bd-8028-3047fd192dd9",
+            "violations": []
+        },
+        {
+            "path": "/slot_power_RC/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/e983d6bb-6612-5158-a344-8341fda71827",
+            "violations": []
+        },
+        {
+            "path": "/slot_power_EP/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/59b0428c-ffad-5e08-9c2f-0729dc214a74",
+            "violations": []
+        },
+        {
+            "path": "/slot_J2_RC/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1f1c0ba1-ebde-5834-94cb-397f8afd649b",
+            "violations": []
+        },
+        {
+            "path": "/slot_J3_EP/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/21f2154c-2ea3-599c-8347-ca02c4416ef3",
+            "violations": []
+        },
+        {
+            "path": "/fmc_power_1/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/ca86af3c-3c9d-5918-8d2a-5647ba390ed7",
+            "violations": []
+        },
+        {
+            "path": "/fmc_power_2/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/3bc84002-785f-5d35-8970-0ad739fa1f29",
+            "violations": []
+        },
+        {
+            "path": "/fmc_carrier_1/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/c80e0ba8-579c-5621-a030-6e60f39ed1ec",
+            "violations": []
+        },
+        {
+            "path": "/fmc_carrier_2/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/79d15dea-5969-5c78-b3f2-177bc5020c90",
+            "violations": []
+        }
+    ],
+    "source": "pcie_active_backplane_x16.kicad_sch"
+}

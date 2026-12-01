@@ -345,7 +345,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+		(property "Footprint" "revb:Renesas_NLG24P3_VQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5404,7 +5404,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Samtec:Samtec_FMC_ASP-134486-01_10x40_P1.27mm_Vertical"
+		(property "Footprint" "revb:Samtec_FMC_ASP-134486-01_10x40_P1.27mm_Vertical"
 			(at 0 0 0)
 			(effects
 				(font
