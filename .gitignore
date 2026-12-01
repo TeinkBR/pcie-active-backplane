@@ -8,3 +8,6 @@ viz/_mcp_export/
 hardware/**/out/
 *.bak_pre_*
 .kicad-mcp/
+
+# rev B vendor inputs (third-party, not redistributable)
+rev-b-inputs/**/vendor/
