@@ -45,6 +45,12 @@ def main():
     b.SetCopperLayerCount(6)
     for lid, name in LAYER_NAMES.items():
         b.SetLayerName(lid, name)
+    # GND planes are power layers (Specctra 'power': the autorouter never routes signals on them);
+    # L3/L4 carry pours plus some low-speed routing (mixed)
+    for lid in (pcbnew.In1_Cu, pcbnew.In4_Cu):
+        b.SetLayerType(lid, pcbnew.LT_POWER)
+    for lid in (pcbnew.In2_Cu, pcbnew.In3_Cu):
+        b.SetLayerType(lid, pcbnew.LT_MIXED)
     tb = b.GetTitleBlock()
     tb.SetTitle('PCIe x16 active backplane')
     tb.SetRevision('B')

@@ -58,9 +58,9 @@ NETCLASSES = [
     ('PCIE_85', 0.136, 0.2, 0.136, 0.127, 0.45, 0.25, ['/RC2EP_L*', '/EP2RC_L*']),
     ('REFCLK_100', 0.111, 0.2, 0.111, 0.203, 0.45, 0.25, ['/REFCLK_*', '/clock_reset/CLKIN_*', '/clock_reset/OSC_*']),
     ('FMC_100', 0.111, 0.15, 0.111, 0.203, 0.45, 0.25, ['/fmc_carrier_*/*_P', '/fmc_carrier_*/*_N']),
-    ('PWR_12V', 1.0, 0.2, 0.2, 0.25, 0.6, 0.3,
+    ('PWR_12V', 1.5, 0.25, 0.2, 0.25, 0.8, 0.4,     # autorouted, then fattened by same-net zones on L3/L4
      ['/VIN_*', '/power_input/VIN_*', '/RC_12V', '/EP_12V', '/slot_power_*/AUX_12V', '/FMC*_12V']),
-    ('PWR_3V3', 0.5, 0.15, 0.2, 0.25, 0.6, 0.3,
+    ('PWR_3V3', 0.8, 0.2, 0.2, 0.25, 0.6, 0.3,
      ['/RC_3V3*', '/EP_3V3*', '/3V3_AON', '/FMC*_3V3*', '/FMC*_VADJ']),
 ]
 DEFAULT = dict(track=0.15, clearance=0.15, via_d=0.45, via_h=0.25)
