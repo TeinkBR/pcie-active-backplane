@@ -8,6 +8,7 @@ FMC1 and FMC2 are **populated, powered VITA 57.1 HPC carrier sites with a breako
   - Connector-end pair: (−31.5, +2.0) and (+31.5, +2.0).
   - Front pair: (−29.0, +56.6) and (+27.55, +56.6).
 - Source: FMCHUB open-source FMC boards (VITA 57.1 single-width, commercial grade). The connector-end pair is confirmed by two boards and a dimensioned drawing. The front pair is from one board only.
+- **Spacer constraint:** the connector-end standoff holes sit 2.23 mm (radius) from the connector body (Samtec body ends at 29.27 mm, holes at 31.5 mm). Use **round M2.5 spacers with a base ≤ Ø4.3 mm**. The board footprint `revb:MountingHole_2.7mm_M2.5_FMC_Standoff` has a Ø4.2 pad and a courtyard of r 2.15 mm.
 - Mezzanine envelope (drawn on Dwgs.User in the footprint): 69 × 78.8 mm (regions 2 + 3), from 16.4 mm on the row-A side to 62.4 mm on the row-K side, plus a conservative 6 mm region-1 allowance. Breakout headers and tall parts stay outside it.
 
 ## Power (per site, from the F2 branch `VIN_AUX`)

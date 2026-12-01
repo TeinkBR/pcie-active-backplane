@@ -41004,7 +41004,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via"
+		(property "Footprint" "revb:MountingHole_2.7mm_M2.5_FMC_Standoff"
 			(at 280.67 160.02 0)
 			(effects
 				(font
@@ -41161,7 +41161,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via"
+		(property "Footprint" "revb:MountingHole_2.7mm_M2.5_FMC_Standoff"
 			(at 302.26 160.02 0)
 			(effects
 				(font
@@ -41318,7 +41318,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via"
+		(property "Footprint" "revb:MountingHole_2.7mm_M2.5_FMC_Standoff"
 			(at 323.85 160.02 0)
 			(effects
 				(font
@@ -41475,7 +41475,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via"
+		(property "Footprint" "revb:MountingHole_2.7mm_M2.5_FMC_Standoff"
 			(at 346.71 160.02 0)
 			(effects
 				(font

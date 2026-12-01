@@ -242,6 +242,20 @@ def header_2x50():
     return fp.write()
 
 
+def fmc_standoff():
+    """VITA 57.1 M2.5 standoff hole at the FMC connector ends: centre 31.5 mm from the HPC pin-field centre, connector
+    body (stock F.Fab) ends at 29.27 mm, leaving 2.23 mm radius. Plated Ø2.70 hole (GND), Ø4.2 pad, courtyard
+    r = 2.15 mm. Spacer base must be round and <= Ø4.3 mm (stated in docs/FMC_CARRIER_revB.md)."""
+    fp = FP('MountingHole_2.7mm_M2.5_FMC_Standoff', 'VITA 57.1 FMC standoff hole, M2.5, plated Ø2.70, pad Ø4.2; '
+            'spacer base <= Ø4.3 mm', 'mounting hole FMC standoff M2.5', 'through_hole exclude_from_bom')
+    std_texts(fp, -3.2, 3.2)
+    fp.pad('1', 'thru_hole', 'circle', 0, 0, 4.2, 4.2, drill=2.7)
+    fp.circle(0, 0, 2.0, 'F.Fab', 0.1)
+    fp.circle(0, 0, 2.15, 'F.CrtYd', 0.05)
+    fp.circle(0, 0, 2.2, 'Cmts.User', 0.1)
+    return fp.write()
+
+
 # ------------------------------------------------------------------------------------------ envelope STEP
 def step_boxes(path, boxes, name):
     """Minimal AP214 STEP with one MANIFOLD_SOLID_BREP per axis-aligned box (x0,y0,z0,x1,y1,z1), model coords
@@ -405,7 +419,7 @@ def fmc_site_graphics():
 def main():
     os.makedirs(LIBDIR, exist_ok=True)
     os.makedirs(MODDIR, exist_ok=True)
-    made = [pcie_slot(), tps25982(), renesas_nlg24p3(), header_2x50()] + envelope_copies()
+    made = [pcie_slot(), tps25982(), renesas_nlg24p3(), header_2x50(), fmc_standoff()] + envelope_copies()
     fmc_site_graphics()
     for m in made:
         print('revb:' + m)

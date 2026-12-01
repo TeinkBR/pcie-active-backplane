@@ -464,7 +464,7 @@ def fmc_carrier():
         r('FMC_3V3', 'PGM_LED_A', '1k'), led('PGM_LED_A', 'PGM_LED_K'),
         Comp(PMOS, 'BSS84', {'1': 'PRSNT_M2C_L', '2': 'FMC_3V3', '3': 'PRS_LED'}, FP['SOT23']),
         r('PRS_LED', 'PRS_LED_A', '1k'), led('PRS_LED_A', 'GND', 'LED_BLU'),
-        *[Comp(MH, 'M2.5 standoff', {'1': 'GND'}, FP['MH25']) for _ in range(4)],
+        *[Comp(MH, 'M2.5 standoff', {'1': 'GND'}, 'revb:MountingHole_2.7mm_M2.5_FMC_Standoff') for _ in range(4)],
         *[c(rail, 'GND', '10uF', FP['C0805']) for rail in ('FMC_3V3', 'FMC_VADJ')],
         c('FMC_12V', 'GND', '100nF 50V'), c('FMC_3V3AUX', 'GND', '100nF'),
     ]

@@ -1,0 +1,120 @@
+(footprint "MountingHole_2.7mm_M2.5_FMC_Standoff"
+	(version 20241229)
+	(generator "revb_gen_fp")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "VITA 57.1 FMC standoff hole, M2.5, plated Ø2.70, pad Ø4.2; spacer base <= Ø4.3 mm")
+	(tags "mounting hole FMC standoff M2.5")
+	(property "Reference" "REF**"
+		(at 0 -3.2 0)
+		(layer "F.SilkS")
+		(uuid "e9f10ef4-98b3-5121-8082-a6a3134e7fca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MountingHole_2.7mm_M2.5_FMC_Standoff"
+		(at 0 3.2 0)
+		(layer "F.Fab")
+		(uuid "f11b86a4-431d-56fd-a05c-1c36599d03be")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c1d8fcc8-66ee-5756-a419-753f7f65f1a9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(hide yes)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "4874397d-266c-5f46-aaa5-82fab4a61fe6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(hide yes)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "1d757de6-61dd-5d60-9a20-119bd2928acb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(hide yes)
+		)
+	)
+	(attr through_hole exclude_from_bom)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8c525114-8a32-5d71-8303-f4a43faffa97")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 4.2 4.2)
+		(drill 2.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "282ae48e-5c5a-5867-a183-1fcf3e413b58")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c2875877-609c-5e77-832c-53cc9e9789db")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.15 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "379ecbd7-dc53-5ef1-bc53-b7bbe7af5122")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.2 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "0e9e17b3-d68e-5cf0-b592-2807b6f5a68f")
+	)
+	(embedded_fonts no)
+)
