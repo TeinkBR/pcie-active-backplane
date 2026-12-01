@@ -33,8 +33,8 @@ FMC_STANDOFFS = [(-31.5, 2.0), (31.5, 2.0), (-29.0, 56.6), (27.55, 56.6)]
 HDR_X = {'fmc_carrier_1': (105.0, 110.0, 115.0), 'fmc_carrier_2': (199.0, 204.0, 209.0)}
 HDR_Y = 138.0
 REGIONS = {                     # x0, y0, x1, y1
-    'power_input': (14, 3, 118, 41),
-    'slot_power_RC': (120, 3, 236, 41),
+    'slot_power_RC': (14, 3, 100, 41),          # above J2's power-pin end (pins 1-11 at x 30-41)
+    'power_input': (102, 3, 236, 41),
     'slot_power_EP': (134, 43, 248, 82),
     'sideband_ui': (134, 84, 238, 121),
     'slot_J2_RC': (12.5, 44, 40, 56.2),        # above J2 pin-1 end, left of the L6 corridor
@@ -172,8 +172,22 @@ def cluster_pack(fps, region, name, netcount):
         for place, (bx0, by0, bx1, by1), hole in clusters:
             print(f'  cluster {sorted(place)[:4]}.. n={len(place)} {bx1 - bx0:.1f} x {by1 - by0:.1f} holes={hole}')
         print(f'  region {x1 - x0:.1f} x {y1 - y0:.1f}; cluster area {sum((c[1][2]-c[1][0])*(c[1][3]-c[1][1]) for c in clusters):.0f}')
-    placed = []
-    for place, (bx0, by0, bx1, by1), hole in sorted(clusters, key=lambda c: -((c[1][2] - c[1][0]) * (c[1][3] - c[1][1]))):
+    orders = [lambda c: -((c[1][2] - c[1][0]) * (c[1][3] - c[1][1])), lambda c: -(c[1][3] - c[1][1]),
+              lambda c: -(c[1][2] - c[1][0]), lambda c: -max(c[1][2] - c[1][0], c[1][3] - c[1][1])]
+    for key in orders:
+        result = try_pack(sorted(clusters, key=key), region)
+        if result is not None:
+            for place, spot, (bx0, by0) in result:
+                for rf, (ox, oy, rot) in place.items():
+                    put(byref[rf], spot[0] - bx0 + ox, spot[1] - by0 + oy, rot)
+            return
+    raise SystemExit(f'{name}: region {region} overflows with every packing order')
+
+
+def try_pack(clusters, region):
+    x0, y0, x1, y1 = region
+    placed, result = [], []
+    for place, (bx0, by0, bx1, by1), hole in clusters:
         w, h = bx1 - bx0, by1 - by0
         cands = sorted({(x0, y0)} | {(r[2] + GAP, r[1]) for r in placed} | {(r[0], r[3] + GAP) for r in placed} |
                        {(x0, r[3] + GAP) for r in placed} |
@@ -189,10 +203,10 @@ def cluster_pack(fps, region, name, netcount):
                 spot = r
                 break
         if spot is None:
-            raise SystemExit(f'{name}: region {region} overflows (cluster {w:.1f} x {h:.1f} mm)')
+            return None
         placed.append(spot)
-        for rf, (ox, oy, rot) in place.items():
-            put(byref[rf], spot[0] - bx0 + ox, spot[1] - by0 + oy, rot)
+        result.append((place, spot, (bx0, by0)))
+    return result
 
 
 def pack(fps, region, name):
@@ -264,7 +278,7 @@ def main():
         if inst == 'clock_reset' and (any(n.startswith('/clock_reset/BKA_') for n in nets) or
                                       (nets <= {'/VIN_AUX', 'GND'}) or
                                       (nets == {'/3V3_AON', 'GND'} and f.GetValue().startswith('22uF'))):
-            return REGIONS['power_input']
+            return REGIONS['slot_power_RC']   # AON buck next to the clock gap it feeds
         return REGIONS[inst]
 
     shared = {}
