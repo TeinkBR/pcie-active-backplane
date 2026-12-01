@@ -4,7 +4,7 @@ Searched: this worktree (including the new `rev-b-inputs/`), `~/Downloads/Cursor
 
 The vendor PDFs in `rev-b-inputs/` are **not committed**, because the Samtec note's terms forbid redistribution. Only derived numbers are recorded here.
 
-## 1. PCIe x16 slot: not resolved
+## 1. PCIe x16 slot: resolved (see update)
 
 | Source | What it is | Usable for the land pattern? |
 |---|---|---|
@@ -12,7 +12,35 @@ The vendor PDFs in `rev-b-inputs/` are **not committed**, because the Samtec not
 | `rev-b-inputs/slot/vendor/TE_PCIe_card_edge_catalog.pdf` | TE family catalog. Vertical 1612163-x (plastic posts) / 1775800/1-x (metal hold-downs): A = 89, C = 73.15, N = 70 mm for 164 pos; 11.65 / 14.5 mm REF to key; 7.2 mm body depth; 11 mm height | **No.** Body and post dimensions only. It has no hole rows, row spacing or drill sizes ("request customer drawing"). |
 | `PCIexpress-KiCad/.../PCIexpress_x16.kicad_mod` (CERN OHL) | Card-edge gold fingers (add-in card side) | No. This is the same mistake as rev A. |
 
-Still needed: the customer drawing / recommended PCB layout for a **vertical THT** x16 slot, for example TE 1612163-x / 1775801-x or Amphenol 10018783-10203TLF.
+**Resolved (update, same day).** I downloaded the FCI/Amphenol customer drawing **10018783, Rev Y** (released, printed Feb 23 2017) from the Wayback Machine. Amphenol's own site returns 403 to scripts. The copy is web.archive.org 20190610035125, `portal.fciconnect.com/Comergent/fci/drawing/10018783.pdf`, kept as `rev-b-inputs/slot/vendor/Amphenol_FCI_10018783_drawing_revY.pdf`, sha256 `8d7d20c3…d990`.
+
+**Part: Amphenol/FCI 10018783-10203TLF.** Decoded with the drawing's product-number code (sheet 6):
+- 1 = black housing
+- 0 = twin plastic pegs, H = 4.4
+- 2 = terminal plating option
+- 0 = tail D 2.30 (+0.25/−0.13) for a 1.56 ± 0.10 mm PCB
+- 3 = 164 positions
+- T = soft tray; LF = lead-free
+
+Vertical, through-hole, x16. **Before ordering, confirm the suffix against stock.** A 1.6 mm board meets the 1.56 ± 0.10 tail option.
+
+Recommended footprint (sheet 4), all in mm, viewed from the component side, A side above the centerline, I/O panel toward pin 1:
+
+| Feature | Value |
+|---|---|
+| Signal holes | **Ø0.70 ± 0.08** finished, position tol. Ø0.10 Ⓜ to Y/Z |
+| Peg holes (datum Z and second peg) | **Ø2.35 ± 0.05**, 2×, on the horizontal axis (note 3: the axis is the line through both Ø2.35 centers). NPTH, since the pegs are plastic. |
+| Rows | 4. **Inner rows at ±1.25** from the peg axis; **outer rows at ±3.25** (inner-to-outer 2.00) |
+| Row assignment | **Odd pins in the inner rows, even pins in the outer rows**, on both sides. A side above the axis, B side below. |
+| Pitch along the slot | 1.00 (pins alternate inner/outer); same-row pitch 2.00 |
+| x of pin n (from A1/B1) | n ≤ 11: **x = n − 1** (A1 at 0, A11 at 10.00). n ≥ 12: **x = n + 1** (A12 at 13.00, A82 at 83.00) |
+| Key | Peg 1 center is **1.65 past pin 11** (x = 11.65) and **1.35 before pin 12**, so pin 11 to pin 12 is 3.00 |
+| Peg 2 | DIM C = **73.15** from peg 1, so x = 84.80 (1.80 past pin 82) |
+| x16 table row | N = 70, A = 71.65, B (body length) = 89.00, C = 73.15, E = 70.00 |
+| Pin A1 mark | square annular ring |
+| Body (sheet 1) | 89.00 long, 7.60 wide (5.10 ± 0.15 + key side), 11.25 max high, tails 3.40 |
+
+Pad size is not given; I'll choose it. Ø1.10 mm round gives a 0.20 mm annular ring and leaves 0.90 mm between same-row pads. That fits one 0.10-0.15 mm escape trace with 0.15 mm clearance on each side, which is the inner-row escape the prompt describes.
 
 ## 2. TPS25982 (RGE0024M): resolved
 
@@ -43,12 +71,27 @@ The asserts pass: 12P0V C35/C37; 3P3V C39/D36/D38/D40; VADJ E39/F40/G39/H40; 3P3
 
 Recommendation: (b) three 2×50 1.27 mm headers, or (a) if 2×40 must stay.
 
-## 4. FMC carrier connector and standoffs: partly resolved
+## 4. FMC carrier connector and standoffs: resolved (see update)
 
 - `ASP-134602-01_drawing_revJ.pdf` references **SEAM-40** (male), so it is the **mezzanine-side** plug. The carrier needs **ASP-134486-01** (SEAF, female), which is the stock KiCad footprint the prompt names. **Rev A used the -134602-01 footprint on the carrier, which is wrong.** Both stock footprints have 400 pads plus 2 NPTH alignment holes.
 - `Samtec_VITA57_standoff_application_note.pdf` gives standoff hardware: JSOM, VITA 57.1 ASP-198471-01 (8.5 mm stack) / -02 (10 mm stack), M2.5 / M3 / #4-40, press-fit hole Ø4.32-4.58 mm in a 1.57 mm board. It **does not give standoff positions** relative to the connector.
 
-Still needed: the VITA 57.1 standoff X/Y positions relative to the carrier connector, from the VITA 57.1 mechanical drawing or a published carrier layout.
+**Standoff positions: resolved (update, same day)** from two open-source FMCHUB designs (WTFPL), both stating "positions per ANSI/VITA 57.1 single width, commercial grade". Both were read directly from their Altium `.PcbDoc` files; Altium units ÷ 10 = mm.
+- `FMCHUB/FMC_HPC_HEIGHT_EXTENDER`: carrier ASP-134486-01 and mezzanine ASP-134488-01 on the same pin grid. Its mechanical PDF dimensions Ø2.70 PTH holes 3.00 mm from the 69 mm edges, 10.90 mm from the board edge.
+- `FMCHUB/FMC_SINGLE_LPC_BREAKOUT` rev C: the full module board (regions 2 + 3).
+
+Coordinates are relative to the **HPC pin-field center** (midway between A1 and K40). +x is toward row A, −x toward row K; y runs along the connector, position 1 at −y.
+
+| Feature | x | y | Hole | Agreement |
+|---|---|---|---|---|
+| Connector-end standoffs (2×) | **−2.000** | **−31.500 / +31.500** | Ø2.70 PTH (M2.5) | Both boards agree to 0.001 mm; mech PDF agrees (63.00 apart, 3.00 from edges) |
+| Front-side standoffs (2×) | **−56.600** | **−29.000 / +27.550** | Ø2.70 PTH | LPC breakout only; **asymmetric in y by 1.45 mm**. Use it, but treat it as second-source. |
+| Carrier connector pegs (ASP-134486-01) | 0 / +3.048 | +27.19 / −27.19 | Ø1.27 NPTH | Matches the stock KiCad footprint exactly, which validates its orientation |
+| Module outline, regions 2 + 3 | −62.40 … +16.40 | ±34.50 | 78.80 × 69.00 | LPC breakout board outline |
+
+**Conflict with the prompt:** the prompt's mezzanine keep-out of 69 × 76.5 mm is smaller than the 78.80 × 69 mm board that FMCHUB says excludes region 1 (front panel). The prompt's figure also has no reference to the connector. I'll draw the keep-out as **x −62.40 … +16.40, y ±34.50** (78.8 × 69 mm), plus a further front allowance of region 1, set conservatively at 6 mm and labelled as such. It will be checked again when a VITA 57.1 drawing is available.
+
+Hardware: M2.5 standoffs, 10 mm stack (matches the ASP-134486-01 10 mm mated height). Samtec JSOM VITA 57.1 variants are ASP-198471-01 (8.5 mm) / -02 (10 mm). The press-fit JSOM needs Ø4.32-4.58 holes instead; Ø2.70 PTH suits ordinary threaded M2.5 standoffs.
 
 ## 5. Other
 
