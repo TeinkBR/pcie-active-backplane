@@ -1,0 +1,175 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-01T12:34:44+0100",
+    "kicad_version": "9.0.4",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [TPS25982]",
+                            "pos": {
+                                "x": 0.7239,
+                                "y": 0.4191
+                            },
+                            "uuid": "dc4a1a65-5357-534f-9512-d16761984d10"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol U11 [TPS25982]",
+                            "pos": {
+                                "x": 3.556,
+                                "y": 0.4191
+                            },
+                            "uuid": "8c93a454-ae29-5486-9ec1-33676351f265"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [PCIe_x16_Slot]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 0.7239
+                            },
+                            "uuid": "7d501a61-4eb3-5fc9-ad3c-20b6de939688"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [PCIe_x16_Slot]",
+                            "pos": {
+                                "x": 0.8763,
+                                "y": 0.7239
+                            },
+                            "uuid": "dd2a35a5-1554-52f9-8e7e-7fe91fdcf506"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J17 [Conn_02x50_Odd_Even]",
+                            "pos": {
+                                "x": 3.683,
+                                "y": 0.8509
+                            },
+                            "uuid": "12855e1d-8c35-5291-9f9f-97dc95ac3279"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J18 [Conn_02x50_Odd_Even]",
+                            "pos": {
+                                "x": 4.191,
+                                "y": 0.8509
+                            },
+                            "uuid": "4be8803a-f023-5983-a60f-0da8b93a1297"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'revb'.",
+                    "items": [
+                        {
+                            "description": "Symbol J19 [Conn_02x50_Odd_Even]",
+                            "pos": {
+                                "x": 4.7371,
+                                "y": 0.8509
+                            },
+                            "uuid": "5da20f10-71b6-50c5-80e8-663692da3404"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                }
+            ]
+        },
+        {
+            "path": "/power_input/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8",
+            "violations": []
+        },
+        {
+            "path": "/clock_reset/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669",
+            "violations": []
+        },
+        {
+            "path": "/sideband_ui/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/f780b2c6-2db7-59bd-8028-3047fd192dd9",
+            "violations": []
+        },
+        {
+            "path": "/slot_power_RC/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/e983d6bb-6612-5158-a344-8341fda71827",
+            "violations": []
+        },
+        {
+            "path": "/slot_power_EP/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/59b0428c-ffad-5e08-9c2f-0729dc214a74",
+            "violations": []
+        },
+        {
+            "path": "/slot_J2_RC/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1f1c0ba1-ebde-5834-94cb-397f8afd649b",
+            "violations": []
+        },
+        {
+            "path": "/slot_J3_EP/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/21f2154c-2ea3-599c-8347-ca02c4416ef3",
+            "violations": []
+        },
+        {
+            "path": "/fmc_power_1/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/ca86af3c-3c9d-5918-8d2a-5647ba390ed7",
+            "violations": []
+        },
+        {
+            "path": "/fmc_power_2/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/3bc84002-785f-5d35-8970-0ad739fa1f29",
+            "violations": []
+        },
+        {
+            "path": "/fmc_carrier_1/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/c80e0ba8-579c-5621-a030-6e60f39ed1ec",
+            "violations": []
+        },
+        {
+            "path": "/fmc_carrier_2/",
+            "uuid_path": "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/79d15dea-5969-5c78-b3f2-177bc5020c90",
+            "violations": []
+        }
+    ],
+    "source": "pcie_active_backplane_x16.kicad_sch"
+}

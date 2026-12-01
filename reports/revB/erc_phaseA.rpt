@@ -1,0 +1,48 @@
+ERC report (2026-12-01T12:34:45+0100, Encoding UTF8)
+
+***** Sheet /
+[footprint_link_issues]: The current configuration does not include the footprint library 'revb'.
+    ; warning
+    @(72.39 mm, 41.91 mm): Symbol U2 [TPS25982]
+[footprint_link_issues]: The current configuration does not include the footprint library 'revb'.
+    ; warning
+    @(355.60 mm, 41.91 mm): Symbol U11 [TPS25982]
+[footprint_link_issues]: The current configuration does not include the footprint library 'revb'.
+    ; warning
+    @(38.10 mm, 72.39 mm): Symbol J3 [PCIe_x16_Slot]
+[footprint_link_issues]: The current configuration does not include the footprint library 'revb'.
+    ; warning
+    @(87.63 mm, 72.39 mm): Symbol J3 [PCIe_x16_Slot]
+[footprint_link_issues]: The current configuration does not include the footprint library 'revb'.
+    ; warning
+    @(368.30 mm, 85.09 mm): Symbol J17 [Conn_02x50_Odd_Even]
+[footprint_link_issues]: The current configuration does not include the footprint library 'revb'.
+    ; warning
+    @(419.10 mm, 85.09 mm): Symbol J18 [Conn_02x50_Odd_Even]
+[footprint_link_issues]: The current configuration does not include the footprint library 'revb'.
+    ; warning
+    @(473.71 mm, 85.09 mm): Symbol J19 [Conn_02x50_Odd_Even]
+
+***** Sheet /power_input/
+
+***** Sheet /clock_reset/
+
+***** Sheet /sideband_ui/
+
+***** Sheet /slot_power_RC/
+
+***** Sheet /slot_power_EP/
+
+***** Sheet /slot_J2_RC/
+
+***** Sheet /slot_J3_EP/
+
+***** Sheet /fmc_power_1/
+
+***** Sheet /fmc_power_2/
+
+***** Sheet /fmc_carrier_1/
+
+***** Sheet /fmc_carrier_2/
+
+ ** ERC messages: 7  Errors 0  Warnings 7

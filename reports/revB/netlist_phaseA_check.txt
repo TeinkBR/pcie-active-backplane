@@ -1,0 +1,2 @@
+components=328 nets=686 lane_nets=64 J2_gnd=70 J3_gnd=70
+PASS: 32 crossed pairs P->P/N->N, slot 12 V pins, GND pins on plane net
