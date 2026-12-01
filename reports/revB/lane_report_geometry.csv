@@ -1,0 +1,33 @@
+direction,lane,layer,route,len_P_mm,len_N_mm,skew_mm
+RC2EP (J2 TX->J3 RX),0,L1,straight,39.579,39.579,0.0
+EP2RC (J3 TX->J2 RX),0,L6,U around pin-1 end,120.842,120.842,0.0
+RC2EP (J2 TX->J3 RX),1,L1,straight,38.968,38.968,0.0
+EP2RC (J3 TX->J2 RX),1,L6,U around pin-1 end,133.288,133.288,0.0
+RC2EP (J2 TX->J3 RX),2,L1,straight,38.968,38.968,0.0
+EP2RC (J3 TX->J2 RX),2,L6,U around pin-1 end,146.088,146.088,0.0
+RC2EP (J2 TX->J3 RX),3,L1,straight,38.968,38.968,0.0
+EP2RC (J3 TX->J2 RX),3,L6,U around pin-1 end,158.888,158.888,0.0
+RC2EP (J2 TX->J3 RX),4,L1,straight,38.968,38.968,0.0
+EP2RC (J3 TX->J2 RX),4,L6,U around pin-1 end,175.688,175.688,0.0
+RC2EP (J2 TX->J3 RX),5,L1,straight,38.968,38.968,0.0
+EP2RC (J3 TX->J2 RX),5,L6,U around pin-1 end,188.488,188.488,0.0
+RC2EP (J2 TX->J3 RX),6,L1,straight,38.968,38.968,0.0
+EP2RC (J3 TX->J2 RX),6,L6,U around pin-1 end,201.288,201.288,0.0
+RC2EP (J2 TX->J3 RX),7,L1,straight,38.968,38.968,0.0
+EP2RC (J3 TX->J2 RX),7,L6,U around pin-82 end,198.705,198.705,0.0
+RC2EP (J2 TX->J3 RX),8,L1,straight,39.579,39.579,0.0
+EP2RC (J3 TX->J2 RX),8,L6,U around pin-82 end,182.773,182.773,0.0
+RC2EP (J2 TX->J3 RX),9,L1,straight,39.579,39.579,0.0
+EP2RC (J3 TX->J2 RX),9,L6,U around pin-82 end,169.973,169.973,0.0
+RC2EP (J2 TX->J3 RX),10,L1,straight,39.579,39.579,0.0
+EP2RC (J3 TX->J2 RX),10,L6,U around pin-82 end,157.173,157.173,0.0
+RC2EP (J2 TX->J3 RX),11,L1,straight,39.579,39.579,0.0
+EP2RC (J3 TX->J2 RX),11,L6,U around pin-82 end,144.373,144.373,0.0
+RC2EP (J2 TX->J3 RX),12,L1,straight,39.579,39.579,0.0
+EP2RC (J3 TX->J2 RX),12,L6,U around pin-82 end,131.573,131.573,0.0
+RC2EP (J2 TX->J3 RX),13,L1,straight,39.579,39.579,0.0
+EP2RC (J3 TX->J2 RX),13,L6,U around pin-82 end,118.773,118.773,0.0
+RC2EP (J2 TX->J3 RX),14,L1,straight,39.579,39.579,0.0
+EP2RC (J3 TX->J2 RX),14,L6,U around pin-82 end,105.973,105.973,0.0
+RC2EP (J2 TX->J3 RX),15,L1,straight,39.579,39.579,0.0
+EP2RC (J3 TX->J2 RX),15,L6,U around pin-82 end,93.173,93.173,0.0

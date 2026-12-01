@@ -17,6 +17,11 @@ import sys
 
 import pcbnew
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lanegeom import corridor_rects  # noqa: E402
+
+KEEPOUT = corridor_rects()
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRJ = os.path.dirname(HERE)
 PCB = os.path.join(PRJ, 'pcie_active_backplane_x16.kicad_pcb')
@@ -159,20 +164,26 @@ def cluster_pack(fps, region, name, netcount):
     for a in anchors:
         ms = [(byref[pr], n) for w, pr, n in sorted(members.get(a.GetReference(), []), key=lambda t: -t[0])]
         place, bbox = cluster_layout(a, ms, G)
-        clusters.append((place, bbox))
+        has_hole = any(p.GetAttribute() in (pcbnew.PAD_ATTRIB_PTH, pcbnew.PAD_ATTRIB_NPTH)
+                       for rf in place for p in byref[rf].Pads())
+        clusters.append((place, bbox, has_hole))
     x0, y0, x1, y1 = region
     if os.environ.get('PLACE_DEBUG') == name:
-        for place, (bx0, by0, bx1, by1) in clusters:
-            print(f'  cluster {sorted(place)[:4]}.. n={len(place)} {bx1 - bx0:.1f} x {by1 - by0:.1f}')
+        for place, (bx0, by0, bx1, by1), hole in clusters:
+            print(f'  cluster {sorted(place)[:4]}.. n={len(place)} {bx1 - bx0:.1f} x {by1 - by0:.1f} holes={hole}')
         print(f'  region {x1 - x0:.1f} x {y1 - y0:.1f}; cluster area {sum((c[1][2]-c[1][0])*(c[1][3]-c[1][1]) for c in clusters):.0f}')
     placed = []
-    for place, (bx0, by0, bx1, by1) in sorted(clusters, key=lambda c: -((c[1][2] - c[1][0]) * (c[1][3] - c[1][1]))):
+    for place, (bx0, by0, bx1, by1), hole in sorted(clusters, key=lambda c: -((c[1][2] - c[1][0]) * (c[1][3] - c[1][1]))):
         w, h = bx1 - bx0, by1 - by0
         cands = sorted({(x0, y0)} | {(r[2] + GAP, r[1]) for r in placed} | {(r[0], r[3] + GAP) for r in placed} |
-                       {(x0, r[3] + GAP) for r in placed}, key=lambda t: (round(t[1], 2), t[0]))
+                       {(x0, r[3] + GAP) for r in placed} |
+                       {(k[2] + GAP, y) for k in KEEPOUT for y in [y0] + [r[3] + GAP for r in placed] if x0 <= k[2] < x1},
+                       key=lambda t: (round(t[1], 2), t[0]))
         spot = None
         for cx, cy in cands:
             r = (cx, cy, cx + w, cy + h)
+            if hole and any(r[0] < k[2] and k[0] < r[2] and r[1] < k[3] and k[1] < r[3] for k in KEEPOUT):
+                continue
             if r[2] <= x1 and r[3] <= y1 and not any(r[0] < q[2] + GAP - 1e-6 and q[0] < r[2] + GAP - 1e-6 and
                                                        r[1] < q[3] + GAP - 1e-6 and q[1] < r[3] + GAP - 1e-6 for q in placed):
                 spot = r
