@@ -114,7 +114,9 @@ Rule from 2026-12-01: blocked downloads are requested from the user instead of w
 
 | Needed for | File | URL | Save to | Then |
 |---|---|---|---|---|
-| Slot footprint cross-check | Amphenol customer drawing for 10018783-10203TLF (current revision) | https://www.amphenol-cs.com/product/1001878310203tlf.html ("Drawing") | `rev-b-inputs/slot/vendor/` | Re-check every Rev Y number in section 1 (Wayback copy, 2017) against it before the footprint is released for fab |
+| ~~Slot footprint cross-check~~ **Done (2026-12-01)** | Amphenol drawing 10018783 **Rev AA** (ECN ELX-DG-59366, 02/07/26), supplied by the user from amphenol-cs.com | — | `rev-b-inputs/slot/vendor/Amphenol_10018783_drawing_revAA.pdf` | Recommended footprint (sheet 4) and x16 table (sheet 6: N 70, A 71.65, B 89.00, C 73.15, E 70.00) are **identical to Rev Y**, as is the part-number decoder. **New in Rev AA, note 7b:** the 10018783 series supports **wave soldering only**; reflow/pin-in-paste needs the AFCI **10108777** series instead. |
 | 2×50 header drill size | Samtec FTS-1XX-XX-XX-D recommended PCB layout (footprint PDF) | https://www.samtec.com/products/fts-150-01-l-d ("Footprint" / "Recommended PCB Layout") | `rev-b-inputs/fmc/vendor/` | Confirm or replace the 0.65 mm drill / 1.0 mm pad carried over from KiCad's 2×40 |
+
+Also supplied by the user: Amphenol product spec GS-12-233 Rev H (performance only, no PCB layout); 164-position slot 3D models (IGES, Creo, STEP `s164p-c.stp`) in `rev-b-inputs/slot/vendor/3d/` for Phase H; Samtec product specification for CLP/FTSH/FTS Rev B (test data only, **no footprint or hole size**; section 2.1 points to the product pages for footprints). So the Samtec recommended PCB layout is **still missing**.
 
 Until then, Phase B builds both footprints from the numbers above and marks them "pending vendor cross-check".
