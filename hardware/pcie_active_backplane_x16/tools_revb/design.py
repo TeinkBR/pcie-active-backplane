@@ -184,7 +184,7 @@ def buck(vin, vout, pg, tag, l_val='6.8uH', rfbt='100k', rfbb='43.2k', n_out=4, 
              mpn='TI LMR33640ADDAR', fixed=fixed),
         c(vin, 'GND', '10uF 25V X7R', FP['C1206']), c(vin, 'GND', '220nF 50V'),
         c(vcc, 'GND', '1uF 16V'), c(boot, sw, '100nF 16V'),
-        Comp(L, l_val, {'1': sw, '2': vout}, FP['L'], mpn=f'Bourns SRP7028A-{l_val.replace("uH", "R").replace(".", "")}M'),
+        Comp(L, l_val, {'1': sw, '2': vout}, FP['L'], mpn={'6.8uH': 'Bourns SRP7028A-6R8M', '4.7uH': 'Bourns SRP7028A-4R7M'}[l_val]),
         r(vout, fbn, rfbt + ' 1%'),
     ]
     if rfbb:
@@ -194,7 +194,7 @@ def buck(vin, vout, pg, tag, l_val='6.8uH', rfbt='100k', rfbb='43.2k', n_out=4, 
 
 
 def efuse(vin, vout, en, pg, imon_tp, rilim, tag, fixed=None):
-    """TPS259824LNRGE: I_LIM = 1460/R_ILIM + 0.11 A. C_dVdt = 4600/SR pF; 10 nF -> 0.46 V/ms, which keeps
+    """TPS259824LNRGE: I_LIM = 1460/R_ILIM + 0.11 A (slot 191 ohm -> 7.75 A typ, 6.9 A min; see calc_revb.py). C_dVdt = 4600/SR pF; 10 nF -> 0.46 V/ms, which keeps
     inrush <= 0.92 A into 2000 uF. C_ITIMER 15 nF -> 6 ms blanking (datasheet typical application)."""
     im = f'{tag}_IMON'
     return [
@@ -205,7 +205,7 @@ def efuse(vin, vout, en, pg, imon_tp, rilim, tag, fixed=None):
              fixed=fixed),
         r(f'{tag}_ILIM', 'GND', rilim + ' 1%'), c(f'{tag}_ITIMER', 'GND', '15nF C0G'),
         c(f'{tag}_DVDT', 'GND', '10nF C0G'), r(im, 'GND', '1.05k 1%'),
-        r(im, imon_tp, '1k'), c(imon_tp, 'GND', '100nF'), tp(imon_tp, imon_tp),
+        r(im, imon_tp, '10k'), c(imon_tp, 'GND', '100nF'), tp(imon_tp, imon_tp),   # TI: filter series >= 10k
         c(vin, 'GND', '10uF 25V X7R', FP['C1206']), c(vin, 'GND', '100nF 50V'),
     ]
 
@@ -246,8 +246,8 @@ def slot_power():
     comps = [
         # UVLO divider: 10.5 V rising -> R_top/R_bot = 10.5/1.2 - 1 = 7.75; 76.8k/10k -> 10.42 V
         r('VIN_12V', 'EN', '76.8k 1%'), r('EN', 'GND', '10k 1%'),
-        *efuse('VIN_12V', 'SLOT_12V', 'EN', 'PG', 'IMON_SLOT', '210', 'EFS',
-               fixed={'slot_power_RC': 'U1', 'slot_power_EP': 'U2'}),   # 7.06 A
+        *efuse('VIN_12V', 'SLOT_12V', 'EN', 'PG', 'IMON_SLOT', '191', 'EFS',
+               fixed={'slot_power_RC': 'U1', 'slot_power_EP': 'U2'}),   # 7.75 A typ
         *[c('SLOT_12V', 'GND', '22uF 25V X7R', FP['C1210']) for _ in range(2)], c('SLOT_12V', 'GND', '100nF 50V'),
         # aux PEG output, switched by the same EN (POWER switch)
         *efuse('VIN_12V', 'AUX_12V', 'EN', None, 'IMON_AUX', '205', 'EFA'),    # 7.23 A
@@ -384,7 +384,7 @@ def sideband_ui():
 
 def fmc_power():
     comps = [
-        Comp(PFUSE, '1.1A hold', {'1': 'VIN_12V', '2': 'FMC_12V'}, FP['PFUSE'], mpn='Bourns MF-MSMF110-2'),
+        Comp(PFUSE, '1.1A hold 16V', {'1': 'VIN_12V', '2': 'FMC_12V'}, FP['PFUSE'], mpn='Bourns MF-MSMF110/16'),
         c('FMC_12V', 'GND', '10uF 25V X7R', FP['C1206']),
         *buck('VIN_12V', 'FMC_3V3', 'PG_C2M', 'B3V'),
         # VADJ: R_FBB = 100k/(VADJ-1) selected by jumper; no jumper -> 1.0 V (fail-safe low)

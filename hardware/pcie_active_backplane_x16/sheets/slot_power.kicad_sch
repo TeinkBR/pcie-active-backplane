@@ -3333,7 +3333,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "210 1%"
+		(property "Value" "191 1%"
 			(at 105.386 30.71 0)
 			(effects
 				(font
@@ -4017,7 +4017,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "10k"
 			(at 176.506 30.71 0)
 			(effects
 				(font
@@ -6803,7 +6803,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "10k"
 			(at 76.176 86.59 0)
 			(effects
 				(font
@@ -9208,7 +9208,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Bourns SRP7028A-68RM"
+		(property "MPN" "Bourns SRP7028A-6R8M"
 			(at 365.76 82.55 0)
 			(effects
 				(font

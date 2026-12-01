@@ -3605,7 +3605,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Bourns SRP7028A-68RM"
+		(property "MPN" "Bourns SRP7028A-6R8M"
 			(at 144.78 27.94 0)
 			(effects
 				(font
