@@ -69,7 +69,7 @@ The asserts pass: 12P0V C35/C37; 3P3V C39/D36/D38/D40; VADJ E39/F40/G39/H40; 3P3
 - (b) three 2×50 headers (300 pins);
 - (c) a GND after every pair *except* the shared row ends, which still does not fit.
 
-Recommendation: (b) three 2×50 1.27 mm headers, or (a) if 2×40 must stay.
+**Decision (user, 2026-12-01): three 2×50 1.27 mm headers per site** (300 pins: 252 for P/N/GND triplets, plus 48 spare, used as extra GND and power-sense pins). KiCad 9 has no stock 2×50 1.27 mm header (max 2×40), so Phase B generates `PinHeader_2x50_P1.27mm_Vertical` in the project library with the same geometry as the stock 2×40 (pad size and pitch copied from the stock 2×40 file). Example part: Samtec FTSH-150-01-L-DV or equivalent.
 
 ## 4. FMC carrier connector and standoffs: resolved (see update)
 
