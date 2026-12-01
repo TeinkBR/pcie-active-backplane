@@ -11,6 +11,7 @@ Floorplan (mm, KiCad coordinates, y down), board 250 x 205:
   * FMC1/FMC2 connectors at y 133, envelopes downward (row K side), 3 breakout headers per site beside each envelope,
     FMC power + sideband in a side column per site. Standoffs at the VITA positions from the footprint markers.
 """
+import math
 import os
 import sys
 
@@ -22,9 +23,9 @@ PCB = os.path.join(PRJ, 'pcie_active_backplane_x16.kicad_pcb')
 W, H = 250.0, 205.0
 X0 = 30.0                       # slot pin 1 x
 YJ2, YJ3 = 62.0, 62.0 + 40.64
-FMC_C = {'fmc_carrier_1': (60.0, 133.0), 'fmc_carrier_2': (160.0, 133.0)}
+FMC_C = {'fmc_carrier_1': (66.0, 133.0), 'fmc_carrier_2': (160.0, 133.0)}
 FMC_STANDOFFS = [(-31.5, 2.0), (31.5, 2.0), (-29.0, 56.6), (27.55, 56.6)]
-HDR_X = {'fmc_carrier_1': (99.0, 104.0, 109.0), 'fmc_carrier_2': (199.0, 204.0, 209.0)}
+HDR_X = {'fmc_carrier_1': (105.0, 110.0, 115.0), 'fmc_carrier_2': (199.0, 204.0, 209.0)}
 HDR_Y = 138.0
 REGIONS = {                     # x0, y0, x1, y1
     'power_input': (14, 3, 118, 41),
@@ -34,11 +35,11 @@ REGIONS = {                     # x0, y0, x1, y1
     'slot_J2_RC': (12.5, 44, 40, 56.2),        # above J2 pin-1 end, left of the L6 corridor
     'clock_reset': (12.5, 68.2, 44, 96.4),     # inter-slot gap, near A11-A14 of both slots
     'slot_J3_EP': (12.5, 108.9, 40, 121.5),
-    'fmc_carrier_1': (2, 122, 24, 203), 'fmc_power_1': (2, 122, 24, 203),
+    'fmc_carrier_1': (2, 122, 30, 203), 'fmc_power_1': (2, 122, 30, 203),
     'fmc_carrier_2': (214, 122, 248, 203), 'fmc_power_2': (214, 122, 248, 203),
 }
 MOUNT = [(6, 6), (W - 6, 6), (6, H - 6), (W - 6, H - 6), (6, YJ2), (6, YJ3)]   # last two: bracket rail
-FIDS = [(10, 42), (117, 200), (244, 115)]
+FIDS = [(10, 42), (121.5, 200), (244, 115)]
 GAP = 0.6
 
 
@@ -59,6 +60,128 @@ def put(fp, x, y, rot=0):
 
 def sheet(fp):
     return fp.GetFieldText('Sheetname') if fp.HasFieldByName('Sheetname') else ''
+
+
+PASSIVE = ('R', 'C', 'L', 'FB', 'TP')
+CGAP = 0.25                     # courtyard-to-courtyard gap inside a cluster
+
+
+def geom(fp):
+    """Courtyard bbox and pad positions relative to the footprint origin, for rotations 0 and 90."""
+    g = {}
+    for rot in (0, 90):
+        put(fp, 0, 0, rot)
+        bb = crt(fp)
+        box = (pcbnew.ToMM(bb.GetX()), pcbnew.ToMM(bb.GetY()), pcbnew.ToMM(bb.GetRight()), pcbnew.ToMM(bb.GetBottom()))
+        pads = {}
+        for p in fp.Pads():
+            pos = p.GetPosition()
+            pads.setdefault(p.GetNetname(), (pcbnew.ToMM(pos.x), pcbnew.ToMM(pos.y)))
+        g[rot] = (box, pads)
+    return g
+
+
+def is_passive(fp):
+    ref = fp.GetReference()
+    pre = ''.join(ch for ch in ref if ch.isalpha())
+    n = len(fp.Pads())
+    return (pre in PASSIVE and n <= 2) or (pre == 'D' and n <= 2)
+
+
+def overlaps(b, others):
+    return any(b[0] < o[2] + CGAP and o[0] < b[2] + CGAP and b[1] < o[3] + CGAP and o[1] < b[3] + CGAP for o in others)
+
+
+def cluster_layout(anchor, members, G):
+    """Place members around the anchor (anchor origin at 0,0, rot 0). Returns {fp: (x, y, rot)} and the cluster bbox."""
+    abox, apads = G[anchor.GetReference()][0]
+    occupied = [abox]
+    place = {anchor.GetReference(): (0.0, 0.0, 0)}
+    dirs = [(math.cos(a), math.sin(a)) for a in [i * math.pi / 8 for i in range(16)]]
+    for m, net in members:
+        tx, ty = apads.get(net, (0.0, 0.0))
+        best = None
+        for r in [0.4 * k for k in range(1, 60)]:
+            for dx, dy in dirs:
+                for rot in (0, 90):
+                    box, pads = G[m.GetReference()][rot]
+                    px, py = pads.get(net, (0.0, 0.0))
+                    ox, oy = tx + r * dx - px, ty + r * dy - py
+                    b = (box[0] + ox, box[1] + oy, box[2] + ox, box[3] + oy)
+                    if not overlaps(b, occupied):
+                        best = (ox, oy, rot, b)
+                        break
+                if best:
+                    break
+            if best:
+                break
+        ox, oy, rot, b = best
+        occupied.append(b)
+        place[m.GetReference()] = (ox, oy, rot)
+    xs0, ys0 = min(o[0] for o in occupied), min(o[1] for o in occupied)
+    xs1, ys1 = max(o[2] for o in occupied), max(o[3] for o in occupied)
+    return place, (xs0, ys0, xs1, ys1)
+
+
+def cluster_pack(fps, region, name, netcount):
+    """Group each passive with the anchor it shares its most specific (non-GND) net with; pack the clusters."""
+    G = {fp.GetReference(): geom(fp) for fp in fps}
+    byref = {fp.GetReference(): fp for fp in fps}
+    anchors = [f for f in fps if not is_passive(f)]
+    passives = [f for f in fps if is_passive(f)]
+
+    def nets(f):
+        return {p.GetNetname() for p in f.Pads()} - {'GND', ''}
+
+    assign, members = {}, {}
+    for rnd in range(3):
+        for p in passives:
+            if p.GetReference() in assign:
+                continue
+            best = None
+            for a in anchors:
+                common = nets(p) & nets(a)
+                for n in common:
+                    w = 1.0 / netcount.get(n, 99)
+                    if best is None or w > best[0]:
+                        best = (w, a, n)
+            if best:
+                assign[p.GetReference()] = best
+        left = [p for p in passives if p.GetReference() not in assign]
+        if not left:
+            break
+        anchors += left[:1] if rnd < 2 else left            # promote an unassigned passive to anchor its group
+        for p in (left[:1] if rnd < 2 else left):
+            passives.remove(p)
+    for pref, (w, a, n) in assign.items():
+        members.setdefault(a.GetReference(), []).append((w, pref, n))
+    clusters = []
+    for a in anchors:
+        ms = [(byref[pr], n) for w, pr, n in sorted(members.get(a.GetReference(), []), key=lambda t: -t[0])]
+        place, bbox = cluster_layout(a, ms, G)
+        clusters.append((place, bbox))
+    x0, y0, x1, y1 = region
+    if os.environ.get('PLACE_DEBUG') == name:
+        for place, (bx0, by0, bx1, by1) in clusters:
+            print(f'  cluster {sorted(place)[:4]}.. n={len(place)} {bx1 - bx0:.1f} x {by1 - by0:.1f}')
+        print(f'  region {x1 - x0:.1f} x {y1 - y0:.1f}; cluster area {sum((c[1][2]-c[1][0])*(c[1][3]-c[1][1]) for c in clusters):.0f}')
+    placed = []
+    for place, (bx0, by0, bx1, by1) in sorted(clusters, key=lambda c: -((c[1][2] - c[1][0]) * (c[1][3] - c[1][1]))):
+        w, h = bx1 - bx0, by1 - by0
+        cands = sorted({(x0, y0)} | {(r[2] + GAP, r[1]) for r in placed} | {(r[0], r[3] + GAP) for r in placed} |
+                       {(x0, r[3] + GAP) for r in placed}, key=lambda t: (round(t[1], 2), t[0]))
+        spot = None
+        for cx, cy in cands:
+            r = (cx, cy, cx + w, cy + h)
+            if r[2] <= x1 and r[3] <= y1 and not any(r[0] < q[2] + GAP - 1e-6 and q[0] < r[2] + GAP - 1e-6 and
+                                                       r[1] < q[3] + GAP - 1e-6 and q[1] < r[3] + GAP - 1e-6 for q in placed):
+                spot = r
+                break
+        if spot is None:
+            raise SystemExit(f'{name}: region {region} overflows (cluster {w:.1f} x {h:.1f} mm)')
+        placed.append(spot)
+        for rf, (ox, oy, rot) in place.items():
+            put(byref[rf], spot[0] - bx0 + ox, spot[1] - by0 + oy, rot)
 
 
 def pack(fps, region, name):
@@ -124,13 +247,27 @@ def main():
     fids = [f for f in by_sheet['sideband_ui'] if f.GetReference().startswith('FID')]
     for f, (x, y) in zip(fids, FIDS):
         put(f, x, y); fixed.add(f.GetReference())
+    def region_of(inst, f):
+        # The always-on 3.3 V buck (clock_reset BKA_*) lives with the power entry, not in the inter-slot gap.
+        nets = {p.GetNetname() for p in f.Pads()}
+        if inst == 'clock_reset' and (any(n.startswith('/clock_reset/BKA_') for n in nets) or
+                                      (nets <= {'/VIN_AUX', 'GND'}) or
+                                      (nets == {'/3V3_AON', 'GND'} and f.GetValue().startswith('22uF'))):
+            return REGIONS['power_input']
+        return REGIONS[inst]
+
     shared = {}
     for inst, fps in by_sheet.items():
-        rest = [f for f in fps if f.GetReference() not in fixed]
-        shared.setdefault(REGIONS[inst], []).extend(rest)
+        for f in fps:
+            if f.GetReference() not in fixed:
+                shared.setdefault(region_of(inst, f), []).append(f)
+    netcount = {}
+    for f in b.GetFootprints():
+        for p in f.Pads():
+            netcount[p.GetNetname()] = netcount.get(p.GetNetname(), 0) + 1
     for region, fps in shared.items():
         names = sorted({sheet(f) for f in fps})
-        pack(fps, region, '+'.join(names))
+        cluster_pack(fps, region, '+'.join(names), netcount)
     b.Save(PCB)
     print(f'placed {len(ref)} footprints ({len(fixed)} fixed) on {W} x {H} mm')
 
