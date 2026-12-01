@@ -1,0 +1,1099 @@
+** Drc report for pcie_active_backplane_x16_4layer.kicad_pcb **
+** Created on 2026-12-01T11:54:51+0100 **
+
+** Found 119 DRC violations **
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 19.3500 mm): Via [PCIE_RX0_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 18.3500 mm): Via [PCIE_RX0_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 24.3500 mm): Via [PCIE_RX1_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 23.3500 mm): Via [PCIE_RX1_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 28.3500 mm): Via [PCIE_RX2_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 27.3500 mm): Via [PCIE_RX2_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 32.3500 mm): Via [PCIE_RX3_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 31.3500 mm): Via [PCIE_RX3_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 38.3500 mm): Via [PCIE_RX4_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 37.3500 mm): Via [PCIE_RX4_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 42.3500 mm): Via [PCIE_RX5_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 41.3500 mm): Via [PCIE_RX5_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 46.3500 mm): Via [PCIE_RX6_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 45.3500 mm): Via [PCIE_RX6_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 50.3500 mm): Via [PCIE_RX7_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 49.3500 mm): Via [PCIE_RX7_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 17.3500 mm): Via [PCIE_TX0_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 16.3500 mm): Via [PCIE_TX0_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 22.3500 mm): Via [PCIE_TX1_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 21.3500 mm): Via [PCIE_TX1_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 26.3500 mm): Via [PCIE_TX2_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 25.3500 mm): Via [PCIE_TX2_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 30.3500 mm): Via [PCIE_TX3_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 29.3500 mm): Via [PCIE_TX3_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 36.3500 mm): Via [PCIE_TX4_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 35.3500 mm): Via [PCIE_TX4_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 40.3500 mm): Via [PCIE_TX5_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 39.3500 mm): Via [PCIE_TX5_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 44.3500 mm): Via [PCIE_TX6_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 43.3500 mm): Via [PCIE_TX6_P] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 48.3500 mm): Via [PCIE_TX7_N] on F.Cu - B.Cu
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual -0.0500 mm)
+    Rule: board setup constraints; error
+    @(27.8000 mm, 47.3500 mm): Via [PCIE_TX7_P] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(11.5000 mm, 12.0000 mm): Via [VIN_12V] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1750 mm)
+    Rule: netclass 'Default'; error
+    @(99.6375 mm, 12.0000 mm): Track [VIN_12V] on B.Cu, length 88.1375 mm
+    @(47.7200 mm, 11.3500 mm): Via [PCIE_PERST_N] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 57.3500 mm): Track [PCIE_TX9_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 59.3500 mm): Via [PCIE_RX9_N] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(9.8500 mm, 10.8000 mm): Track [VIN_12V] on F.Cu, length 4.6500 mm
+    @(13.1500 mm, 3.5000 mm): Track [VIN_RAW] on F.Cu, length 10.0000 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(94.8625 mm, 145.0000 mm): Track [GND] on F.Cu, length 2.5000 mm
+    @(92.8625 mm, 145.9500 mm): Track [AUX_OR_OUT] on F.Cu, length 1.9000 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(92.3625 mm, 145.0000 mm): Track [GND] on F.Cu, length 10.0000 mm
+    @(92.8625 mm, 145.9500 mm): Track [AUX_OR_OUT] on F.Cu, length 1.9000 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(58.5500 mm, 3.6000 mm): Track [SLOT_RC_3V3] on B.Cu, length 18.5500 mm
+    @(41.0000 mm, 1.8500 mm): Track [Net-(U4-BOOT)] on B.Cu, length 3.7500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 69.3500 mm): Track [PCIE_TX12_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 70.3500 mm): Via [PCIE_RX12_P] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 77.3500 mm): Track [PCIE_TX14_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 78.3500 mm): Via [PCIE_RX14_P] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 79.3500 mm): Track [PCIE_TX14_N] on B.Cu, length 6.3500 mm
+    @(27.8000 mm, 79.3500 mm): Via [PCIE_RX14_N] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(50.0000 mm, 4.4500 mm): Track [Net-(U4-FB)] on B.Cu, length 2.4500 mm
+    @(58.5500 mm, 3.6000 mm): Track [SLOT_RC_3V3] on B.Cu, length 18.5500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 53.3500 mm): Track [PCIE_TX8_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 54.3500 mm): Via [PCIE_RX8_P] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 71.3500 mm): Track [PCIE_TX12_N] on B.Cu, length 6.3500 mm
+    @(27.8000 mm, 71.3500 mm): Via [PCIE_RX12_N] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 55.3500 mm): Via [PCIE_RX8_N] on F.Cu - B.Cu
+    @(28.3000 mm, 55.3500 mm): Track [PCIE_TX8_N] on B.Cu, length 6.3500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 61.3500 mm): Track [PCIE_TX10_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 62.3500 mm): Via [PCIE_RX10_P] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 63.3500 mm): Track [PCIE_TX10_N] on B.Cu, length 6.3500 mm
+    @(27.8000 mm, 63.3500 mm): Via [PCIE_RX10_N] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 77.3500 mm): Track [PCIE_TX14_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 79.3500 mm): Via [PCIE_RX14_N] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 69.3500 mm): Track [PCIE_TX12_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 71.3500 mm): Via [PCIE_RX12_N] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 55.3500 mm): Via [PCIE_RX8_N] on F.Cu - B.Cu
+    @(28.3000 mm, 53.3500 mm): Track [PCIE_TX8_N] on B.Cu, length 2.0000 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 61.3500 mm): Track [PCIE_TX10_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 63.3500 mm): Via [PCIE_RX10_N] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 81.3500 mm): Track [PCIE_TX15_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 82.3500 mm): Via [PCIE_RX15_P] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(106.3500 mm, 142.5000 mm): Track [AUX_OR_OUT] on F.Cu, length 11.4875 mm
+    @(99.6375 mm, 144.0500 mm): Track [VIN_12V] on F.Cu, length 3.0500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 83.3500 mm): Via [PCIE_RX15_N] on F.Cu - B.Cu
+    @(28.3000 mm, 83.3500 mm): Track [PCIE_TX15_N] on B.Cu, length 6.3500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1250 mm)
+    Rule: netclass 'Default'; error
+    @(34.6500 mm, 11.3500 mm): Pad A11 [PCIE_PERST_N] of J3 on B.Cu
+    @(99.6375 mm, 12.0000 mm): Track [VIN_12V] on B.Cu, length 88.1375 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 65.3500 mm): Track [PCIE_TX11_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 66.3500 mm): Via [PCIE_RX11_P] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 67.3500 mm): Via [PCIE_RX11_N] on F.Cu - B.Cu
+    @(28.3000 mm, 67.3500 mm): Track [PCIE_TX11_N] on B.Cu, length 6.3500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 73.3500 mm): Track [PCIE_TX13_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 74.3500 mm): Via [PCIE_RX13_P] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 75.3500 mm): Via [PCIE_RX13_N] on F.Cu - B.Cu
+    @(28.3000 mm, 75.3500 mm): Track [PCIE_TX13_N] on B.Cu, length 6.3500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 57.3500 mm): Track [PCIE_TX9_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 58.3500 mm): Via [PCIE_RX9_P] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 59.3500 mm): Track [PCIE_TX9_N] on B.Cu, length 6.3500 mm
+    @(27.8000 mm, 59.3500 mm): Via [PCIE_RX9_N] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 83.3500 mm): Via [PCIE_RX15_N] on F.Cu - B.Cu
+    @(28.3000 mm, 81.3500 mm): Track [PCIE_TX15_N] on B.Cu, length 2.0000 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(92.3625 mm, 145.0000 mm): Track [GND] on F.Cu, length 10.0000 mm
+    @(94.8625 mm, 145.9500 mm): Track [AUX_OR_OUT] on F.Cu, length 2.0000 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 67.3500 mm): Via [PCIE_RX11_N] on F.Cu - B.Cu
+    @(28.3000 mm, 65.3500 mm): Track [PCIE_TX11_N] on B.Cu, length 2.0000 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1000 mm)
+    Rule: netclass 'Default'; error
+    @(28.3000 mm, 73.3500 mm): Track [PCIE_TX13_N] on B.Cu, length 2.0000 mm
+    @(27.8000 mm, 75.3500 mm): Via [PCIE_RX13_N] on F.Cu - B.Cu
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(6.5000 mm, 11.4000 mm): Footprint TP1
+    @(5.5000 mm, 12.0000 mm): Footprint F1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(20.5000 mm, 1.5000 mm): Footprint TP2
+    @(24.2100 mm, 1.3500 mm): Footprint J2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(21.0000 mm, 12.6000 mm): Footprint R2
+    @(24.2100 mm, 1.3500 mm): Footprint J2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(34.6500 mm, 1.3500 mm): Footprint J3
+    @(40.0000 mm, 62.0000 mm): Footprint TP7
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(24.2100 mm, 1.3500 mm): Footprint J2
+    @(20.0000 mm, 20.0000 mm): Footprint C4
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(16.6500 mm, 21.6900 mm): Footprint U2
+    @(20.0000 mm, 20.0000 mm): Footprint C4
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(-1.0000 mm, 0.8000 mm): Footprint H1
+    @(8.0000 mm, 3.5000 mm): Footprint J1
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4500 mm)
+    Rule: board setup constraints edge; error
+    @(28.2100 mm, 11.9000 mm): Segment of J2 on Edge.Cuts
+    @(24.2100 mm, 11.3500 mm): Track [PCIE_PERST_N] on B.Cu, length 10.4400 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(28.2100 mm, 13.8000 mm): Segment of J2 on Edge.Cuts
+    @(27.1500 mm, 16.3500 mm): Track [PCIE_REFCLK_N] on B.Cu, length 2.6000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(28.2100 mm, 13.8000 mm): Segment of J2 on Edge.Cuts
+    @(27.1500 mm, 13.7500 mm): Track [PCIE_REFCLK_N] on B.Cu, length 1.5500 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4064 mm)
+    Rule: board setup constraints edge; error
+    @(28.2100 mm, 13.8000 mm): Segment of J2 on Edge.Cuts
+    @(28.7000 mm, 13.7500 mm): Track [PCIE_REFCLK_N] on B.Cu, length 2.8000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(28.2100 mm, 13.8000 mm): Segment of J2 on Edge.Cuts
+    @(26.7000 mm, 15.3500 mm): Track [PCIE_REFCLK_P] on B.Cu, length 2.6000 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(28.2100 mm, 12.8500 mm): Arc of J2 on Edge.Cuts
+    @(28.0000 mm, 12.7500 mm): Track [PCIE_REFCLK_P] on B.Cu, length 4.3500 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4400 mm)
+    Rule: board setup constraints edge; error
+    @(20.7600 mm, 1.2000 mm): Segment of J2 on Edge.Cuts
+    @(21.5000 mm, 7.5000 mm): Via [SLOT_RC_3V3] on F.Cu - B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.4250 mm)
+    Rule: board setup constraints edge; error
+    @(20.7600 mm, 1.2000 mm): Segment of J2 on Edge.Cuts
+    @(99.6375 mm, 12.0000 mm): Track [VIN_12V] on B.Cu, length 88.1375 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(20.7600 mm, 1.2000 mm): Segment of J2 on Edge.Cuts
+    @(20.5000 mm, 1.5000 mm): Pad 1 [SLOT_RC_12V] of TP2 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2132 mm)
+    Rule: board setup constraints edge; error
+    @(21.2600 mm, 11.9000 mm): Segment of J2 on Edge.Cuts
+    @(21.9125 mm, 12.6000 mm): Pad 2 [Net-(U1-EN/UVLO)] of R2 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.0000 mm)
+    Rule: board setup constraints edge; error
+    @(20.7600 mm, 14.3000 mm): Segment of J2 on Edge.Cuts
+    @(20.9500 mm, 20.0000 mm): Pad 2 [<no net>] of C4 on F.Cu
+[invalid_outline]: Board has malformed outline (not a closed shape)
+    Local override; error
+    @(29.1600 mm, 0.7000 mm): Segment of J2 on Edge.Cuts
+[invalid_outline]: Board has malformed outline (self-intersecting)
+    Local override; error
+    @(21.2600 mm, 11.9000 mm): Segment of J2 on Edge.Cuts
+    @(20.7600 mm, 1.2000 mm): Segment of J2 on Edge.Cuts
+[invalid_outline]: Board has malformed outline (not a closed shape)
+    Local override; error
+    @(29.1600 mm, 85.0000 mm): Segment of J2 on Edge.Cuts
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 19.3500 mm): Via [PCIE_RX0_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 18.3500 mm): Via [PCIE_RX0_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 24.3500 mm): Via [PCIE_RX1_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 23.3500 mm): Via [PCIE_RX1_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 28.3500 mm): Via [PCIE_RX2_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 27.3500 mm): Via [PCIE_RX2_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 32.3500 mm): Via [PCIE_RX3_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 31.3500 mm): Via [PCIE_RX3_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 38.3500 mm): Via [PCIE_RX4_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 37.3500 mm): Via [PCIE_RX4_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 42.3500 mm): Via [PCIE_RX5_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 41.3500 mm): Via [PCIE_RX5_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 46.3500 mm): Via [PCIE_RX6_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 45.3500 mm): Via [PCIE_RX6_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 50.3500 mm): Via [PCIE_RX7_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 49.3500 mm): Via [PCIE_RX7_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 17.3500 mm): Via [PCIE_TX0_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 16.3500 mm): Via [PCIE_TX0_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 22.3500 mm): Via [PCIE_TX1_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 21.3500 mm): Via [PCIE_TX1_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 26.3500 mm): Via [PCIE_TX2_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 25.3500 mm): Via [PCIE_TX2_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 30.3500 mm): Via [PCIE_TX3_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 29.3500 mm): Via [PCIE_TX3_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 36.3500 mm): Via [PCIE_TX4_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 35.3500 mm): Via [PCIE_TX4_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 40.3500 mm): Via [PCIE_TX5_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 39.3500 mm): Via [PCIE_TX5_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 44.3500 mm): Via [PCIE_TX6_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 43.3500 mm): Via [PCIE_TX6_P] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 48.3500 mm): Via [PCIE_TX7_N] on F.Cu - B.Cu
+[via_diameter]: Via diameter (board setup constraints min diameter 0.5000 mm; actual 0.2000 mm)
+    Rule: netclass 'Default'; error
+    @(27.8000 mm, 47.3500 mm): Via [PCIE_TX7_P] on F.Cu - B.Cu
+
+** Found 170 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 15.3500 mm): Track [PCIE_REFCLK_P] on B.Cu, length 2.4900 mm
+    @(3.3500 mm, 18.4900 mm): Pad 1 [PCIE_REFCLK_P] of TP5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(17.5400 mm, 25.4400 mm): Pad 1 [SLOT_RC_3V3] of TP4 on F.Cu
+    @(24.2100 mm, 10.3500 mm): Pad B10 [SLOT_RC_3V3] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(21.5000 mm, 8.3500 mm): Track [SLOT_RC_3V3] on F.Cu, length 2.7100 mm
+    @(24.2100 mm, 9.3500 mm): Pad A9 [SLOT_RC_3V3] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 10.3500 mm): Pad B10 [SLOT_RC_3V3] of J2 on F.Cu
+    @(24.2100 mm, 10.3500 mm): Pad A10 [SLOT_RC_3V3] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 10.3500 mm): Pad B10 [SLOT_RC_3V3] of J2 on F.Cu
+    @(24.2100 mm, 9.3500 mm): Pad A9 [SLOT_RC_3V3] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(62.5875 mm, 2.5000 mm): Pad 1 [SLOT_RC_3V3] of R10 on F.Cu
+    @(59.0500 mm, 3.5000 mm): Pad 1 [SLOT_RC_3V3] of C5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(62.5875 mm, 2.5000 mm): Pad 1 [SLOT_RC_3V3] of R10 on F.Cu
+    @(70.8000 mm, 18.8750 mm): Pad 6 [SLOT_RC_3V3] of Y1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(70.8000 mm, 18.8750 mm): Pad 6 [SLOT_RC_3V3] of Y1 on F.Cu
+    @(74.0000 mm, 20.9500 mm): Pad 1 [SLOT_RC_3V3] of C20 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(70.9125 mm, 23.5000 mm): Pad 2 [SLOT_RC_3V3] of R22 on F.Cu
+    @(74.0000 mm, 20.9500 mm): Pad 1 [SLOT_RC_3V3] of C20 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 8.3500 mm): Pad B8 [SLOT_EP_3V3] of J3 on F.Cu
+    @(34.6500 mm, 9.3500 mm): Pad A9 [SLOT_EP_3V3] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 9.3500 mm): Pad A9 [SLOT_EP_3V3] of J3 on B.Cu
+    @(34.6500 mm, 10.3500 mm): Pad A10 [SLOT_EP_3V3] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 10.3500 mm): Pad A10 [SLOT_EP_3V3] of J3 on B.Cu
+    @(40.0000 mm, 10.3500 mm): Track [SLOT_EP_3V3] on F.Cu, length 5.3500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.0000 mm, 11.5000 mm): Pad 1 [SLOT_EP_3V3] of TP8 on F.Cu
+    @(40.0000 mm, 60.5000 mm): Track [SLOT_EP_3V3] on F.Cu, length 50.1500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(59.0500 mm, 72.0000 mm): Pad 1 [SLOT_EP_3V3] of C6 on F.Cu
+    @(62.5875 mm, 70.5500 mm): Pad 1 [SLOT_EP_3V3] of R12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 1.3500 mm): Pad B1 [SLOT_RC_12V] of J2 on F.Cu
+    @(24.2100 mm, 2.3500 mm): Pad A2 [SLOT_RC_12V] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 1.3500 mm): Pad B1 [SLOT_RC_12V] of J2 on F.Cu
+    @(20.5000 mm, 1.5000 mm): Pad 1 [SLOT_RC_12V] of TP2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 2.3500 mm): Pad B2 [SLOT_RC_12V] of J2 on F.Cu
+    @(24.2100 mm, 2.3500 mm): Pad A2 [SLOT_RC_12V] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 3.3500 mm): Pad B3 [SLOT_RC_12V] of J2 on F.Cu
+    @(24.2100 mm, 3.3500 mm): Pad A3 [SLOT_RC_12V] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 3.3500 mm): Pad B3 [SLOT_RC_12V] of J2 on F.Cu
+    @(24.2100 mm, 2.3500 mm): Pad A2 [SLOT_RC_12V] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 3.3500 mm): Pad B3 [SLOT_RC_12V] of J2 on F.Cu
+    @(18.0375 mm, 15.7500 mm): Pad 6 [SLOT_RC_12V] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 3.3500 mm): Pad B3 [SLOT_RC_12V] of J2 on F.Cu
+    @(42.0700 mm, 16.2600 mm): Pad 1 [SLOT_RC_12V] of C3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.8625 mm, 4.4500 mm): Pad 3 [SLOT_RC_12V] of U4 on F.Cu
+    @(49.1375 mm, 3.5000 mm): Pad 5 [SLOT_RC_12V] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.8625 mm, 4.4500 mm): Pad 3 [SLOT_RC_12V] of U4 on F.Cu
+    @(42.0700 mm, 16.2600 mm): Pad 1 [SLOT_RC_12V] of C3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(17.7875 mm, 20.7400 mm): Pad 6 [SLOT_EP_12V] of U2 on F.Cu
+    @(46.8625 mm, 72.9500 mm): Pad 3 [SLOT_EP_12V] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(19.0500 mm, 20.0000 mm): Pad 1 [SLOT_EP_12V] of C4 on F.Cu
+    @(17.7875 mm, 20.7400 mm): Pad 6 [SLOT_EP_12V] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 2.3500 mm): Pad A2 [SLOT_EP_12V] of J3 on B.Cu
+    @(34.6500 mm, 2.3500 mm): Pad B2 [SLOT_EP_12V] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 2.3500 mm): Pad A2 [SLOT_EP_12V] of J3 on B.Cu
+    @(34.6500 mm, 3.3500 mm): Pad A3 [SLOT_EP_12V] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 2.3500 mm): Pad A2 [SLOT_EP_12V] of J3 on B.Cu
+    @(34.6500 mm, 1.3500 mm): Pad B1 [SLOT_EP_12V] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 3.3500 mm): Pad A3 [SLOT_EP_12V] of J3 on B.Cu
+    @(34.6500 mm, 3.3500 mm): Pad B3 [SLOT_EP_12V] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 3.3500 mm): Pad A3 [SLOT_EP_12V] of J3 on B.Cu
+    @(19.0500 mm, 20.0000 mm): Pad 1 [SLOT_EP_12V] of C4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 3.3500 mm): Pad A3 [SLOT_EP_12V] of J3 on B.Cu
+    @(58.0000 mm, 8.5000 mm): Pad 1 [SLOT_EP_12V] of TP3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.8625 mm, 72.9500 mm): Pad 3 [SLOT_EP_12V] of U5 on F.Cu
+    @(49.1375 mm, 72.0000 mm): Pad 5 [SLOT_EP_12V] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(9.8500 mm, 10.1300 mm): Track [VIN_12V] on F.Cu, length 0.6700 mm
+    @(9.8500 mm, 12.0000 mm): Pad 1 [VIN_12V] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(9.8500 mm, 12.0000 mm): Pad 1 [VIN_12V] of D1 on F.Cu
+    @(11.5000 mm, 12.0000 mm): Via [VIN_12V] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.5000 mm, 15.4500 mm): Track [VIN_12V] on F.Cu, length 1.2977 mm
+    @(20.0875 mm, 12.6000 mm): Pad 1 [VIN_12V] of R2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(5.0000 mm, 8.2000 mm): PTH pad 3 [GND] of J1
+    @(2.0000 mm, 3.5000 mm): PTH pad 2 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(5.0000 mm, 8.2000 mm): PTH pad 3 [GND] of J1
+    @(15.7625 mm, 16.7000 mm): Pad 2 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.5125 mm, 21.6900 mm): Pad 2 [GND] of U2 on F.Cu
+    @(15.7625 mm, 16.7000 mm): Pad 2 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.7625 mm, 16.7000 mm): Pad 2 [GND] of U1 on F.Cu
+    @(24.2100 mm, 17.3500 mm): Pad A15 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 4.3500 mm): Pad B4 [GND] of J2 on F.Cu
+    @(24.2100 mm, 4.3500 mm): Pad A4 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 7.3500 mm): Pad B7 [GND] of J2 on F.Cu
+    @(24.2100 mm, 4.3500 mm): Pad B4 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 7.3500 mm): Pad B7 [GND] of J2 on F.Cu
+    @(24.2100 mm, 14.3500 mm): Pad A12 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 15.3500 mm): Pad B13 [GND] of J2 on F.Cu
+    @(24.2100 mm, 14.3500 mm): Pad A12 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 17.3500 mm): Pad A15 [GND] of J2 on B.Cu
+    @(24.2100 mm, 15.3500 mm): Pad B13 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 18.3500 mm): Pad B16 [GND] of J2 on F.Cu
+    @(24.2100 mm, 17.3500 mm): Pad A15 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 20.3500 mm): Pad B18 [GND] of J2 on F.Cu
+    @(24.2100 mm, 20.3500 mm): Pad A18 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 20.3500 mm): Pad A18 [GND] of J2 on B.Cu
+    @(24.2100 mm, 22.3500 mm): Pad A20 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 20.3500 mm): Pad A18 [GND] of J2 on B.Cu
+    @(24.2100 mm, 18.3500 mm): Pad B16 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 23.3500 mm): Pad B21 [GND] of J2 on F.Cu
+    @(24.2100 mm, 22.3500 mm): Pad A20 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 24.3500 mm): Pad B22 [GND] of J2 on F.Cu
+    @(24.2100 mm, 25.3500 mm): Pad A23 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 24.3500 mm): Pad B22 [GND] of J2 on F.Cu
+    @(24.2100 mm, 23.3500 mm): Pad B21 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 25.3500 mm): Pad A23 [GND] of J2 on B.Cu
+    @(24.2100 mm, 26.3500 mm): Pad A24 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 26.3500 mm): Pad A24 [GND] of J2 on B.Cu
+    @(24.2100 mm, 27.3500 mm): Pad B25 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 28.3500 mm): Pad B26 [GND] of J2 on F.Cu
+    @(24.2100 mm, 29.3500 mm): Pad A27 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 28.3500 mm): Pad B26 [GND] of J2 on F.Cu
+    @(24.2100 mm, 27.3500 mm): Pad B25 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 30.3500 mm): Pad A28 [GND] of J2 on B.Cu
+    @(24.2100 mm, 29.3500 mm): Pad A27 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 31.3500 mm): Pad B29 [GND] of J2 on F.Cu
+    @(24.2100 mm, 30.3500 mm): Pad A28 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 31.3500 mm): Pad B29 [GND] of J2 on F.Cu
+    @(24.2100 mm, 33.3500 mm): Pad A31 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 34.3500 mm): Pad B32 [GND] of J2 on F.Cu
+    @(24.2100 mm, 33.3500 mm): Pad A31 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 34.3500 mm): Pad B32 [GND] of J2 on F.Cu
+    @(24.2100 mm, 36.3500 mm): Pad A34 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 37.3500 mm): Pad B35 [GND] of J2 on F.Cu
+    @(24.2100 mm, 36.3500 mm): Pad A34 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 38.3500 mm): Pad B36 [GND] of J2 on F.Cu
+    @(24.2100 mm, 37.3500 mm): Pad B35 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 39.3500 mm): Pad A37 [GND] of J2 on B.Cu
+    @(24.2100 mm, 38.3500 mm): Pad B36 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 40.3500 mm): Pad A38 [GND] of J2 on B.Cu
+    @(24.2100 mm, 39.3500 mm): Pad A37 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 41.3500 mm): Pad B39 [GND] of J2 on F.Cu
+    @(24.2100 mm, 40.3500 mm): Pad A38 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 42.3500 mm): Pad B40 [GND] of J2 on F.Cu
+    @(24.2100 mm, 41.3500 mm): Pad B39 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 43.3500 mm): Pad A41 [GND] of J2 on B.Cu
+    @(24.2100 mm, 42.3500 mm): Pad B40 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 44.3500 mm): Pad A42 [GND] of J2 on B.Cu
+    @(24.2100 mm, 43.3500 mm): Pad A41 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 45.3500 mm): Pad B43 [GND] of J2 on F.Cu
+    @(24.2100 mm, 44.3500 mm): Pad A42 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 45.3500 mm): Pad B43 [GND] of J2 on F.Cu
+    @(34.6500 mm, 45.3500 mm): Pad B43 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 46.3500 mm): Pad B44 [GND] of J2 on F.Cu
+    @(24.2100 mm, 45.3500 mm): Pad B43 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 47.3500 mm): Pad A45 [GND] of J2 on B.Cu
+    @(24.2100 mm, 46.3500 mm): Pad B44 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 48.3500 mm): Pad A46 [GND] of J2 on B.Cu
+    @(24.2100 mm, 47.3500 mm): Pad A45 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 49.3500 mm): Pad B47 [GND] of J2 on F.Cu
+    @(24.2100 mm, 48.3500 mm): Pad A46 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 51.3500 mm): Pad A49 [GND] of J2 on B.Cu
+    @(24.2100 mm, 51.3500 mm): Pad B49 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 51.3500 mm): Pad A49 [GND] of J2 on B.Cu
+    @(24.2100 mm, 53.3500 mm): Pad A51 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 51.3500 mm): Pad A49 [GND] of J2 on B.Cu
+    @(24.2100 mm, 49.3500 mm): Pad B47 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 54.3500 mm): Pad B52 [GND] of J2 on F.Cu
+    @(24.2100 mm, 53.3500 mm): Pad A51 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 82.3500 mm): Pad B80 [GND] of J2 on F.Cu
+    @(24.2100 mm, 84.3500 mm): Pad A82 [GND] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 4.3500 mm): Pad A4 [GND] of J3 on B.Cu
+    @(34.6500 mm, 4.3500 mm): Pad B4 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 4.3500 mm): Pad B4 [GND] of J3 on F.Cu
+    @(46.8625 mm, 2.5500 mm): Pad 1 [GND] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 7.3500 mm): Pad B7 [GND] of J3 on F.Cu
+    @(34.6500 mm, 4.3500 mm): Pad B4 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 7.3500 mm): Pad B7 [GND] of J3 on F.Cu
+    @(34.6500 mm, 14.3500 mm): Pad A12 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 15.3500 mm): Pad B13 [GND] of J3 on F.Cu
+    @(34.6500 mm, 14.3500 mm): Pad A12 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 17.3500 mm): Pad A15 [GND] of J3 on B.Cu
+    @(34.6500 mm, 18.3500 mm): Pad B16 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 17.3500 mm): Pad A15 [GND] of J3 on B.Cu
+    @(34.6500 mm, 15.3500 mm): Pad B13 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 18.3500 mm): Pad B16 [GND] of J3 on F.Cu
+    @(34.6500 mm, 20.3500 mm): Pad B18 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 20.3500 mm): Pad A18 [GND] of J3 on B.Cu
+    @(34.6500 mm, 20.3500 mm): Pad B18 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 20.3500 mm): Pad B18 [GND] of J3 on F.Cu
+    @(34.6500 mm, 22.3500 mm): Pad A20 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 20.3500 mm): Pad B18 [GND] of J3 on F.Cu
+    @(43.1425 mm, 19.6300 mm): Pad 1 [GND] of D2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 22.3500 mm): Pad A20 [GND] of J3 on B.Cu
+    @(34.6500 mm, 23.3500 mm): Pad B21 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 23.3500 mm): Pad B21 [GND] of J3 on F.Cu
+    @(34.6500 mm, 24.3500 mm): Pad B22 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 25.3500 mm): Pad A23 [GND] of J3 on B.Cu
+    @(34.6500 mm, 24.3500 mm): Pad B22 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 26.3500 mm): Pad A24 [GND] of J3 on B.Cu
+    @(34.6500 mm, 25.3500 mm): Pad A23 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 26.3500 mm): Pad A24 [GND] of J3 on B.Cu
+    @(34.6500 mm, 27.3500 mm): Pad B25 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 28.3500 mm): Pad B26 [GND] of J3 on F.Cu
+    @(34.6500 mm, 27.3500 mm): Pad B25 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 29.3500 mm): Pad A27 [GND] of J3 on B.Cu
+    @(34.6500 mm, 28.3500 mm): Pad B26 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 30.3500 mm): Pad A28 [GND] of J3 on B.Cu
+    @(34.6500 mm, 29.3500 mm): Pad A27 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 31.3500 mm): Pad B29 [GND] of J3 on F.Cu
+    @(34.6500 mm, 30.3500 mm): Pad A28 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 31.3500 mm): Pad B29 [GND] of J3 on F.Cu
+    @(34.6500 mm, 33.3500 mm): Pad A31 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 33.3500 mm): Pad A31 [GND] of J3 on B.Cu
+    @(34.6500 mm, 34.3500 mm): Pad B32 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 34.3500 mm): Pad B32 [GND] of J3 on F.Cu
+    @(34.6500 mm, 36.3500 mm): Pad A34 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 37.3500 mm): Pad B35 [GND] of J3 on F.Cu
+    @(34.6500 mm, 36.3500 mm): Pad A34 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 38.3500 mm): Pad B36 [GND] of J3 on F.Cu
+    @(34.6500 mm, 37.3500 mm): Pad B35 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 39.3500 mm): Pad A37 [GND] of J3 on B.Cu
+    @(34.6500 mm, 38.3500 mm): Pad B36 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 40.3500 mm): Pad A38 [GND] of J3 on B.Cu
+    @(34.6500 mm, 39.3500 mm): Pad A37 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 41.3500 mm): Pad B39 [GND] of J3 on F.Cu
+    @(34.6500 mm, 40.3500 mm): Pad A38 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 42.3500 mm): Pad B40 [GND] of J3 on F.Cu
+    @(34.6500 mm, 41.3500 mm): Pad B39 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 43.3500 mm): Pad A41 [GND] of J3 on B.Cu
+    @(34.6500 mm, 42.3500 mm): Pad B40 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 44.3500 mm): Pad A42 [GND] of J3 on B.Cu
+    @(34.6500 mm, 43.3500 mm): Pad A41 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 45.3500 mm): Pad B43 [GND] of J3 on F.Cu
+    @(34.6500 mm, 44.3500 mm): Pad A42 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 46.3500 mm): Pad B44 [GND] of J3 on F.Cu
+    @(34.6500 mm, 45.3500 mm): Pad B43 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 47.3500 mm): Pad A45 [GND] of J3 on B.Cu
+    @(34.6500 mm, 46.3500 mm): Pad B44 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 48.3500 mm): Pad A46 [GND] of J3 on B.Cu
+    @(34.6500 mm, 47.3500 mm): Pad A45 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 48.3500 mm): Pad A46 [GND] of J3 on B.Cu
+    @(34.6500 mm, 49.3500 mm): Pad B47 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 49.3500 mm): Pad B47 [GND] of J3 on F.Cu
+    @(34.6500 mm, 51.3500 mm): Pad B49 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 51.3500 mm): Pad A49 [GND] of J3 on B.Cu
+    @(34.6500 mm, 51.3500 mm): Pad B49 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 53.3500 mm): Pad A51 [GND] of J3 on B.Cu
+    @(34.6500 mm, 54.3500 mm): Pad B52 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 53.3500 mm): Pad A51 [GND] of J3 on B.Cu
+    @(34.6500 mm, 51.3500 mm): Pad B49 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 54.3500 mm): Pad B52 [GND] of J3 on F.Cu
+    @(34.6500 mm, 55.3500 mm): Pad B53 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 55.3500 mm): Pad B53 [GND] of J3 on F.Cu
+    @(34.6500 mm, 56.3500 mm): Pad A54 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 56.3500 mm): Pad A54 [GND] of J3 on B.Cu
+    @(34.6500 mm, 57.3500 mm): Pad A55 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 57.3500 mm): Pad A55 [GND] of J3 on B.Cu
+    @(34.6500 mm, 58.3500 mm): Pad B56 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 58.3500 mm): Pad B56 [GND] of J3 on F.Cu
+    @(34.6500 mm, 59.3500 mm): Pad B57 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 59.3500 mm): Pad B57 [GND] of J3 on F.Cu
+    @(34.6500 mm, 60.3500 mm): Pad A58 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 60.3500 mm): Pad A58 [GND] of J3 on B.Cu
+    @(34.6500 mm, 61.3500 mm): Pad A59 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 61.3500 mm): Pad A59 [GND] of J3 on B.Cu
+    @(34.6500 mm, 62.3500 mm): Pad B60 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 62.3500 mm): Pad B60 [GND] of J3 on F.Cu
+    @(34.6500 mm, 63.3500 mm): Pad B61 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 63.3500 mm): Pad B61 [GND] of J3 on F.Cu
+    @(34.6500 mm, 64.3500 mm): Pad A62 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 64.3500 mm): Pad A62 [GND] of J3 on B.Cu
+    @(34.6500 mm, 65.3500 mm): Pad A63 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 65.3500 mm): Pad A63 [GND] of J3 on B.Cu
+    @(34.6500 mm, 66.3500 mm): Pad B64 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 66.3500 mm): Pad B64 [GND] of J3 on F.Cu
+    @(34.6500 mm, 67.3500 mm): Pad B65 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 67.3500 mm): Pad B65 [GND] of J3 on F.Cu
+    @(34.6500 mm, 68.3500 mm): Pad A66 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 68.3500 mm): Pad A66 [GND] of J3 on B.Cu
+    @(34.6500 mm, 69.3500 mm): Pad A67 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 69.3500 mm): Pad A67 [GND] of J3 on B.Cu
+    @(34.6500 mm, 70.3500 mm): Pad B68 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 70.3500 mm): Pad B68 [GND] of J3 on F.Cu
+    @(34.6500 mm, 71.3500 mm): Pad B69 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 71.3500 mm): Pad B69 [GND] of J3 on F.Cu
+    @(34.6500 mm, 72.3500 mm): Pad A70 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 72.3500 mm): Pad A70 [GND] of J3 on B.Cu
+    @(34.6500 mm, 73.3500 mm): Pad A71 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 73.3500 mm): Pad A71 [GND] of J3 on B.Cu
+    @(34.6500 mm, 74.3500 mm): Pad B72 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 74.3500 mm): Pad B72 [GND] of J3 on F.Cu
+    @(34.6500 mm, 75.3500 mm): Pad B73 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 75.3500 mm): Pad B73 [GND] of J3 on F.Cu
+    @(34.6500 mm, 76.3500 mm): Pad A74 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 76.3500 mm): Pad A74 [GND] of J3 on B.Cu
+    @(34.6500 mm, 77.3500 mm): Pad A75 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 77.3500 mm): Pad A75 [GND] of J3 on B.Cu
+    @(34.6500 mm, 78.3500 mm): Pad B76 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 79.3500 mm): Pad B77 [GND] of J3 on F.Cu
+    @(34.6500 mm, 80.3500 mm): Pad A78 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 79.3500 mm): Pad B77 [GND] of J3 on F.Cu
+    @(34.6500 mm, 78.3500 mm): Pad B76 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 80.3500 mm): Pad A78 [GND] of J3 on B.Cu
+    @(34.6500 mm, 81.3500 mm): Pad A79 [GND] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 81.3500 mm): Pad A79 [GND] of J3 on B.Cu
+    @(34.6500 mm, 82.3500 mm): Pad B80 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 82.3500 mm): Pad B80 [GND] of J3 on F.Cu
+    @(24.2100 mm, 82.3500 mm): Pad B80 [GND] of J2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.6500 mm, 84.3500 mm): Pad A82 [GND] of J3 on B.Cu
+    @(34.6500 mm, 82.3500 mm): Pad B80 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.0000 mm, 62.0000 mm): Pad 1 [GND] of TP7 on F.Cu
+    @(34.6500 mm, 62.3500 mm): Pad B60 [GND] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(43.9700 mm, 16.2600 mm): Pad 2 [GND] of C3 on F.Cu
+    @(43.1425 mm, 19.6300 mm): Pad 1 [GND] of D2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.8625 mm, 71.0500 mm): Pad 1 [GND] of U5 on F.Cu
+    @(40.0000 mm, 62.0000 mm): Pad 1 [GND] of TP7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.8625 mm, 71.0500 mm): Pad 1 [GND] of U5 on F.Cu
+    @(60.9500 mm, 72.0000 mm): Pad 2 [GND] of C6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.9500 mm, 3.5000 mm): Pad 2 [GND] of C5 on F.Cu
+    @(46.8625 mm, 2.5500 mm): Pad 1 [GND] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(64.4125 mm, 4.5500 mm): Pad 2 [GND] of R11 on F.Cu
+    @(60.9500 mm, 3.5000 mm): Pad 2 [GND] of C5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(64.4125 mm, 73.1500 mm): Pad 2 [GND] of R13 on F.Cu
+    @(60.9500 mm, 72.0000 mm): Pad 2 [GND] of C6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.2000 mm, 21.1250 mm): Pad 3 [GND] of Y1 on F.Cu
+    @(74.0000 mm, 19.0500 mm): Pad 2 [GND] of C20 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.2000 mm, 21.1250 mm): Pad 3 [GND] of Y1 on F.Cu
+    @(64.4125 mm, 4.5500 mm): Pad 2 [GND] of R11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(92.3625 mm, 145.0000 mm): Track [GND] on F.Cu, length 10.0000 mm
+    @(64.4125 mm, 73.1500 mm): Pad 2 [GND] of R13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.5400 mm, 150.0000 mm): PTH pad 2 [GND] of J4
+    @(135.0800 mm, 150.0000 mm): PTH pad 3 [GND] of J4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.3425 mm, 26.0800 mm): Pad 2 [Net-(D2-A)] of R1 on F.Cu
+    @(45.0175 mm, 19.6300 mm): Pad 2 [Net-(D2-A)] of D2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.7625 mm, 17.6500 mm): Pad 3 [Net-(U1-EN/UVLO)] of U1 on F.Cu
+    @(15.5125 mm, 22.6400 mm): Pad 3 [Net-(U1-EN/UVLO)] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(21.9125 mm, 12.6000 mm): Pad 2 [Net-(U1-EN/UVLO)] of R2 on F.Cu
+    @(15.7625 mm, 17.6500 mm): Pad 3 [Net-(U1-EN/UVLO)] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(12.5175 mm, 26.0800 mm): Pad 1 [Net-(U1-QOD)] of R1 on F.Cu
+    @(18.0375 mm, 16.7000 mm): Pad 5 [Net-(U1-QOD)] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(65.0875 mm, 18.0000 mm): Pad 1 [Net-(Y1-OUT+)] of R20 on F.Cu
+    @(70.8000 mm, 21.1250 mm): Pad 4 [Net-(Y1-OUT+)] of Y1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(65.0875 mm, 22.0000 mm): Pad 1 [Net-(Y1-OUT-)] of R21 on F.Cu
+    @(70.8000 mm, 20.0000 mm): Pad 5 [Net-(Y1-OUT-)] of Y1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.0875 mm, 23.5000 mm): Pad 1 [Net-(Y1-OE)] of R22 on F.Cu
+    @(69.2000 mm, 18.8750 mm): Pad 1 [Net-(Y1-OE)] of Y1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.7600 mm, 1.3500 mm): Pad A1 [PCIE_PRSNT1_N] of J2 on B.Cu
+    @(35.2000 mm, 1.3500 mm): Pad A1 [PCIE_PRSNT1_N] of J3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 5.3500 mm): Pad B5 [SMB_CLK] of J2 on F.Cu
+    @(34.6500 mm, 5.3500 mm): Pad B5 [SMB_CLK] of J3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.2100 mm, 6.3500 mm): Pad B6 [SMB_DAT] of J2 on F.Cu
+    @(34.6500 mm, 6.3500 mm): Pad B6 [SMB_DAT] of J3 on F.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **

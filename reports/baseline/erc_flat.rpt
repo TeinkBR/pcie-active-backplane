@@ -1,0 +1,870 @@
+ERC report (2026-12-01T11:54:41+0100, Encoding UTF8)
+
+***** Sheet /
+[pin_not_connected]: Pin not connected
+    ; error
+    @(46.99 mm, 72.39 mm): Symbol J1 Pin 2 [Passive, Line]
+[label_multiple_wires]: Label connects more than one wire at 1041400, 698500
+    ; warning
+    @(104.14 mm, 69.85 mm): Label 'VIN_12V'
+    @(139.70 mm, 46.99 mm): Wire, length 113.208 mm
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(119.38 mm, 46.99 mm): Symbol U1 Pin 1 [VIN, Power input, Line]
+[label_multiple_wires]: Label connects more than one wire at 596900, 1244600
+    ; warning
+    @(59.69 mm, 124.46 mm): Label 'SLOT_RC_3V3'
+    @(139.70 mm, 46.99 mm): Wire, length 113.208 mm
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(62.23 mm, 124.46 mm): Symbol J2 Pin B8 [+3.3V, Power input, Line]
+[label_dangling]: Label not connected to anything
+    ; error
+    @(44.45 mm, 132.08 mm): Label 'PCIE_TX7_N'
+[label_multiple_wires]: Label connects more than one wire at 444500, 1320800
+    ; warning
+    @(44.45 mm, 132.08 mm): Label 'PCIE_TX7_N'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(141.00 mm, 12.70 mm): Label 'BUCK_SW_RC'
+[label_dangling]: Label not connected to anything
+    ; error
+    @(44.45 mm, 134.62 mm): Label 'PCIE_TX7_P'
+[label_multiple_wires]: Label connects more than one wire at 444500, 1346200
+    ; warning
+    @(44.45 mm, 134.62 mm): Label 'PCIE_TX7_P'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(7.62 mm, 140.97 mm): Horizontal Wire, length 15.24 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(44.45 mm, 137.16 mm): Label 'PCIE_TX6_N'
+[label_multiple_wires]: Label connects more than one wire at 444500, 1371600
+    ; warning
+    @(44.45 mm, 137.16 mm): Label 'PCIE_TX6_N'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 444500, 1397000
+    ; warning
+    @(44.45 mm, 139.70 mm): Label 'PCIE_TX6_P'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(44.45 mm, 139.70 mm): Symbol J2 Pin B5 [SMCLK, Input, Line]
+[label_multiple_wires]: Label connects more than one wire at 1397000, 469900
+    ; warning
+    @(139.70 mm, 46.99 mm): Label 'SLOT_RC_12V'
+    @(139.70 mm, 49.53 mm): Wire, length 33.529 mm
+[label_multiple_wires]: Label connects more than one wire at 444500, 1422400
+    ; warning
+    @(44.45 mm, 142.24 mm): Label 'PCIE_TX5_N'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(139.70 mm, 52.07 mm): Symbol U1 Pin 4 [CT, Output, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(25.40 mm, 146.05 mm): Horizontal Wire, length 14.03 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(39.43 mm, 146.05 mm): Symbol R21 Pin 1 [Passive, Line]
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(7.62 mm, 151.13 mm): No Connect
+[label_dangling]: Label not connected to anything
+    ; error
+    @(44.45 mm, 144.78 mm): Label 'PCIE_TX5_P'
+[label_multiple_wires]: Label connects more than one wire at 444500, 1447800
+    ; warning
+    @(44.45 mm, 144.78 mm): Label 'PCIE_TX5_P'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 749300, 1320800
+    ; warning
+    @(74.93 mm, 132.08 mm): Label 'PCIE_RX7_N'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.05 mm, 146.05 mm): Horizontal Wire, length 2.60 mm
+[label_multiple_wires]: Label connects more than one wire at 444500, 1473200
+    ; warning
+    @(44.45 mm, 147.32 mm): Label 'PCIE_TX4_N'
+    @(44.45 mm, 146.05 mm): Vertical Wire, length 3.81 mm
+[multiple_net_names]: Both PCIE_REFCLK_P and PCIE_TX4_N are attached to the same items; PCIE_REFCLK_P will be used in the netlist
+    ; warning
+    @(44.45 mm, 147.32 mm): Label 'PCIE_REFCLK_P'
+    @(44.45 mm, 147.32 mm): Label 'PCIE_TX4_N'
+[label_multiple_wires]: Label connects more than one wire at 749300, 1346200
+    ; warning
+    @(74.93 mm, 134.62 mm): Label 'PCIE_RX7_P'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(152.40 mm, 30.48 mm): Symbol R11 Pin 2 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(39.43 mm, 151.13 mm): Symbol R20 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(25.40 mm, 151.13 mm): Horizontal Wire, length 14.03 mm
+[label_multiple_wires]: Label connects more than one wire at 749300, 1371600
+    ; warning
+    @(74.93 mm, 137.16 mm): Label 'PCIE_RX6_N'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 444500, 1498600
+    ; warning
+    @(44.45 mm, 149.86 mm): Label 'PCIE_TX4_P'
+    @(44.45 mm, 147.32 mm): Wire, length 313.255 mm
+[multiple_net_names]: Both PCIE_REFCLK_N and PCIE_TX4_P are attached to the same items; PCIE_REFCLK_N will be used in the netlist
+    ; warning
+    @(44.45 mm, 149.86 mm): Label 'PCIE_REFCLK_N'
+    @(44.45 mm, 149.86 mm): Label 'PCIE_TX4_P'
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(15.24 mm, 156.21 mm): Horizontal Wire, length 7.62 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(47.05 mm, 151.13 mm): Horizontal Wire, length 2.60 mm
+[label_multiple_wires]: Label connects more than one wire at 749300, 1397000
+    ; warning
+    @(74.93 mm, 139.70 mm): Label 'PCIE_RX6_P'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(44.45 mm, 152.40 mm): Label 'PCIE_TX3_N'
+[label_multiple_wires]: Label connects more than one wire at 444500, 1524000
+    ; warning
+    @(44.45 mm, 152.40 mm): Label 'PCIE_TX3_N'
+    @(44.45 mm, 147.32 mm): Wire, length 313.255 mm
+[multiple_net_names]: Both PCIE_TX0_P and PCIE_TX3_N are attached to the same items; PCIE_TX0_P will be used in the netlist
+    ; warning
+    @(44.45 mm, 170.18 mm): Label 'PCIE_TX0_P'
+    @(44.45 mm, 152.40 mm): Label 'PCIE_TX3_N'
+[label_multiple_wires]: Label connects more than one wire at 749300, 1422400
+    ; warning
+    @(74.93 mm, 142.24 mm): Label 'PCIE_RX5_N'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 444500, 1549400
+    ; warning
+    @(44.45 mm, 154.94 mm): Label 'PCIE_TX3_P'
+    @(44.45 mm, 147.32 mm): Wire, length 313.255 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(74.93 mm, 144.78 mm): Label 'PCIE_RX5_P'
+[label_multiple_wires]: Label connects more than one wire at 749300, 1447800
+    ; warning
+    @(74.93 mm, 144.78 mm): Label 'PCIE_RX5_P'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 444500, 1574800
+    ; warning
+    @(44.45 mm, 157.48 mm): Label 'PCIE_TX2_N'
+    @(44.45 mm, 147.32 mm): Wire, length 313.255 mm
+[label_multiple_wires]: Label connects more than one wire at 1397000, 876300
+    ; warning
+    @(139.70 mm, 87.63 mm): Label 'SLOT_EP_12V'
+    @(139.70 mm, 46.99 mm): Wire, length 113.208 mm
+[label_multiple_wires]: Label connects more than one wire at 749300, 1473200
+    ; warning
+    @(74.93 mm, 147.32 mm): Label 'PCIE_RX4_N'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(105.41 mm, 128.27 mm): Symbol C4 Pin 2 [Passive, Line]
+[label_multiple_wires]: Label connects more than one wire at 444500, 1600200
+    ; warning
+    @(44.45 mm, 160.02 mm): Label 'PCIE_TX2_P'
+    @(44.45 mm, 147.32 mm): Wire, length 313.255 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(139.70 mm, 90.17 mm): Symbol U2 Pin 5 [QOD, Open collector, Line]
+[label_multiple_wires]: Label connects more than one wire at 749300, 1498600
+    ; warning
+    @(74.93 mm, 149.86 mm): Label 'PCIE_PERST_N'
+    @(44.45 mm, 149.86 mm): Wire, length 161.005 mm
+[multiple_net_names]: Both PCIE_PERST_N and PCIE_RX4_P are attached to the same items; PCIE_PERST_N will be used in the netlist
+    ; warning
+    @(74.93 mm, 149.86 mm): Label 'PCIE_PERST_N'
+    @(74.93 mm, 149.86 mm): Label 'PCIE_RX4_P'
+[pin_not_connected]: Pin not connected
+    ; error
+    @(139.70 mm, 92.71 mm): Symbol U2 Pin 4 [CT, Output, Line]
+[label_multiple_wires]: Label connects more than one wire at 444500, 1625600
+    ; warning
+    @(44.45 mm, 162.56 mm): Label 'PCIE_TX1_N'
+    @(44.45 mm, 147.32 mm): Wire, length 313.255 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(74.93 mm, 152.40 mm): Label 'PCIE_RX3_N'
+[label_multiple_wires]: Label connects more than one wire at 749300, 1524000
+    ; warning
+    @(74.93 mm, 152.40 mm): Label 'PCIE_RX3_N'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[multiple_net_names]: Both PCIE_RX0_P and PCIE_RX3_N are attached to the same items; PCIE_RX0_P will be used in the netlist
+    ; warning
+    @(74.93 mm, 170.18 mm): Label 'PCIE_RX0_P'
+    @(74.93 mm, 152.40 mm): Label 'PCIE_RX3_N'
+[label_dangling]: Label not connected to anything
+    ; error
+    @(44.45 mm, 165.10 mm): Label 'PCIE_TX1_P'
+[label_multiple_wires]: Label connects more than one wire at 444500, 1651000
+    ; warning
+    @(44.45 mm, 165.10 mm): Label 'PCIE_TX1_P'
+    @(44.45 mm, 182.88 mm): Wire, length 191.328 mm
+[label_multiple_wires]: Label connects more than one wire at 749300, 1549400
+    ; warning
+    @(74.93 mm, 154.94 mm): Label 'PCIE_RX3_P'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(44.45 mm, 167.64 mm): Label 'PCIE_TX0_N'
+[label_multiple_wires]: Label connects more than one wire at 444500, 1676400
+    ; warning
+    @(44.45 mm, 167.64 mm): Label 'PCIE_TX0_N'
+    @(44.45 mm, 182.88 mm): Wire, length 191.328 mm
+[label_multiple_wires]: Label connects more than one wire at 749300, 1574800
+    ; warning
+    @(74.93 mm, 157.48 mm): Label 'PCIE_RX2_N'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[label_multiple_wires]: Label connects more than one wire at 1740000, 152400
+    ; warning
+    @(174.00 mm, 15.24 mm): Label 'SLOT_RC_3V3'
+    @(171.45 mm, 15.24 mm): Horizontal Wire, length 6.35 mm
+[label_multiple_wires]: Label connects more than one wire at 444500, 1701800
+    ; warning
+    @(44.45 mm, 170.18 mm): Label 'PCIE_TX0_P'
+    @(44.45 mm, 182.88 mm): Wire, length 191.328 mm
+[label_multiple_wires]: Label connects more than one wire at 749300, 1600200
+    ; warning
+    @(74.93 mm, 160.02 mm): Label 'PCIE_RX2_P'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(171.45 mm, 15.24 mm): Horizontal Wire, length 6.35 mm
+[label_multiple_wires]: Label connects more than one wire at 749300, 1625600
+    ; warning
+    @(74.93 mm, 162.56 mm): Label 'PCIE_RX1_N'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(74.93 mm, 162.56 mm): Symbol J2 Pin A7 [JTAG4, Output, Line]
+    @(74.93 mm, 180.34 mm): Symbol J2 Pin A25 [PERp2, Output, Line]
+[label_multiple_wires]: Label connects more than one wire at 749300, 1651000
+    ; warning
+    @(74.93 mm, 165.10 mm): Label 'PCIE_RX1_P'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(74.93 mm, 167.64 mm): Label 'PCIE_RX0_N'
+[label_multiple_wires]: Label connects more than one wire at 749300, 1676400
+    ; warning
+    @(74.93 mm, 167.64 mm): Label 'PCIE_RX0_N'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(115.57 mm, 144.78 mm): Symbol #PWR02 Pin 1 [Power input, Line]
+[label_multiple_wires]: Label connects more than one wire at 749300, 1701800
+    ; warning
+    @(74.93 mm, 170.18 mm): Label 'PCIE_RX0_P'
+    @(74.93 mm, 172.72 mm): Wire, length 130.755 mm
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(74.93 mm, 170.18 mm): Symbol J2 Pin A16 [PERp0, Output, Line]
+    @(74.93 mm, 187.96 mm): Symbol J2 Pin A30 [PERn3, Output, Line]
+[label_dangling]: Label not connected to anything
+    ; error
+    @(141.00 mm, 121.92 mm): Label 'BUCK_SW_EP'
+[label_multiple_wires]: Label connects more than one wire at 1410000, 1219200
+    ; warning
+    @(141.00 mm, 121.92 mm): Label 'BUCK_SW_EP'
+    @(171.45 mm, 15.24 mm): Wire, length 156.267 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(154.94 mm, 128.27 mm): Symbol C6 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(152.40 mm, 139.70 mm): Symbol R13 Pin 2 [Passive, Line]
+[label_multiple_wires]: Label connects more than one wire at 1740000, 1244600
+    ; warning
+    @(174.00 mm, 124.46 mm): Label 'SLOT_EP_3V3'
+    @(171.45 mm, 124.46 mm): Wire, length 53.40 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(171.45 mm, 124.46 mm): Horizontal Wire, length 6.35 mm
+[label_multiple_wires]: Label connects more than one wire at 596900, 2159000
+    ; warning
+    @(59.69 mm, 215.90 mm): Label 'GND'
+    @(46.99 mm, 67.31 mm): Wire, length 324.288 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 121.92 mm): Symbol J3 Pin B5 [SMCLK, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 121.92 mm): Symbol J3 Pin B5 [SMCLK, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 124.46 mm): Symbol J3 Pin B6 [SMDAT, Bidirectional, Line]
+[label_multiple_wires]: Label connects more than one wire at 2171700, 1016000
+    ; warning
+    @(217.17 mm, 101.60 mm): Label 'SLOT_EP_12V'
+    @(171.45 mm, 124.46 mm): Wire, length 53.40 mm
+[label_multiple_wires]: Label connects more than one wire at 2197100, 1016000
+    ; warning
+    @(219.71 mm, 101.60 mm): Label 'SLOT_EP_3V3'
+    @(139.70 mm, 46.99 mm): Wire, length 306.368 mm
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1320800
+    ; warning
+    @(204.47 mm, 132.08 mm): Label 'PCIE_RX7_N'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(204.47 mm, 134.62 mm): Label 'PCIE_RX7_P'
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1346200
+    ; warning
+    @(204.47 mm, 134.62 mm): Label 'PCIE_RX7_P'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1371600
+    ; warning
+    @(204.47 mm, 137.16 mm): Label 'PCIE_RX6_N'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1397000
+    ; warning
+    @(204.47 mm, 139.70 mm): Label 'PCIE_RX6_P'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1422400
+    ; warning
+    @(204.47 mm, 142.24 mm): Label 'PCIE_RX5_N'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1447800
+    ; warning
+    @(204.47 mm, 144.78 mm): Label 'PCIE_RX5_P'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1473200
+    ; warning
+    @(204.47 mm, 147.32 mm): Label 'PCIE_RX4_N'
+    @(44.45 mm, 147.32 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1498600
+    ; warning
+    @(204.47 mm, 149.86 mm): Label 'PCIE_RX4_P'
+    @(44.45 mm, 149.86 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1524000
+    ; warning
+    @(204.47 mm, 152.40 mm): Label 'PCIE_RX3_N'
+    @(139.70 mm, 46.99 mm): Wire, length 306.368 mm
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1549400
+    ; warning
+    @(204.47 mm, 154.94 mm): Label 'PCIE_RX3_P'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1574800
+    ; warning
+    @(204.47 mm, 157.48 mm): Label 'PCIE_RX2_N'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 109.22 mm): Symbol J3 Pin B82 [RSVD, Passive, Line]
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1600200
+    ; warning
+    @(204.47 mm, 160.02 mm): Label 'PCIE_RX2_P'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 111.76 mm): Symbol J3 Pin A50 [RSVD, Passive, Line]
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1625600
+    ; warning
+    @(204.47 mm, 162.56 mm): Label 'PCIE_RX1_N'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 114.30 mm): Symbol J3 Pin A33 [RSVD, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 116.84 mm): Symbol J3 Pin B30 [RSVD, Passive, Line]
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1651000
+    ; warning
+    @(204.47 mm, 165.10 mm): Label 'PCIE_RX1_P'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 119.38 mm): Symbol J3 Pin A32 [RSVD, Passive, Line]
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1676400
+    ; warning
+    @(204.47 mm, 167.64 mm): Label 'PCIE_RX0_N'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 121.92 mm): Symbol J3 Pin A19 [RSVD, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 124.46 mm): Symbol J3 Pin B12 [RSVD, Passive, Line]
+[label_multiple_wires]: Label connects more than one wire at 2044700, 1701800
+    ; warning
+    @(204.47 mm, 170.18 mm): Label 'PCIE_RX0_P'
+    @(74.93 mm, 170.18 mm): Wire, length 130.755 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 129.54 mm): Symbol J3 Pin B11 [~{WAKE}, Open collector, Line]
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1320800
+    ; warning
+    @(234.95 mm, 132.08 mm): Label 'PCIE_TX7_N'
+    @(139.70 mm, 46.99 mm): Wire, length 306.368 mm
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1346200
+    ; warning
+    @(234.95 mm, 134.62 mm): Label 'PCIE_TX7_P'
+    @(74.93 mm, 149.86 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1371600
+    ; warning
+    @(234.95 mm, 137.16 mm): Label 'PCIE_TX6_N'
+    @(74.93 mm, 149.86 mm): Wire, length 161.005 mm
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(234.95 mm, 137.16 mm): Symbol J3 Pin B9 [JTAG1, Input, Line]
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1397000
+    ; warning
+    @(234.95 mm, 139.70 mm): Label 'PCIE_TX6_P'
+    @(74.93 mm, 149.86 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1422400
+    ; warning
+    @(234.95 mm, 142.24 mm): Label 'PCIE_TX5_N'
+    @(74.93 mm, 149.86 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1447800
+    ; warning
+    @(234.95 mm, 144.78 mm): Label 'PCIE_TX5_P'
+    @(74.93 mm, 149.86 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1473200
+    ; warning
+    @(234.95 mm, 147.32 mm): Label 'PCIE_TX4_N'
+    @(74.93 mm, 149.86 mm): Wire, length 161.005 mm
+[label_dangling]: Label not connected to anything
+    ; error
+    @(234.95 mm, 149.86 mm): Label 'PCIE_TX4_P'
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1498600
+    ; warning
+    @(234.95 mm, 149.86 mm): Label 'PCIE_TX4_P'
+    @(74.93 mm, 149.86 mm): Wire, length 161.005 mm
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1524000
+    ; warning
+    @(234.95 mm, 152.40 mm): Label 'PCIE_TX3_N'
+    @(139.70 mm, 46.99 mm): Wire, length 306.368 mm
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(234.95 mm, 152.40 mm): Symbol J3 Pin A16 [PERp0, Output, Line]
+    @(234.95 mm, 170.18 mm): Symbol J3 Pin A30 [PERn3, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 193.04 mm): Symbol J3 Pin B50 [PETp8, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 193.04 mm): Symbol J3 Pin B50 [PETp8, Input, Line]
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1549400
+    ; warning
+    @(234.95 mm, 154.94 mm): Label 'PCIE_TX3_P'
+    @(139.70 mm, 46.99 mm): Wire, length 306.368 mm
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1574800
+    ; warning
+    @(234.95 mm, 157.48 mm): Label 'PCIE_TX2_N'
+    @(139.70 mm, 46.99 mm): Wire, length 306.368 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 195.58 mm): Symbol J3 Pin B51 [PETn8, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 195.58 mm): Symbol J3 Pin B51 [PETn8, Input, Line]
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1600200
+    ; warning
+    @(234.95 mm, 160.02 mm): Label 'PCIE_TX2_P'
+    @(139.70 mm, 46.99 mm): Wire, length 306.368 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 198.12 mm): Symbol J3 Pin B54 [PETp9, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 198.12 mm): Symbol J3 Pin B54 [PETp9, Input, Line]
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1625600
+    ; warning
+    @(234.95 mm, 162.56 mm): Label 'PCIE_TX1_N'
+    @(139.70 mm, 46.99 mm): Wire, length 306.368 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 200.66 mm): Symbol J3 Pin B55 [PETn9, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 200.66 mm): Symbol J3 Pin B55 [PETn9, Input, Line]
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1651000
+    ; warning
+    @(234.95 mm, 165.10 mm): Label 'PCIE_TX1_P'
+    @(139.70 mm, 46.99 mm): Wire, length 306.368 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 203.20 mm): Symbol J3 Pin B58 [PETp10, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 203.20 mm): Symbol J3 Pin B58 [PETp10, Input, Line]
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1676400
+    ; warning
+    @(234.95 mm, 167.64 mm): Label 'PCIE_TX0_N'
+    @(44.45 mm, 182.88 mm): Wire, length 191.328 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 205.74 mm): Symbol J3 Pin B59 [PETn10, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 205.74 mm): Symbol J3 Pin B59 [PETn10, Input, Line]
+[label_multiple_wires]: Label connects more than one wire at 2349500, 1701800
+    ; warning
+    @(234.95 mm, 170.18 mm): Label 'PCIE_TX0_P'
+    @(44.45 mm, 182.88 mm): Wire, length 191.328 mm
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 208.28 mm): Symbol J3 Pin B62 [PETp11, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 208.28 mm): Symbol J3 Pin B62 [PETp11, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 210.82 mm): Symbol J3 Pin B63 [PETn11, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 210.82 mm): Symbol J3 Pin B63 [PETn11, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 213.36 mm): Symbol J3 Pin B66 [PETp12, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 213.36 mm): Symbol J3 Pin B66 [PETp12, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 215.90 mm): Symbol J3 Pin B67 [PETn12, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 215.90 mm): Symbol J3 Pin B67 [PETn12, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 218.44 mm): Symbol J3 Pin B70 [PETp13, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 218.44 mm): Symbol J3 Pin B70 [PETp13, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 220.98 mm): Symbol J3 Pin B71 [PETn13, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 220.98 mm): Symbol J3 Pin B71 [PETn13, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 223.52 mm): Symbol J3 Pin B74 [PETp14, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 223.52 mm): Symbol J3 Pin B74 [PETp14, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 193.04 mm): Symbol J3 Pin A52 [PERp8, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 226.06 mm): Symbol J3 Pin B75 [PETn14, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 226.06 mm): Symbol J3 Pin B75 [PETn14, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 195.58 mm): Symbol J3 Pin A53 [PERn8, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 228.60 mm): Symbol J3 Pin B78 [PETp15, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 228.60 mm): Symbol J3 Pin B78 [PETp15, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 198.12 mm): Symbol J3 Pin A56 [PERp9, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(204.47 mm, 231.14 mm): Symbol J3 Pin B79 [PETn15, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(204.47 mm, 231.14 mm): Symbol J3 Pin B79 [PETn15, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 200.66 mm): Symbol J3 Pin A57 [PERn9, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 203.20 mm): Symbol J3 Pin A60 [PERp10, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 205.74 mm): Symbol J3 Pin A61 [PERn10, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 208.28 mm): Symbol J3 Pin A64 [PERp11, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 210.82 mm): Symbol J3 Pin A65 [PERn11, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 213.36 mm): Symbol J3 Pin A68 [PERp12, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 215.90 mm): Symbol J3 Pin A69 [PERn12, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 218.44 mm): Symbol J3 Pin A72 [PERp13, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 220.98 mm): Symbol J3 Pin A73 [PERn13, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 223.52 mm): Symbol J3 Pin A76 [PERp14, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 226.06 mm): Symbol J3 Pin A77 [PERn14, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 228.60 mm): Symbol J3 Pin A80 [PERp15, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(234.95 mm, 231.14 mm): Symbol J3 Pin A81 [PERn15, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 372.11 mm): Symbol FMC1 Pin A1 [Pin_1, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 374.65 mm): Symbol FMC1 Pin A2 [Pin_2, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 377.19 mm): Symbol FMC1 Pin A3 [Pin_3, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 379.73 mm): Symbol FMC1 Pin A4 [Pin_4, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 382.27 mm): Symbol FMC1 Pin A5 [Pin_5, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 384.81 mm): Symbol FMC1 Pin A6 [Pin_6, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 387.35 mm): Symbol FMC1 Pin A7 [Pin_7, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 389.89 mm): Symbol FMC1 Pin A8 [Pin_8, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 392.43 mm): Symbol FMC1 Pin A9 [Pin_9, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 394.97 mm): Symbol FMC1 Pin A10 [Pin_10, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 397.51 mm): Symbol FMC1 Pin A11 [Pin_11, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 400.05 mm): Symbol FMC1 Pin A12 [Pin_12, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 402.59 mm): Symbol FMC1 Pin A13 [Pin_13, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 405.13 mm): Symbol FMC1 Pin A14 [Pin_14, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 407.67 mm): Symbol FMC1 Pin A15 [Pin_15, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 410.21 mm): Symbol FMC1 Pin A16 [Pin_16, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 412.75 mm): Symbol FMC1 Pin A17 [Pin_17, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 415.29 mm): Symbol FMC1 Pin A18 [Pin_18, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 417.83 mm): Symbol FMC1 Pin A19 [Pin_19, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 420.37 mm): Symbol FMC1 Pin A20 [Pin_20, Passive, Line]
+[missing_unit]: Symbol FMC1 has unplaced units [ Unit B, Unit C, Unit D, ... ]
+    ; warning
+    @(80.01 mm, 420.37 mm): Symbol FMC1 [Samtec_ASP-134602-01]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 422.91 mm): Symbol FMC1 Pin A21 [Pin_21, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 425.45 mm): Symbol FMC1 Pin A22 [Pin_22, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 427.99 mm): Symbol FMC1 Pin A23 [Pin_23, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 430.53 mm): Symbol FMC1 Pin A24 [Pin_24, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 433.07 mm): Symbol FMC1 Pin A25 [Pin_25, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 435.61 mm): Symbol FMC1 Pin A26 [Pin_26, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 438.15 mm): Symbol FMC1 Pin A27 [Pin_27, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 440.69 mm): Symbol FMC1 Pin A28 [Pin_28, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 443.23 mm): Symbol FMC1 Pin A29 [Pin_29, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 445.77 mm): Symbol FMC1 Pin A30 [Pin_30, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 448.31 mm): Symbol FMC1 Pin A31 [Pin_31, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 450.85 mm): Symbol FMC1 Pin A32 [Pin_32, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 452.12 mm): Symbol FMC2 Pin A1 [Pin_1, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 453.39 mm): Symbol FMC1 Pin A33 [Pin_33, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 454.66 mm): Symbol FMC2 Pin A2 [Pin_2, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 455.93 mm): Symbol FMC1 Pin A34 [Pin_34, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 457.20 mm): Symbol FMC2 Pin A3 [Pin_3, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 458.47 mm): Symbol FMC1 Pin A35 [Pin_35, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 459.74 mm): Symbol FMC2 Pin A4 [Pin_4, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 461.01 mm): Symbol FMC1 Pin A36 [Pin_36, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 462.28 mm): Symbol FMC2 Pin A5 [Pin_5, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 463.55 mm): Symbol FMC1 Pin A37 [Pin_37, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 464.82 mm): Symbol FMC2 Pin A6 [Pin_6, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 466.09 mm): Symbol FMC1 Pin A38 [Pin_38, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 467.36 mm): Symbol FMC2 Pin A7 [Pin_7, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 468.63 mm): Symbol FMC1 Pin A39 [Pin_39, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 469.90 mm): Symbol FMC2 Pin A8 [Pin_8, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 471.17 mm): Symbol FMC1 Pin A40 [Pin_40, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 472.44 mm): Symbol FMC2 Pin A9 [Pin_9, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 474.98 mm): Symbol FMC2 Pin A10 [Pin_10, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 477.52 mm): Symbol FMC2 Pin A11 [Pin_11, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 480.06 mm): Symbol FMC2 Pin A12 [Pin_12, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 482.60 mm): Symbol FMC2 Pin A13 [Pin_13, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 485.14 mm): Symbol FMC2 Pin A14 [Pin_14, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 487.68 mm): Symbol FMC2 Pin A15 [Pin_15, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 490.22 mm): Symbol FMC2 Pin A16 [Pin_16, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 492.76 mm): Symbol FMC2 Pin A17 [Pin_17, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 495.30 mm): Symbol FMC2 Pin A18 [Pin_18, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 497.84 mm): Symbol FMC2 Pin A19 [Pin_19, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 500.38 mm): Symbol FMC2 Pin A20 [Pin_20, Passive, Line]
+[missing_unit]: Symbol FMC2 has unplaced units [ Unit B, Unit C, Unit D, ... ]
+    ; warning
+    @(80.01 mm, 500.38 mm): Symbol FMC2 [Samtec_ASP-134602-01]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 502.92 mm): Symbol FMC2 Pin A21 [Pin_21, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 505.46 mm): Symbol FMC2 Pin A22 [Pin_22, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 508.00 mm): Symbol FMC2 Pin A23 [Pin_23, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 510.54 mm): Symbol FMC2 Pin A24 [Pin_24, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 513.08 mm): Symbol FMC2 Pin A25 [Pin_25, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 515.62 mm): Symbol FMC2 Pin A26 [Pin_26, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 518.16 mm): Symbol FMC2 Pin A27 [Pin_27, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 520.70 mm): Symbol FMC2 Pin A28 [Pin_28, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 523.24 mm): Symbol FMC2 Pin A29 [Pin_29, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 525.78 mm): Symbol FMC2 Pin A30 [Pin_30, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 528.32 mm): Symbol FMC2 Pin A31 [Pin_31, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 530.86 mm): Symbol FMC2 Pin A32 [Pin_32, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 533.40 mm): Symbol FMC2 Pin A33 [Pin_33, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 535.94 mm): Symbol FMC2 Pin A34 [Pin_34, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 538.48 mm): Symbol FMC2 Pin A35 [Pin_35, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 541.02 mm): Symbol FMC2 Pin A36 [Pin_36, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 543.56 mm): Symbol FMC2 Pin A37 [Pin_37, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 546.10 mm): Symbol FMC2 Pin A38 [Pin_38, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 548.64 mm): Symbol FMC2 Pin A39 [Pin_39, Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 551.18 mm): Symbol FMC2 Pin A40 [Pin_40, Passive, Line]
+
+ ** ERC messages: 261  Errors 169  Warnings 92
