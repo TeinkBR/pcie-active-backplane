@@ -34,7 +34,7 @@ HDR_X = {'fmc_carrier_1': (105.0, 110.0, 115.0), 'fmc_carrier_2': (199.0, 204.0,
 HDR_Y = 138.0
 REGIONS = {                     # x0, y0, x1, y1
     'slot_power_RC': (14, 3, 100, 41),          # above J2's power-pin end (pins 1-11 at x 30-41)
-    'power_input': (102, 3, 236, 41),
+    'power_input': (102, 3, 145.5, 41),           # small parts; the high-current row is fixed (POWER_ROW)
     'slot_power_EP': (134, 43, 248, 82),
     'sideband_ui': (134, 84, 238, 121),
     'slot_J2_RC': (12.5, 44, 40, 56.2),        # above J2 pin-1 end, left of the L6 corridor
@@ -46,6 +46,12 @@ REGIONS = {                     # x0, y0, x1, y1
 MOUNT = [(6, 6), (W - 6, 6), (6, H - 6), (W - 6, H - 6), (6, YJ2), (6, YJ3)]   # last two: bracket rail
 FIDS = [(10, 42), (121.5, 200), (244, 115)]
 GAP = 0.6
+# Power entry row, current flowing right -> left: EPS J1 -> Q1 (+LM74700 U3, VCAP C1) -> TVS D1 + bulk -> F1/F2.
+# (ref: x, y, rotation). F1/F2 and Q1 are rotated 180 so their input side faces the incoming current.
+POWER_ROW = {'J1': (222, 12, 0), 'Q1': (206, 9, 180), 'U3': (206, 17, 0), 'C1': (210.5, 17, 90),
+             'D1': (199.5, 24, 90), 'C2': (189, 9, 0), 'C3': (189, 25, 0), 'C4': (180, 5, 90), 'C5': (180, 11, 90),
+             'C6': (180, 17, 90), 'C7': (180, 23, 90), 'C8': (180, 28.5, 90), 'F1': (164, 9, 180),
+             'F2': (164, 27, 180), 'C9': (148, 9, 90), 'C10': (148, 27, 90)}
 
 
 def mm(v):
@@ -266,6 +272,9 @@ def main():
         assert len(mhs) == 4
         for f, (dx, dy) in zip(mhs, FMC_STANDOFFS):
             put(f, cx + dx, cy + dy); fixed.add(f.GetReference())
+    for r, (x, y, rot) in POWER_ROW.items():
+        assert sheet(ref[r]) == 'power_input', r
+        put(ref[r], x, y, rot); fixed.add(r)
     mh = sorted((f for f in by_sheet['sideband_ui'] if f.GetReference().startswith('H')), key=lambda f: f.GetReference())
     for f, (x, y) in zip(mh, MOUNT):
         put(f, x, y); fixed.add(f.GetReference())
