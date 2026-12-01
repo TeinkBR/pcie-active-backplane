@@ -119,4 +119,12 @@ Rule from 2026-12-01: blocked downloads are requested from the user instead of w
 
 Also supplied by the user: Amphenol product spec GS-12-233 Rev H (performance only, no PCB layout); 164-position slot 3D models (IGES, Creo, STEP `s164p-c.stp`) in `rev-b-inputs/slot/vendor/3d/` for Phase H; Samtec product specification for CLP/FTSH/FTS Rev B (test data only, **no footprint or hole size**; section 2.1 points to the product pages for footprints). So the Samtec recommended PCB layout is **still missing**.
 
+User-supplied Samtec prints, checked 2026-12-01:
+- **Double-row print FTS-1XX-XX-XX-XX-XX-X-XX Rev CL** (4 sheets).
+  - Confirms: 02-50 positions per row; pitch (No. of pos × 1.27) ±0.25; row spacing 1.27; tail 0.41 mm square; -01 tail 2.29 mm; -D = double-row through-hole.
+  - Its only land data is the -DV SMT pad (sheet 1, fig 2 / table 4). There is **no through-hole hole/pad recommendation.**
+- Single-row print FTS-1XX-XX-X-SX Rev AE: not applicable (single row).
+- Catalog page F-226: 3.4 A per pin (2 pins powered); lead style -01 (3.05 mm post) mates with **FFSD** ribbon cable, -02 with FLE, -03 with CLP.
+  - The earlier socket suggestion CLP-150-02-L-D therefore needs a **-03** header, not -01. FTS-150-01-L-D is right if the breakout is cabled with FFSD ribbon; the lead style follows the chosen mate.
+
 Until then, Phase B builds both footprints from the numbers above and marks them "pending vendor cross-check".
