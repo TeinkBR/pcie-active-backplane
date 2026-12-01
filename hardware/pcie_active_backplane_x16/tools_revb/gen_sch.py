@@ -222,7 +222,7 @@ def main():
                 props += [prop('MPN', comp.mpn, ox, oy, hide=True), prop('LCSC', '', ox, oy, hide=True)]
             if comp.note:
                 props.append(prop('Note', comp.note, ox, oy, hide=True))
-            is_mech = comp.sym in (D.MH, D.FID)
+            is_mech = comp.sym in (D.MH, D.FID, D.TP)   # bare pads/holes: not BOM items (matches footprint attrs)
             body.append(placed_symbol(
                 comp.sym, ox, oy, it.unit, [(inst_path[i], refs[(i, ci)]) for i in insts], props,
                 [p[1] for p in it.pins], dnp=comp.dnp, in_bom=not (is_mech or comp.ref in ('#PWR', '#FLG')),
