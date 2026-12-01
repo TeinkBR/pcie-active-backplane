@@ -107,3 +107,14 @@ Source: `as-fbd-linux-ham_0v020500` package in `~/Downloads/MatriQ/MatriQ-hardwa
 - **PoCXP power (J13, section 12):** about 70 W at 12 V for four cameras (each camera ≤13 W, ≤17 W per port at 24 V). 8-way PEG pinout, viewed into J13: 1-3 = +12 V, 5/7/8 = GND, 4/6 = NC. A 6-way PEG plug aligns with the upper six ways. The manual's example 6-way mating part is Molex 0455590002.
   - Board-side aux output: **2×3 Mini-Fit PCIe-keyed header**, 1-3 = +12 V, 4-6 = GND, behind its own TPS25982 (EN shared with the slot), so POWER switches it too. Cable: 6-pin PEG female-to-female, straight-through; verify pin 1 to pin 1 before use.
 - Slot draw: 3.3 V 0.4 A, 12 V 0.92 A typical (datasheet, section 5 above).
+
+## 7. Open input requests (blocked downloads; the user fetches them)
+
+Rule from 2026-12-01: blocked downloads are requested from the user instead of worked around. Two earlier lookups were blocked:
+
+| Needed for | File | URL | Save to | Then |
+|---|---|---|---|---|
+| Slot footprint cross-check | Amphenol customer drawing for 10018783-10203TLF (current revision) | https://www.amphenol-cs.com/product/1001878310203tlf.html ("Drawing") | `rev-b-inputs/slot/vendor/` | Re-check every Rev Y number in section 1 (Wayback copy, 2017) against it before the footprint is released for fab |
+| 2×50 header drill size | Samtec FTS-1XX-XX-XX-D recommended PCB layout (footprint PDF) | https://www.samtec.com/products/fts-150-01-l-d ("Footprint" / "Recommended PCB Layout") | `rev-b-inputs/fmc/vendor/` | Confirm or replace the 0.65 mm drill / 1.0 mm pad carried over from KiCad's 2×40 |
+
+Until then, Phase B builds both footprints from the numbers above and marks them "pending vendor cross-check".
