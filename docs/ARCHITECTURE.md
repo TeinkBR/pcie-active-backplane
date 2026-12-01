@@ -53,14 +53,16 @@ See [`POWER.md`](POWER.md).
 
 | Sheet | File |
 |-------|------|
-| Root | `sheets/00_hierarchical_root.kicad_sch` |
-| Power | `sheets/10_power_entry.kicad_sch` |
-| PCIe interconnect | `sheets/20_pcie_interconnect.kicad_sch` |
-| REFCLK | `sheets/25_refclk_hcsl.kicad_sch` |
-| Debug TPs | `sheets/30_debug_testpoints.kicad_sch` |
-| FMC (future/stub) | `sheets/41_fmc_expansion.kicad_sch` |
+| Root (rev B) | `pcie_active_backplane_x16.kicad_sch` |
+| Power input (EPS-8, ideal diode, two 20 A branches) | `sheets/power_input.kicad_sch` |
+| Slot power (×2: RC, EP) | `sheets/slot_power.kicad_sch` |
+| REFCLK + PERST# | `sheets/clock_reset.kicad_sch` |
+| PCIe x16 slot (×2: J2 RC, J3 EP) | `sheets/pcie_slot.kicad_sch` |
+| Sideband / UI / mechanical | `sheets/sideband_ui.kicad_sch` |
+| FMC power (×2) | `sheets/fmc_power.kicad_sch` |
+| FMC carrier + breakout (×2, **populated**) | `sheets/fmc_carrier.kicad_sch` (see `docs/FMC_CARRIER_revB.md`) |
 
-Flat archival schematic (if present) is for netlist/MCP pipelines — **not** the customer PDF SoT.
+Rev B schematics are generated from `tools_revb/design.py`. The rev A flat sheet and the old hierarchy are archived in `hardware/pcie_active_backplane_x16/archive/revA/` and are not part of the design.
 
 ## Drawing / copper constraints
 

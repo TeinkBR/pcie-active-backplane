@@ -370,10 +370,43 @@ def envelope_copies():
     return out
 
 
+# VITA 57.1 single-width mezzanine geometry for the carrier connector, in the stock ASP-134486-01 footprint frame
+# (origin = HPC pin-field centre, +x toward position 40, +y toward row K). Source: FMCHUB FMC_HPC_HEIGHT_EXTENDER and
+# FMC_SINGLE_LPC_BREAKOUT rev C Altium boards (WTFPL), mapped by named pins/rows (see reports/revB_inputs_review.md s.4).
+FMC_STANDOFFS = [(-31.5, 2.0), (31.5, 2.0), (-29.0, 56.6), (27.55, 56.6)]     # Ø2.70 PTH, M2.5
+FMC_ENVELOPE = (-34.5, -16.4, 34.5, 62.4)                                       # regions 2+3, 69 x 78.8 mm
+FMC_REGION1 = 6.0                                                               # conservative front allowance (ours)
+
+
+def fmc_site_graphics():
+    name = 'Samtec_FMC_ASP-134486-01_10x40_P1.27mm_Vertical'
+    path = os.path.join(LIBDIR, name + '.kicad_mod')
+    text = open(path).read()
+    g = FP(name, '', '', '')
+    x0, y0, x1, y1 = FMC_ENVELOPE
+    g.rect(x0, y0, x1, y1, 'Dwgs.User', 0.15)
+    g.rect(x0, y1, x1, y1 + FMC_REGION1, 'Dwgs.User', 0.1)
+    for x, y in FMC_STANDOFFS:
+        g.circle(x, y, 1.35, 'Dwgs.User', 0.1)
+        g.line(x - 2, y, x + 2, y, 'Dwgs.User', 0.05)
+        g.line(x, y - 2, x, y + 2, 'Dwgs.User', 0.05)
+    for i, (txt, y) in enumerate((('VITA 57.1 single-width mezzanine envelope (regions 2+3, 69 x 78.8 mm)', y1 - 2),
+                                  ('+6 mm region-1 allowance (conservative, not from VITA)', y1 + 3),
+                                  ('Standoffs: M2.5, Ø2.70 PTH, 10 mm stack', y1 - 5))):
+        g.items.append(f'\t(fp_text user "{txt}"\n\t\t(at 0 {f(y)} 0)\n\t\t(layer "Dwgs.User")\n\t\t(uuid "{g._u()}")\n'
+                       f'\t\t(effects\n\t\t\t(font\n\t\t\t\t(size 1 1)\n\t\t\t\t(thickness 0.15)\n\t\t\t)\n\t\t)\n\t)')
+    marker = '\t(embedded_fonts no)'
+    assert marker in text and 'VITA 57.1 single-width' not in text
+    text = text.replace(marker, '\n'.join(g.items) + '\n' + marker, 1)
+    with open(path, 'w') as fh:
+        fh.write(text)
+
+
 def main():
     os.makedirs(LIBDIR, exist_ok=True)
     os.makedirs(MODDIR, exist_ok=True)
     made = [pcie_slot(), tps25982(), renesas_nlg24p3(), header_2x50()] + envelope_copies()
+    fmc_site_graphics()
     for m in made:
         print('revb:' + m)
 

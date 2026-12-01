@@ -83,7 +83,7 @@ Internal aliases map **AXKU15 → RC (J2)** and **FireBird → EP (J3)**. Skip p
 
 - Customer SoT = hierarchical root + child sheets — **not** the flat archival mega-sheet.
 - Sheet symbols on the root must match child filenames and titles.
-- Future / stub sheets (e.g. FMC) carry a clear demotion banner.
+- Rev B has no stub sheets: FMC1/FMC2 are populated carrier sites (`docs/FMC_CARRIER_revB.md`). Any future stub sheet must carry a clear demotion banner.
 - CEM hygiene: A/B rows, CEM pin names; keepouts on Cmts/Dwgs not silk; re-type pins for backplane ERC.
 
 ## Brochure hero (gallery #1 — presentation only)
