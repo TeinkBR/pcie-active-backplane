@@ -97,3 +97,13 @@ Hardware: M2.5 standoffs, 10 mm stack (matches the ASP-134486-01 10 mm mated hei
 
 - `fmc_hpc_pins.py` was generated, as above.
 - FireBird power (repo datasheet): 3.3 V 0.4 A and 12 V 0.92 A typ from the slot, plus up to 68 W PoCXP on an 8-way PEG.
+
+## 6. FireBird endpoint facts (FireBird Hardware Manual v1.5, 06-Apr-2018)
+
+Source: `as-fbd-linux-ham_0v020500` package in `~/Downloads/MatriQ/MatriQ-hardware/DCAM-API_for_Linux_v4.0.6328/api/driver/firebird/`, `docs/FireBird_Hardware_Manual.pdf`. Your photo shows four BNCs and an 8-way PEG, which matches **AS-FBD-4xCXP6-2PE8**.
+
+- **Link: PCIe Gen2 x8** (5 GT/s), section 2 / J6 "PCI Express x8 connector … Gen2". It fits the x16 slot, and its x8 PRSNT2# is B48, which the tied PRSNT2# net detects.
+  - **Consequence:** with the FireBird as endpoint, the link trains at **Gen2 x8 at best**, not Gen3 x16. The backplane is still designed and routed for Gen3 x16 (all 16 lanes) so that a x16 Gen3 endpoint can use it later. Bring-up acceptance with the FireBird is "Gen2 x8". Gen3 x16 can only be shown with an x16 Gen3 endpoint, or by an FPGA-to-FPGA loopback through IBERT.
+- **PoCXP power (J13, section 12):** about 70 W at 12 V for four cameras (each camera ≤13 W, ≤17 W per port at 24 V). 8-way PEG pinout, viewed into J13: 1-3 = +12 V, 5/7/8 = GND, 4/6 = NC. A 6-way PEG plug aligns with the upper six ways. The manual's example 6-way mating part is Molex 0455590002.
+  - Board-side aux output: **2×3 Mini-Fit PCIe-keyed header**, 1-3 = +12 V, 4-6 = GND, behind its own TPS25982 (EN shared with the slot), so POWER switches it too. Cable: 6-pin PEG female-to-female, straight-through; verify pin 1 to pin 1 before use.
+- Slot draw: 3.3 V 0.4 A, 12 V 0.92 A typical (datasheet, section 5 above).
