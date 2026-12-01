@@ -24,3 +24,16 @@ Notes:
 - L1 and L6 are microstrip over a 0.092 mm (3.6 mil) prepreg to solid GND (L2/L5), so the impedance traces are narrow.
 - L3 and L4 are about 1.0 mm apart. The 12 V and 3.3 V planes therefore have little mutual capacitance, which is fine: L2 and L5 are the reference planes.
 - The impedance **widths** come from the calculator's `calc` endpoint. It returned `body: null` while not signed in, so the widths are still pending a signed-in run.
+
+## JLCPCB impedance calculator results (signed in, 2026-12-01)
+
+Settings: Rigid, 6 layers, 1.6 mm, inner 1 oz, outer 1 oz, unit mil, type "Differential Pair (Non coplanar)" (with solder mask). Stackup JLC061611-3313A (calculator: "Special / finished thickness 1.64 mm ±10 %").
+
+| Netclass | Target | Signal layer | Ref plane | Trace width | Gap | Width / gap (mm) |
+|---|---|---|---|---|---|---|
+| PCIE_85 | 85 Ω diff | L1 | L2 | **5.34 mil** | **5.00 mil** | 0.136 / 0.127 |
+| PCIE_85 | 85 Ω diff | L6 | L5 | **5.34 mil** | **5.00 mil** | 0.136 / 0.127 |
+| REFCLK_100, FMC_100 | 100 Ω diff | L1 | L2 | **4.36 mil** | **8.00 mil** | 0.111 / 0.203 |
+| REFCLK_100, FMC_100 | 100 Ω diff | L6 | L5 | **4.36 mil** | **8.00 mil** | 0.111 / 0.203 |
+
+100 Ω at a 5 mil gap would need 3.43 mil traces, below JLC's 3.5 mil (0.09 mm) minimum, so the 100 Ω classes use an 8 mil gap. Order these impedances as "controlled impedance, stackup JLC061611-3313A" (Phase G README).
