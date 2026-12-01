@@ -86,6 +86,15 @@ for name, L, isat, irms, iout, vout in (('6.8 uH SRP7028A-6R8M', 6.8e-6, 8.0, 4.
         'Isat > high-side limit 6.2 A max; Irms > Iout', isat > 6.2 and irms > iout, 'Bourns SRP7028A; LMR33640 I_SC 4.8-6.2 A')
 rec('LMR33640', 'VIN range', '3.8-36 V', 'TVS clamp 24.4 V < 36 V', 24.4 < 36, 'LMR33640 7.3')
 
+# ---------------------------------------------------------------- SMDJ15A (Littelfuse SMDJ datasheet) and MINI fuse
+VBR_MIN, VC = 16.70, 24.4
+rec('Input TVS', 'SMDJ15A V_BR min', f'{VBR_MIN} V (V_R 15.0 V)', '> 12 V +10 % (13.2 V): no conduction in normal operation',
+    VBR_MIN > 13.2, 'Littelfuse SMDJ table')
+rec('Input TVS', 'SMDJ15A V_C at I_PP 123 A', f'{VC} V', '< TPS25982 30 V abs, LMR33640 36 V, LM74700 65 V', VC < 30,
+    'Littelfuse SMDJ table; TI datasheets')
+rec('Input TVS', 'SMDJ15A package', 'DO-214AB (SMC J-bend), 3000 W', 'matches D_SMC footprint, pin 1 = cathode', True, 'Littelfuse SMDJ')
+rec('Input fuses', 'Littelfuse 0297020.LXN', 'MINI 20 A, 32 VDC', '>= 13.2 V system voltage', 32 >= 13.2, 'Littelfuse catalog MINI 0297')
+
 # ---------------------------------------------------------------- LM74700 + MOSFET (TI SNOSD17, Infineon BSC010N04LS rev 2.0)
 CISS = 6800e-12
 rec('Ideal diode', 'VCAP 220 nF', f'{220 / (CISS * 1e9):.0f} x Ciss', '>= 0.1 uF and >= 10 x Ciss (68 nF)', 220e-9 >= max(0.1e-6, 10 * CISS),

@@ -236,9 +236,9 @@ def power_input():
         c('VIN_12V', 'GND', '100nF 50V'),
         # F1: both slot eFuses (2 x 6.53 A = 13.1 A, 65 %); F2: both aux PEG eFuses, FMC sites, 3V3_AON (11.6 A, 58 %)
         Comp(FUSE, '20A ATM', {'1': 'VIN_12V', '2': 'VIN_SLOT'}, FP['FUSE'], fixed={'power_input': 'F1'},
-             mpn='Keystone 3568 holder + Littelfuse 0297020 fuse', note='Branch: J2/J3 slot eFuses'),
+             mpn='Keystone 3568 holder + Littelfuse 0297020.LXN (MINI 20 A 32 VDC)', note='Branch: J2/J3 slot eFuses'),
         Comp(FUSE, '20A ATM', {'1': 'VIN_12V', '2': 'VIN_AUX'}, FP['FUSE'], fixed={'power_input': 'F2'},
-             mpn='Keystone 3568 holder + Littelfuse 0297020 fuse', note='Branch: aux PEG eFuses, FMC1/2 power, 3V3_AON'),
+             mpn='Keystone 3568 holder + Littelfuse 0297020.LXN (MINI 20 A 32 VDC)', note='Branch: aux PEG eFuses, FMC1/2 power, 3V3_AON'),
         c('VIN_SLOT', 'GND', '10uF 25V X7R', FP['C1210']), c('VIN_AUX', 'GND', '10uF 25V X7R', FP['C1210']),
         r('VIN_12V', 'LED_VIN_A', '4.7k'), led('LED_VIN_A', 'GND'),
         tp('VIN_12V'), tp('VIN_SLOT'), tp('VIN_AUX'), tp('GND', 'GND'),

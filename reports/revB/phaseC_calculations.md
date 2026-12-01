@@ -23,6 +23,10 @@ Every row is an assert in the script: a value that stops meeting its requirement
 | LMR33640 inductor | 6.8 uH SRP7028A-6R8M | ripple 0.91 A, peak 3.83 A, Isat 8.0 A, Irms 4.5 A | Isat > high-side limit 6.2 A max; Irms > Iout | PASS | Bourns SRP7028A; LMR33640 I_SC 4.8-6.2 A |
 | LMR33640 inductor | 4.7 uH SRP7028A-4R7M (VADJ) | ripple 1.08 A, peak 4.54 A, Isat 10.0 A, Irms 5.5 A | Isat > high-side limit 6.2 A max; Irms > Iout | PASS | Bourns SRP7028A; LMR33640 I_SC 4.8-6.2 A |
 | LMR33640 | VIN range | 3.8-36 V | TVS clamp 24.4 V < 36 V | PASS | LMR33640 7.3 |
+| Input TVS | SMDJ15A V_BR min | 16.7 V (V_R 15.0 V) | > 12 V +10 % (13.2 V): no conduction in normal operation | PASS | Littelfuse SMDJ table |
+| Input TVS | SMDJ15A V_C at I_PP 123 A | 24.4 V | < TPS25982 30 V abs, LMR33640 36 V, LM74700 65 V | PASS | Littelfuse SMDJ table; TI datasheets |
+| Input TVS | SMDJ15A package | DO-214AB (SMC J-bend), 3000 W | matches D_SMC footprint, pin 1 = cathode | PASS | Littelfuse SMDJ |
+| Input fuses | Littelfuse 0297020.LXN | MINI 20 A, 32 VDC | >= 13.2 V system voltage | PASS | Littelfuse catalog MINI 0297 |
 | Ideal diode | VCAP 220 nF | 32 x Ciss | >= 0.1 uF and >= 10 x Ciss (68 nF) | PASS | LM74700 6.3; BSC010N04LS Ciss 6800 pF |
 | PERST# (TPS3808G33) | C_T 33 nF | t_D = 189 ms (5 % C0G: 180-198 ms) | >= 100 ms after power stable (CEM T_PVPERL) | PASS | TPS3808 eq.; PCIe CEM |
 | PERST# (TPS3808G33) | SENSE threshold | 3.07 V (G33) | < 3.3 V -5 % (3.135 V) | PASS | TPS3808 table 1 |

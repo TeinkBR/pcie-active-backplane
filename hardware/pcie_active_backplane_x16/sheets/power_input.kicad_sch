@@ -4125,7 +4125,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Keystone 3568 holder + Littelfuse 0297020 fuse"
+		(property "MPN" "Keystone 3568 holder + Littelfuse 0297020.LXN (MINI 20 A 32 VDC)"
 			(at 350.52 27.94 0)
 			(effects
 				(font
@@ -4244,7 +4244,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Keystone 3568 holder + Littelfuse 0297020 fuse"
+		(property "MPN" "Keystone 3568 holder + Littelfuse 0297020.LXN (MINI 20 A 32 VDC)"
 			(at 367.03 27.94 0)
 			(effects
 				(font
