@@ -8568,7 +8568,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "33nF 5% C0G"
+		(property "Value" "33nF X7R"
 			(at 69.572 115.8 0)
 			(effects
 				(font
@@ -8715,7 +8715,7 @@
 	)
 	(symbol
 		(lib_id "revb:C")
-		(at 88.9 116.84 0)
+		(at 85.09 116.84 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8723,7 +8723,7 @@
 		(dnp no)
 		(uuid "9d03c3f2-00ab-5791-a1cc-06bc5cdee1fe")
 		(property "Reference" "C25"
-			(at 92.432 115.84 0)
+			(at 88.622 115.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8732,7 +8732,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 92.432 118.34 0)
+			(at 88.622 118.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8741,7 +8741,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 88.9 116.84 0)
+			(at 85.09 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8750,7 +8750,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 116.84 0)
+			(at 85.09 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8759,7 +8759,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 116.84 0)
+			(at 85.09 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8768,7 +8768,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 88.9 116.84 0)
+			(at 85.09 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8777,7 +8777,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 88.9 116.84 0)
+			(at 85.09 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8802,7 +8802,7 @@
 	)
 	(hierarchical_label "RC_3V3"
 		(shape input)
-		(at 88.9 113.03 90)
+		(at 85.09 113.03 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8814,7 +8814,7 @@
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 88.9 120.65 0)
+		(at 85.09 120.65 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8822,7 +8822,7 @@
 		(dnp no)
 		(uuid "812134a2-26af-5cc1-8593-a7fc705b0ec4")
 		(property "Reference" "#PWR"
-			(at 88.9 120.65 0)
+			(at 85.09 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8831,7 +8831,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 125.15 0)
+			(at 85.09 125.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8839,7 +8839,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 120.65 0)
+			(at 85.09 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8848,7 +8848,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 120.65 0)
+			(at 85.09 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8857,7 +8857,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 120.65 0)
+			(at 85.09 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8879,7 +8879,7 @@
 	)
 	(symbol
 		(lib_id "revb:R")
-		(at 105.41 121.92 0)
+		(at 101.6 121.92 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8887,7 +8887,7 @@
 		(dnp no)
 		(uuid "d06bc841-0d41-569b-96ff-e591d93e1f58")
 		(property "Reference" "R14"
-			(at 107.926 120.92 0)
+			(at 104.116 120.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8896,7 +8896,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 107.926 123.42 0)
+			(at 104.116 123.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8905,7 +8905,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 105.41 121.92 0)
+			(at 101.6 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8914,7 +8914,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 121.92 0)
+			(at 101.6 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8923,7 +8923,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 105.41 121.92 0)
+			(at 101.6 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8932,7 +8932,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 105.41 121.92 0)
+			(at 101.6 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8941,7 +8941,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 105.41 121.92 0)
+			(at 101.6 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8966,7 +8966,7 @@
 	)
 	(hierarchical_label "PERST_RC_N"
 		(shape output)
-		(at 105.41 118.11 90)
+		(at 101.6 118.11 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8978,7 +8978,7 @@
 	)
 	(hierarchical_label "RC_3V3"
 		(shape input)
-		(at 105.41 125.73 270)
+		(at 101.6 125.73 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8990,7 +8990,7 @@
 	)
 	(symbol
 		(lib_id "revb:TestPoint")
-		(at 120.65 107.95 0)
+		(at 116.84 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -8998,7 +8998,7 @@
 		(dnp no)
 		(uuid "4c635c31-c976-598f-a792-79ecc00519c8")
 		(property "Reference" "TP5"
-			(at 122.15 105.299 0)
+			(at 118.34 105.299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9007,7 +9007,7 @@
 			)
 		)
 		(property "Value" "PERST_RC_N"
-			(at 122.15 107.799 0)
+			(at 118.34 107.799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9016,7 +9016,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 120.65 107.95 0)
+			(at 116.84 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9025,7 +9025,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 107.95 0)
+			(at 116.84 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9034,7 +9034,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 107.95 0)
+			(at 116.84 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9043,7 +9043,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 120.65 107.95 0)
+			(at 116.84 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9052,7 +9052,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 120.65 107.95 0)
+			(at 116.84 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9074,7 +9074,7 @@
 	)
 	(hierarchical_label "PERST_RC_N"
 		(shape output)
-		(at 120.65 107.95 270)
+		(at 116.84 107.95 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9086,7 +9086,7 @@
 	)
 	(symbol
 		(lib_id "revb:TPS3808DBV")
-		(at 157.48 124.46 0)
+		(at 153.67 124.46 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9094,7 +9094,7 @@
 		(dnp no)
 		(uuid "ce6f91f6-52e1-55ef-afa9-ed1cbecc7bf6")
 		(property "Reference" "U9"
-			(at 157.48 106.24 0)
+			(at 153.67 106.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9102,7 +9102,7 @@
 			)
 		)
 		(property "Value" "TPS3808G33DBVR"
-			(at 157.48 137.68 0)
+			(at 153.67 137.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9110,7 +9110,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 157.48 124.46 0)
+			(at 153.67 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9119,7 +9119,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 124.46 0)
+			(at 153.67 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9128,7 +9128,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 157.48 124.46 0)
+			(at 153.67 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9137,7 +9137,7 @@
 			)
 		)
 		(property "MPN" "TI TPS3808G33DBVR"
-			(at 157.48 124.46 0)
+			(at 153.67 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9146,7 +9146,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 157.48 124.46 0)
+			(at 153.67 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9183,7 +9183,7 @@
 	)
 	(hierarchical_label "EP_3V3"
 		(shape input)
-		(at 147.32 121.92 180)
+		(at 143.51 121.92 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9195,7 +9195,7 @@
 	)
 	(hierarchical_label "EP_PG"
 		(shape bidirectional)
-		(at 147.32 124.46 180)
+		(at 143.51 124.46 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9206,7 +9206,7 @@
 		(uuid "ce5b9456-6b8c-59f7-8b3f-6b21df0c7a05")
 	)
 	(label "EP_CT"
-		(at 147.32 127 180)
+		(at 143.51 127 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9218,7 +9218,7 @@
 	)
 	(hierarchical_label "EP_3V3"
 		(shape input)
-		(at 157.48 116.84 90)
+		(at 153.67 116.84 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9230,7 +9230,7 @@
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 157.48 132.08 0)
+		(at 153.67 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9238,7 +9238,7 @@
 		(dnp no)
 		(uuid "8a7104cf-d52b-555d-92d1-0cd62aa57110")
 		(property "Reference" "#PWR"
-			(at 157.48 132.08 0)
+			(at 153.67 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9247,7 +9247,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 157.48 136.58 0)
+			(at 153.67 136.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9255,7 +9255,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 157.48 132.08 0)
+			(at 153.67 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9264,7 +9264,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 132.08 0)
+			(at 153.67 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9273,7 +9273,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 157.48 132.08 0)
+			(at 153.67 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9295,7 +9295,7 @@
 	)
 	(hierarchical_label "PERST_EP_N"
 		(shape output)
-		(at 167.64 124.46 0)
+		(at 163.83 124.46 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9307,7 +9307,7 @@
 	)
 	(symbol
 		(lib_id "revb:C")
-		(at 187.96 114.3 0)
+		(at 184.15 114.3 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9315,7 +9315,7 @@
 		(dnp no)
 		(uuid "44f1104d-382f-5b93-bc88-84cf65f14bb2")
 		(property "Reference" "C26"
-			(at 191.492 113.3 0)
+			(at 187.682 113.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9323,8 +9323,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "33nF 5% C0G"
-			(at 191.492 115.8 0)
+		(property "Value" "33nF X7R"
+			(at 187.682 115.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9333,7 +9333,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 187.96 114.3 0)
+			(at 184.15 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9342,7 +9342,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 114.3 0)
+			(at 184.15 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9351,7 +9351,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 187.96 114.3 0)
+			(at 184.15 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9360,7 +9360,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 187.96 114.3 0)
+			(at 184.15 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9369,7 +9369,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 187.96 114.3 0)
+			(at 184.15 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9393,7 +9393,7 @@
 		)
 	)
 	(label "EP_CT"
-		(at 187.96 110.49 90)
+		(at 184.15 110.49 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9405,7 +9405,7 @@
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 187.96 118.11 0)
+		(at 184.15 118.11 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9413,7 +9413,7 @@
 		(dnp no)
 		(uuid "b55a3d69-d147-5f11-a10b-95d01d1e0b9c")
 		(property "Reference" "#PWR"
-			(at 187.96 118.11 0)
+			(at 184.15 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9422,7 +9422,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 187.96 122.61 0)
+			(at 184.15 122.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9430,7 +9430,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.96 118.11 0)
+			(at 184.15 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9439,7 +9439,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 118.11 0)
+			(at 184.15 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9448,7 +9448,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 187.96 118.11 0)
+			(at 184.15 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9470,7 +9470,7 @@
 	)
 	(symbol
 		(lib_id "revb:C")
-		(at 209.55 116.84 0)
+		(at 203.2 116.84 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9478,7 +9478,7 @@
 		(dnp no)
 		(uuid "2146fbfb-b730-5382-8dcd-b9b47296a2ff")
 		(property "Reference" "C27"
-			(at 213.082 115.84 0)
+			(at 206.732 115.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9487,7 +9487,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 213.082 118.34 0)
+			(at 206.732 118.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9496,7 +9496,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 209.55 116.84 0)
+			(at 203.2 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9505,7 +9505,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 116.84 0)
+			(at 203.2 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9514,7 +9514,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 209.55 116.84 0)
+			(at 203.2 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9523,7 +9523,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 209.55 116.84 0)
+			(at 203.2 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9532,7 +9532,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 209.55 116.84 0)
+			(at 203.2 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9557,7 +9557,7 @@
 	)
 	(hierarchical_label "EP_3V3"
 		(shape input)
-		(at 209.55 113.03 90)
+		(at 203.2 113.03 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9569,7 +9569,7 @@
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 209.55 120.65 0)
+		(at 203.2 120.65 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9577,7 +9577,7 @@
 		(dnp no)
 		(uuid "1d833ec4-eddf-5fa1-b222-f53e4a6e83ef")
 		(property "Reference" "#PWR"
-			(at 209.55 120.65 0)
+			(at 203.2 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9586,7 +9586,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 209.55 125.15 0)
+			(at 203.2 125.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9594,7 +9594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 120.65 0)
+			(at 203.2 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9603,7 +9603,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 120.65 0)
+			(at 203.2 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9612,7 +9612,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 209.55 120.65 0)
+			(at 203.2 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9634,7 +9634,7 @@
 	)
 	(symbol
 		(lib_id "revb:R")
-		(at 226.06 121.92 0)
+		(at 219.71 121.92 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9642,7 +9642,7 @@
 		(dnp no)
 		(uuid "86c7e398-cdce-59cd-8056-47ae730023ea")
 		(property "Reference" "R15"
-			(at 228.576 120.92 0)
+			(at 222.226 120.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9651,7 +9651,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 228.576 123.42 0)
+			(at 222.226 123.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9660,7 +9660,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 226.06 121.92 0)
+			(at 219.71 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9669,7 +9669,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 121.92 0)
+			(at 219.71 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9678,7 +9678,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 226.06 121.92 0)
+			(at 219.71 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9687,7 +9687,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 226.06 121.92 0)
+			(at 219.71 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9696,7 +9696,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 226.06 121.92 0)
+			(at 219.71 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9721,7 +9721,7 @@
 	)
 	(hierarchical_label "PERST_EP_N"
 		(shape output)
-		(at 226.06 118.11 90)
+		(at 219.71 118.11 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9733,7 +9733,7 @@
 	)
 	(hierarchical_label "EP_3V3"
 		(shape input)
-		(at 226.06 125.73 270)
+		(at 219.71 125.73 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9745,7 +9745,7 @@
 	)
 	(symbol
 		(lib_id "revb:TestPoint")
-		(at 241.3 107.95 0)
+		(at 234.95 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -9753,7 +9753,7 @@
 		(dnp no)
 		(uuid "e59e5465-cde8-5f56-bfa0-4974e16ec0fb")
 		(property "Reference" "TP6"
-			(at 242.8 105.299 0)
+			(at 236.45 105.299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9762,7 +9762,7 @@
 			)
 		)
 		(property "Value" "PERST_EP_N"
-			(at 242.8 107.799 0)
+			(at 236.45 107.799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9771,7 +9771,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 241.3 107.95 0)
+			(at 234.95 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9780,7 +9780,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 107.95 0)
+			(at 234.95 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9789,7 +9789,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 241.3 107.95 0)
+			(at 234.95 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9798,7 +9798,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 241.3 107.95 0)
+			(at 234.95 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9807,7 +9807,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 241.3 107.95 0)
+			(at 234.95 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9829,7 +9829,7 @@
 	)
 	(hierarchical_label "PERST_EP_N"
 		(shape output)
-		(at 241.3 107.95 270)
+		(at 234.95 107.95 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9841,7 +9841,7 @@
 	)
 	(symbol
 		(lib_id "revb:BAT54C")
-		(at 274.32 107.95 0)
+		(at 267.97 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9849,7 +9849,7 @@
 		(dnp no)
 		(uuid "cfc53a8b-6ad9-59c5-8952-1aa90c58bff0")
 		(property "Reference" "D3"
-			(at 274.32 105.15 0)
+			(at 267.97 105.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9857,7 +9857,7 @@
 			)
 		)
 		(property "Value" "BAT54C"
-			(at 274.32 127.08 0)
+			(at 267.97 127.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9865,7 +9865,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 274.32 107.95 0)
+			(at 267.97 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9874,7 +9874,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 274.32 107.95 0)
+			(at 267.97 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9883,7 +9883,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 274.32 107.95 0)
+			(at 267.97 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9892,7 +9892,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 274.32 107.95 0)
+			(at 267.97 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9901,7 +9901,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 274.32 107.95 0)
+			(at 267.97 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9910,7 +9910,7 @@
 			)
 		)
 		(property "Note" "RESET button pulls both MR nets low"
-			(at 274.32 107.95 0)
+			(at 267.97 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9938,7 +9938,7 @@
 	)
 	(hierarchical_label "RC_PG"
 		(shape bidirectional)
-		(at 266.7 107.95 180)
+		(at 260.35 107.95 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9950,7 +9950,7 @@
 	)
 	(hierarchical_label "RESET_BTN"
 		(shape bidirectional)
-		(at 274.32 113.03 270)
+		(at 267.97 113.03 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9962,7 +9962,7 @@
 	)
 	(hierarchical_label "EP_PG"
 		(shape bidirectional)
-		(at 281.94 107.95 0)
+		(at 275.59 107.95 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9974,7 +9974,7 @@
 	)
 	(symbol
 		(lib_id "revb:Conn_01x02")
-		(at 308.61 107.95 0)
+		(at 302.26 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9982,7 +9982,7 @@
 		(dnp no)
 		(uuid "da2c094f-aeba-5120-ae85-d77e7286397a")
 		(property "Reference" "J4"
-			(at 306.705 105.15 0)
+			(at 300.355 105.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9990,7 +9990,7 @@
 			)
 		)
 		(property "Value" "FPGA_HOLD_EP"
-			(at 306.705 113.59 0)
+			(at 300.355 113.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9998,7 +9998,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 308.61 107.95 0)
+			(at 302.26 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10007,7 +10007,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 308.61 107.95 0)
+			(at 302.26 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10016,7 +10016,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 308.61 107.95 0)
+			(at 302.26 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10025,7 +10025,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 308.61 107.95 0)
+			(at 302.26 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10034,7 +10034,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 308.61 107.95 0)
+			(at 302.26 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10058,7 +10058,7 @@
 		)
 	)
 	(label "HOLD_EP"
-		(at 303.53 107.95 180)
+		(at 297.18 107.95 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10070,7 +10070,7 @@
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 303.53 110.49 270)
+		(at 297.18 110.49 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10078,7 +10078,7 @@
 		(dnp no)
 		(uuid "20fe172b-dc30-5294-af14-9ce4491033ca")
 		(property "Reference" "#PWR"
-			(at 303.53 110.49 0)
+			(at 297.18 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10087,7 +10087,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 300.53 110.49 0)
+			(at 294.18 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10096,7 +10096,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 303.53 110.49 0)
+			(at 297.18 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10105,7 +10105,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 303.53 110.49 0)
+			(at 297.18 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10114,7 +10114,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 303.53 110.49 0)
+			(at 297.18 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10136,7 +10136,7 @@
 	)
 	(symbol
 		(lib_id "revb:D_TVS_Uni")
-		(at 322.58 118.11 0)
+		(at 316.23 118.11 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10144,7 +10144,7 @@
 		(dnp no)
 		(uuid "6fb1e45d-0e60-5836-9e33-1db3605f427a")
 		(property "Reference" "D4"
-			(at 331.7 117.11 0)
+			(at 325.35 117.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10152,8 +10152,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESD 3.3V uni"
-			(at 331.7 119.61 0)
+		(property "Value" "GBLC03"
+			(at 325.35 119.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10162,7 +10162,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 322.58 118.11 0)
+			(at 316.23 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10171,7 +10171,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 322.58 118.11 0)
+			(at 316.23 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10180,7 +10180,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 322.58 118.11 0)
+			(at 316.23 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10188,8 +10188,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TBD: unidirectional 3.3 V ESD diode, SOD-323 (choose in BOM phase)"
-			(at 322.58 118.11 0)
+		(property "MPN" "ProTek GBLC03-LF-T7 (3.3 V unidirectional, SOD-323)"
+			(at 316.23 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10198,7 +10198,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 322.58 118.11 0)
+			(at 316.23 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10222,7 +10222,7 @@
 		)
 	)
 	(label "HOLD_EP"
-		(at 322.58 113.03 90)
+		(at 316.23 113.03 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10234,7 +10234,7 @@
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 322.58 123.19 0)
+		(at 316.23 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10242,7 +10242,7 @@
 		(dnp no)
 		(uuid "5e5f676a-e4b6-518b-b31a-6f8b2edff790")
 		(property "Reference" "#PWR"
-			(at 322.58 123.19 0)
+			(at 316.23 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10251,7 +10251,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 322.58 127.69 0)
+			(at 316.23 127.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10259,7 +10259,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 322.58 123.19 0)
+			(at 316.23 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10268,7 +10268,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 322.58 123.19 0)
+			(at 316.23 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10277,7 +10277,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 322.58 123.19 0)
+			(at 316.23 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10299,7 +10299,7 @@
 	)
 	(symbol
 		(lib_id "revb:R")
-		(at 351.79 116.84 0)
+		(at 339.09 116.84 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10307,7 +10307,7 @@
 		(dnp no)
 		(uuid "0c64322a-af87-56ae-a464-9e52e17a0385")
 		(property "Reference" "R16"
-			(at 354.306 115.84 0)
+			(at 341.606 115.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10316,7 +10316,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 354.306 118.34 0)
+			(at 341.606 118.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10325,7 +10325,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 351.79 116.84 0)
+			(at 339.09 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10334,7 +10334,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 351.79 116.84 0)
+			(at 339.09 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10343,7 +10343,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 351.79 116.84 0)
+			(at 339.09 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10352,7 +10352,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 351.79 116.84 0)
+			(at 339.09 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10361,7 +10361,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 351.79 116.84 0)
+			(at 339.09 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10385,7 +10385,7 @@
 		)
 	)
 	(label "HOLD_EP"
-		(at 351.79 113.03 90)
+		(at 339.09 113.03 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10397,7 +10397,7 @@
 	)
 	(hierarchical_label "PERST_EP_N"
 		(shape output)
-		(at 351.79 120.65 270)
+		(at 339.09 120.65 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10409,7 +10409,7 @@
 	)
 	(symbol
 		(lib_id "revb:TestPoint")
-		(at 367.03 107.95 0)
+		(at 354.33 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -10417,7 +10417,7 @@
 		(dnp no)
 		(uuid "af210a5c-4eee-5ac2-b875-34329c9c17de")
 		(property "Reference" "TP7"
-			(at 368.53 105.299 0)
+			(at 355.83 105.299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10426,7 +10426,7 @@
 			)
 		)
 		(property "Value" "REFCLK_RC_P"
-			(at 368.53 107.799 0)
+			(at 355.83 107.799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10435,7 +10435,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 367.03 107.95 0)
+			(at 354.33 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10444,7 +10444,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 367.03 107.95 0)
+			(at 354.33 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10453,7 +10453,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 367.03 107.95 0)
+			(at 354.33 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10462,7 +10462,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 367.03 107.95 0)
+			(at 354.33 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10471,7 +10471,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 367.03 107.95 0)
+			(at 354.33 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10493,7 +10493,7 @@
 	)
 	(hierarchical_label "REFCLK_RC_P"
 		(shape output)
-		(at 367.03 107.95 270)
+		(at 354.33 107.95 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10505,7 +10505,7 @@
 	)
 	(symbol
 		(lib_id "revb:TestPoint")
-		(at 386.08 107.95 0)
+		(at 373.38 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -10513,7 +10513,7 @@
 		(dnp no)
 		(uuid "69b9e03f-9ff9-5f7c-999b-f4a08e7a14d1")
 		(property "Reference" "TP8"
-			(at 387.58 105.299 0)
+			(at 374.88 105.299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10522,7 +10522,7 @@
 			)
 		)
 		(property "Value" "3V3_AON"
-			(at 387.58 107.799 0)
+			(at 374.88 107.799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10531,7 +10531,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 386.08 107.95 0)
+			(at 373.38 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10540,7 +10540,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 386.08 107.95 0)
+			(at 373.38 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10549,7 +10549,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 386.08 107.95 0)
+			(at 373.38 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10558,7 +10558,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 386.08 107.95 0)
+			(at 373.38 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10567,7 +10567,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 386.08 107.95 0)
+			(at 373.38 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10589,7 +10589,7 @@
 	)
 	(hierarchical_label "3V3_AON"
 		(shape output)
-		(at 386.08 107.95 270)
+		(at 373.38 107.95 270)
 		(fields_autoplaced yes)
 		(effects
 			(font

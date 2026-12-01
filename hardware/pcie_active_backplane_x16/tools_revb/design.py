@@ -203,8 +203,8 @@ def efuse(vin, vout, en, pg, imon_tp, rilim, tag, fixed=None):
             '6': en, '7': f'{tag}_ITIMER', '8': f'{tag}_ILIM', '9': im, '10': 'GND', '11': 'GND', '12': 'GND',
             '13': pg, '15': f'{tag}_DVDT', **{str(p): vout for p in range(17, 25)}}, mpn='TI TPS259824LNRGER',
              fixed=fixed),
-        r(f'{tag}_ILIM', 'GND', rilim + ' 1%'), c(f'{tag}_ITIMER', 'GND', '15nF C0G'),
-        c(f'{tag}_DVDT', 'GND', '10nF C0G'), r(im, 'GND', '1.05k 1%'),
+        r(f'{tag}_ILIM', 'GND', rilim + ' 1%'), c(f'{tag}_ITIMER', 'GND', '15nF X7R'),
+        c(f'{tag}_DVDT', 'GND', '10nF C0G', mpn='TDK C1608NP01H103J080AA'), r(im, 'GND', '1.05k 1%'),
         r(im, imon_tp, '10k'), c(imon_tp, 'GND', '100nF'), tp(imon_tp, imon_tp),   # TI: filter series >= 10k
         c(vin, 'GND', '10uF 25V X7R', FP['C1206']), c(vin, 'GND', '100nF 50V'),
     ]
@@ -230,8 +230,7 @@ def power_input():
         Comp(QPWR, 'BSC010N04LS', {'1': 'VIN_RAW', '2': 'VIN_RAW', '3': 'VIN_RAW', '4': 'LM_GATE',
                                    '5': 'VIN_12V'}, ref='Q', fixed={'power_input': 'Q1'}, mpn='Infineon BSC010N04LSATMA1'),
         Comp(TVS, 'SMDJ15A', {'1': 'VIN_12V', '2': 'GND'}, FP['SMC'], mpn='Littelfuse SMDJ15A'),
-        Comp(CP, '220uF 25V polymer', {'1': 'VIN_12V', '2': 'GND'}, FP['CP']),
-        Comp(CP, '220uF 25V polymer', {'1': 'VIN_12V', '2': 'GND'}, FP['CP']),
+        *[Comp(CP, '330uF 25V hybrid', {'1': 'VIN_12V', '2': 'GND'}, FP['CP'], mpn='Panasonic EEH-ZC1E331P') for _ in range(2)],
         *[c('VIN_12V', 'GND', '10uF 25V X7R', FP['C1210']) for _ in range(4)],
         c('VIN_12V', 'GND', '100nF 50V'),
         # F1: both slot eFuses (2 x 6.53 A = 13.1 A, 65 %); F2: both aux PEG eFuses, FMC sites, 3V3_AON (11.6 A, 58 %)
@@ -262,7 +261,7 @@ def slot_power():
         Comp(C2x03, 'PCIe 6-pin aux out', {'1': 'AUX_12V', '2': 'AUX_12V', '3': 'AUX_12V', '4': 'GND', '5': 'GND',
                                            '6': 'GND'}, FP['PEG6'], ref='J', mpn='Molex 0455580003 (PCIe 6-pin header)'),
         *buck('SLOT_12V', 'SLOT_3V3', 'PG', 'BK', fixed={'slot_power_RC': 'U4', 'slot_power_EP': 'U5'}),
-        Comp(FB, '600R 2A', {'1': 'SLOT_3V3', '2': 'SLOT_3V3AUX'}, FP['FB'], mpn='Murata BLM21PG601SN1D',
+        Comp(FB, '600R 1.4A', {'1': 'SLOT_3V3', '2': 'SLOT_3V3AUX'}, FP['FB'], mpn='Murata BLM21PG601SN1D',
              note='3.3Vaux from slot 3.3 V (375 mA max)'),
         c('SLOT_3V3AUX', 'GND', '1uF 16V'),
         r('SLOT_3V3', 'LED_PG_A', '1k'), led('LED_PG_A', 'GND'),
@@ -302,13 +301,13 @@ def clock_reset():
             Comp(TPS3808, 'TPS3808G33DBVR', {'1': f'PERST_{s}_N', '2': 'GND', '3': f'{s}_PG', '4': f'{s}_CT',
                                             '5': f'{s}_3V3', '6': f'{s}_3V3'}, FP['SOT236'],
                  mpn='TI TPS3808G33DBVR'),
-            c(f'{s}_CT', 'GND', '33nF 5% C0G'), c(f'{s}_3V3', 'GND', '100nF'),
+            c(f'{s}_CT', 'GND', '33nF X7R'), c(f'{s}_3V3', 'GND', '100nF'),
             r(f'PERST_{s}_N', f'{s}_3V3', '10k'), tp(f'PERST_{s}_N'))],
         Comp(BAT54C, 'BAT54C', {'1': 'RC_PG', '2': 'EP_PG', '3': 'RESET_BTN'}, FP['SOT23'],
              note='RESET button pulls both MR nets low'),
         # FPGA hold of J3 PERST#: open-drain from AXKU15, ESD clamp, 1k series
         Comp(C1x02, 'FPGA_HOLD_EP', {'1': 'HOLD_EP', '2': 'GND'}, FP['H1x02'], ref='J'),
-        Comp(TVS, 'ESD 3.3V uni', {'1': 'HOLD_EP', '2': 'GND'}, FP['SOD323'], mpn='TBD: unidirectional 3.3 V ESD diode, SOD-323 (choose in BOM phase)'),
+        Comp(TVS, 'GBLC03', {'1': 'HOLD_EP', '2': 'GND'}, FP['SOD323'], mpn='ProTek GBLC03-LF-T7 (3.3 V unidirectional, SOD-323)'),
         r('HOLD_EP', 'PERST_EP_N', '1k'),
         tp('REFCLK_RC_P'), tp('3V3_AON'),
     ]

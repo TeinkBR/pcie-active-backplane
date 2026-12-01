@@ -28,7 +28,7 @@ Every row is an assert in the script: a value that stops meeting its requirement
 | Input TVS | SMDJ15A package | DO-214AB (SMC J-bend), 3000 W | matches D_SMC footprint, pin 1 = cathode | PASS | Littelfuse SMDJ |
 | Input fuses | Littelfuse 0297020.LXN | MINI 20 A, 32 VDC | >= 13.2 V system voltage | PASS | Littelfuse catalog MINI 0297 |
 | Ideal diode | VCAP 220 nF | 32 x Ciss | >= 0.1 uF and >= 10 x Ciss (68 nF) | PASS | LM74700 6.3; BSC010N04LS Ciss 6800 pF |
-| PERST# (TPS3808G33) | C_T 33 nF | t_D = 189 ms (5 % C0G: 180-198 ms) | >= 100 ms after power stable (CEM T_PVPERL) | PASS | TPS3808 eq.; PCIe CEM |
+| PERST# (TPS3808G33) | C_T 33 nF X7R | t_D = 189 ms nominal (142-208 ms with X7R tolerance, temperature) | >= 100 ms after power stable (CEM T_PVPERL) | PASS | TPS3808 eq.; PCIe CEM |
 | PERST# (TPS3808G33) | SENSE threshold | 3.07 V (G33) | < 3.3 V -5 % (3.135 V) | PASS | TPS3808 table 1 |
 | REFCLK | HCSL source into 9DBL0242 CLK_IN | HCSL 0-0.7 V, crossing ~0.35 V | V_CROSS 150-900 mV, V_SWING >= 300 mV | PASS | 9DBL datasheet input table |
 | REFCLK | 9DBL0242 outputs | integrated 100 ohm (0x4x) | no external series/shunt resistors | PASS | 9DBL datasheet p.1 |

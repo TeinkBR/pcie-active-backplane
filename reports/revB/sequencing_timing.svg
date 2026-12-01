@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 620" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<defs><pattern id="clk" width="6" height="30" patternUnits="userSpaceOnUse"><path d="M0,30 L0,0 L3,0 L3,30 L6,30" fill="none" stroke="#1565c0" stroke-width="1"/></pattern></defs>
+<rect width="1180" height="620" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="bold" fill="#111">Rev B power-up sequence, per slot (J2 = RC and J3 = EP use identical circuits)</text>
+<text x="16" y="48" fill="#555">Not to scale; the 189 ms PERST# delay is shortened. Values from the schematic and datasheets (see sequencing.md).</text>
+<text x="16" y="96" fill="#111">12 V input (J1 EPS)</text>
+<line x1="370" y1="111" x2="1110" y2="111" stroke="#eee"/>
+<path d="M370,104 L380,104 L395,78 L1110,78" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="16" y="142" fill="#111">VIN_SLOT / VIN_AUX (after LM74700, F1/F2)</text>
+<line x1="370" y1="157" x2="1110" y2="157" stroke="#eee"/>
+<path d="M370,150 L385,150 L402,124 L1110,124" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="16" y="188" fill="#111">3V3_AON (AON buck soft-start)</text>
+<line x1="370" y1="203" x2="1110" y2="203" stroke="#eee"/>
+<path d="M370,196 L410,196 L475,170 L1110,170" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="16" y="234" fill="#111">AON_PG -> 9DBL CKPWRGD_PD#</text>
+<line x1="370" y1="249" x2="1110" y2="249" stroke="#eee"/>
+<path d="M370,242 L482,242 L482,216 L1110,216" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="16" y="280" fill="#111">REFCLK_RC / REFCLK_EP</text>
+<line x1="370" y1="295" x2="1110" y2="295" stroke="#eee"/>
+<path d="M370,288 L500,288" stroke="#1565c0" stroke-width="2" fill="none"/>
+<rect x="500" y="262" width="610" height="26" fill="url(#clk)"/>
+<text x="16" y="326" fill="#111">slot EN (UVLO 10.42 V, POWER switch ON)</text>
+<line x1="370" y1="341" x2="1110" y2="341" stroke="#eee"/>
+<path d="M370,334 L398,334 L398,308 L1110,308" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="16" y="372" fill="#111">SLOT_12V (eFuse dV/dt 0.46 V/ms, 26 ms)</text>
+<line x1="370" y1="387" x2="1110" y2="387" stroke="#eee"/>
+<path d="M370,380 L400,380 L700,354 L1110,354" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="16" y="418" fill="#111">SLOT_3V3 (slot buck, starts at its VIN UVLO)</text>
+<line x1="370" y1="433" x2="1110" y2="433" stroke="#eee"/>
+<path d="M370,426 L500,426 L570,400 L1110,400" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="16" y="464" fill="#111">slot PG (eFuse PG AND buck PG)</text>
+<line x1="370" y1="479" x2="1110" y2="479" stroke="#eee"/>
+<path d="M370,472 L710,472 L710,446 L1110,446" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="16" y="510" fill="#111">PERST# (TPS3808G33, C_T 33 nF)</text>
+<line x1="370" y1="525" x2="1110" y2="525" stroke="#eee"/>
+<path d="M370,518 L1070,518 L1070,492 L1110,492" fill="none" stroke="#1565c0" stroke-width="2"/>
+<line x1="500" y1="68" x2="500" y2="540" stroke="#c62828" stroke-dasharray="4 3"/>
+<text x="504" y="558" fill="#c62828" font-size="12" text-anchor="start">REFCLK running: AON_PG + T_STAB (1 ms max)</text>
+<line x1="710" y1="68" x2="710" y2="540" stroke="#c62828" stroke-dasharray="4 3"/>
+<text x="714" y="576" fill="#c62828" font-size="12" text-anchor="start">slot PG: SLOT_12V near VIN + t_PGD 120 us</text>
+<line x1="1070" y1="68" x2="1070" y2="540" stroke="#c62828" stroke-dasharray="4 3"/>
+<text x="1066" y="594" fill="#c62828" font-size="12" text-anchor="end">PERST# deasserted: slot PG + t_D 189 ms (142-208, X7R)</text>
+<text x="870" y="508" fill="#888">... 189 ms ...</text>
+</svg>

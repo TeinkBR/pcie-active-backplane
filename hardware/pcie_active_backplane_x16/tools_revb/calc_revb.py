@@ -103,8 +103,9 @@ rec('Ideal diode', 'VCAP 220 nF', f'{220 / (CISS * 1e9):.0f} x Ciss', '>= 0.1 uF
 # ---------------------------------------------------------------- TPS3808G33 (TI SBVS050)
 CT = 33e-9
 td = CT * 1e9 / 175 + 0.5e-3
-rec('PERST# (TPS3808G33)', 'C_T 33 nF', f't_D = {td * 1e3:.0f} ms (5 % C0G: {(CT * 0.95 * 1e9 / 175 + 0.5e-3) * 1e3:.0f}-{(CT * 1.05 * 1e9 / 175 + 0.5e-3) * 1e3:.0f} ms)',
-    '>= 100 ms after power stable (CEM T_PVPERL)', CT * 0.95 * 1e9 / 175 + 0.5e-3 >= 0.100, 'TPS3808 eq.; PCIe CEM')
+CT_LO, CT_HI = 0.75, 1.10   # X7R 0603 (CL10B333KB8NNNC): -10 % tolerance, -15 % temperature, +10 %
+rec('PERST# (TPS3808G33)', 'C_T 33 nF X7R', f't_D = {td * 1e3:.0f} ms nominal ({(CT * CT_LO * 1e9 / 175 + 0.5e-3) * 1e3:.0f}-{(CT * CT_HI * 1e9 / 175 + 0.5e-3) * 1e3:.0f} ms with X7R tolerance, temperature)',
+    '>= 100 ms after power stable (CEM T_PVPERL)', CT * CT_LO * 1e9 / 175 + 0.5e-3 >= 0.100, 'TPS3808 eq.; PCIe CEM')
 rec('PERST# (TPS3808G33)', 'SENSE threshold', '3.07 V (G33)', '< 3.3 V -5 % (3.135 V)', 3.07 < 3.135, 'TPS3808 table 1')
 
 # ---------------------------------------------------------------- REFCLK (Renesas 9DBL02x2C)
