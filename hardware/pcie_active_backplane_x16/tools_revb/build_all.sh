@@ -26,4 +26,5 @@ kpy 'board: 333 footprints' tools_revb/gen_pcb.py $R/netlist_build.net --force
 python3 tools_revb/setup_board.py
 kpy 'placed 333 footprints' tools_revb/place_pcb.py
 kpy 'L6: 16 pairs' tools_revb/route_lanes.py
+kpy 'filled' tools_revb/pour_pcb.py
 echo "build OK"
