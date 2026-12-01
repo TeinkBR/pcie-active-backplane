@@ -2742,7 +2742,7 @@
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
+	(hierarchical_label "VIN_AUX"
 		(shape input)
 		(at 26.67 21.59 180)
 		(fields_autoplaced yes)
@@ -2754,7 +2754,7 @@
 		)
 		(uuid "e7fa64e8-7d63-5024-aefb-9154d5b62c9b")
 	)
-	(hierarchical_label "VIN_12V"
+	(hierarchical_label "VIN_AUX"
 		(shape input)
 		(at 26.67 26.67 180)
 		(fields_autoplaced yes)
@@ -2960,7 +2960,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b739c970-b0c0-56b8-a002-14ec8a78347a")
-		(property "Reference" "C9"
+		(property "Reference" "C11"
 			(at 67.032 29.48 0)
 			(effects
 				(font
@@ -3032,13 +3032,13 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C9")
+					(reference "C11")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
+	(hierarchical_label "VIN_AUX"
 		(shape input)
 		(at 63.5 26.67 90)
 		(fields_autoplaced yes)
@@ -3124,7 +3124,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e1d076ee-38b7-51f4-b274-1ba27cae5e28")
-		(property "Reference" "C10"
+		(property "Reference" "C12"
 			(at 89.892 29.48 0)
 			(effects
 				(font
@@ -3196,13 +3196,13 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C10")
+					(reference "C12")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
+	(hierarchical_label "VIN_AUX"
 		(shape input)
 		(at 86.36 26.67 90)
 		(fields_autoplaced yes)
@@ -3288,7 +3288,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b4a71e39-be7f-5ca3-ba91-79b7f575b2d9")
-		(property "Reference" "C11"
+		(property "Reference" "C13"
 			(at 110.212 26.94 0)
 			(effects
 				(font
@@ -3360,7 +3360,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C11")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -3451,7 +3451,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a034c367-0e8f-5ef5-89e7-42f0ae589370")
-		(property "Reference" "C12"
+		(property "Reference" "C14"
 			(at 127.992 28.21 0)
 			(effects
 				(font
@@ -3523,7 +3523,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C12")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -3943,7 +3943,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c1453faa-75d2-571b-a8dd-4033f6052c71")
-		(property "Reference" "C13"
+		(property "Reference" "C15"
 			(at 197.842 29.48 0)
 			(effects
 				(font
@@ -4015,7 +4015,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C13")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -4107,7 +4107,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "be39b46c-97f3-58f7-b645-8217a5927d90")
-		(property "Reference" "C14"
+		(property "Reference" "C16"
 			(at 220.702 29.48 0)
 			(effects
 				(font
@@ -4179,7 +4179,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C14")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -4703,7 +4703,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "15386a9f-1b60-5f99-bb70-cbe849dca957")
-		(property "Reference" "C15"
+		(property "Reference" "C17"
 			(at 317.222 29.48 0)
 			(effects
 				(font
@@ -4775,7 +4775,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C15")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -6643,7 +6643,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "81ccd656-7453-5f07-b31b-c7ee63d2ba59")
-		(property "Reference" "C16"
+		(property "Reference" "C18"
 			(at 171.172 56.15 0)
 			(effects
 				(font
@@ -6715,7 +6715,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C16")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -6806,7 +6806,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "04a99238-3b0d-58b4-bfca-c5e1ae398ce4")
-		(property "Reference" "#FLG4"
+		(property "Reference" "#FLG6"
 			(at 186.666 48.53 0)
 			(effects
 				(font
@@ -6857,7 +6857,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "#FLG4")
+					(reference "#FLG6")
 					(unit 1)
 				)
 			)
@@ -6993,7 +6993,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a98b65d6-c2ae-589f-acf0-54b873978f60")
-		(property "Reference" "C17"
+		(property "Reference" "C19"
 			(at 223.242 56.15 0)
 			(effects
 				(font
@@ -7065,7 +7065,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C17")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -7156,7 +7156,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5ab0dfac-915a-5858-a10b-12b001e91523")
-		(property "Reference" "#FLG5"
+		(property "Reference" "#FLG7"
 			(at 237.466 48.53 0)
 			(effects
 				(font
@@ -7207,7 +7207,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "#FLG5")
+					(reference "#FLG7")
 					(unit 1)
 				)
 			)
@@ -7343,7 +7343,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fc3ae280-18fc-587f-9798-b76e778a6824")
-		(property "Reference" "C18"
+		(property "Reference" "C20"
 			(at 275.312 56.15 0)
 			(effects
 				(font
@@ -7415,7 +7415,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C18")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -7506,7 +7506,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1a9d4125-ba4d-5e62-9f43-26eeb3034c19")
-		(property "Reference" "#FLG6"
+		(property "Reference" "#FLG8"
 			(at 289.536 48.53 0)
 			(effects
 				(font
@@ -7557,7 +7557,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "#FLG6")
+					(reference "#FLG8")
 					(unit 1)
 				)
 			)
@@ -7693,7 +7693,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8e0c342b-5b38-57cd-8e6e-85232fb6cfe5")
-		(property "Reference" "C19"
+		(property "Reference" "C21"
 			(at 327.382 56.15 0)
 			(effects
 				(font
@@ -7765,7 +7765,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C19")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -7856,7 +7856,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "28d8711e-3560-5fe8-9a46-a4704bac83db")
-		(property "Reference" "#FLG7"
+		(property "Reference" "#FLG9"
 			(at 341.606 48.53 0)
 			(effects
 				(font
@@ -7907,7 +7907,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "#FLG7")
+					(reference "#FLG9")
 					(unit 1)
 				)
 			)
@@ -7933,7 +7933,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "da9fbb1f-a514-5805-ad08-10e6b97d0044")
-		(property "Reference" "C20"
+		(property "Reference" "C22"
 			(at 361.672 56.15 0)
 			(effects
 				(font
@@ -8005,7 +8005,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C20")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -8096,7 +8096,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a087881d-3d82-55f9-83cc-469dcb75cf58")
-		(property "Reference" "C21"
+		(property "Reference" "C23"
 			(at 378.182 61.23 0)
 			(effects
 				(font
@@ -8168,7 +8168,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C21")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -8260,7 +8260,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "043f9791-b852-56d4-a0b6-9bd3a6b05bce")
-		(property "Reference" "#FLG8"
+		(property "Reference" "#FLG10"
 			(at 396.216 48.53 0)
 			(effects
 				(font
@@ -8311,7 +8311,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "#FLG8")
+					(reference "#FLG10")
 					(unit 1)
 				)
 			)
@@ -8559,7 +8559,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e576090e-0bea-57c1-b3da-c68b28105c1a")
-		(property "Reference" "C22"
+		(property "Reference" "C24"
 			(at 69.572 113.3 0)
 			(effects
 				(font
@@ -8631,7 +8631,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C22")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -8722,7 +8722,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9d03c3f2-00ab-5791-a1cc-06bc5cdee1fe")
-		(property "Reference" "C23"
+		(property "Reference" "C25"
 			(at 92.432 115.84 0)
 			(effects
 				(font
@@ -8794,7 +8794,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C23")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -8997,7 +8997,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4c635c31-c976-598f-a792-79ecc00519c8")
-		(property "Reference" "TP3"
+		(property "Reference" "TP5"
 			(at 122.15 105.299 0)
 			(effects
 				(font
@@ -9066,7 +9066,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "TP3")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -9314,7 +9314,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "44f1104d-382f-5b93-bc88-84cf65f14bb2")
-		(property "Reference" "C24"
+		(property "Reference" "C26"
 			(at 191.492 113.3 0)
 			(effects
 				(font
@@ -9386,7 +9386,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C24")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -9477,7 +9477,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2146fbfb-b730-5382-8dcd-b9b47296a2ff")
-		(property "Reference" "C25"
+		(property "Reference" "C27"
 			(at 213.082 115.84 0)
 			(effects
 				(font
@@ -9549,7 +9549,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "C25")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -9752,7 +9752,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e59e5465-cde8-5f56-bfa0-4974e16ec0fb")
-		(property "Reference" "TP4"
+		(property "Reference" "TP6"
 			(at 242.8 105.299 0)
 			(effects
 				(font
@@ -9821,7 +9821,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "TP4")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -10416,7 +10416,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "af210a5c-4eee-5ac2-b875-34329c9c17de")
-		(property "Reference" "TP5"
+		(property "Reference" "TP7"
 			(at 368.53 105.299 0)
 			(effects
 				(font
@@ -10485,7 +10485,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "TP5")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -10512,7 +10512,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "69b9e03f-9ff9-5f7c-999b-f4a08e7a14d1")
-		(property "Reference" "TP6"
+		(property "Reference" "TP8"
 			(at 387.58 105.299 0)
 			(effects
 				(font
@@ -10581,7 +10581,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/772489ab-263d-549c-acfc-899b40e79669"
-					(reference "TP6")
+					(reference "TP8")
 					(unit 1)
 				)
 			)

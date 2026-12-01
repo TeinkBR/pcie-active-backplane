@@ -5,7 +5,7 @@
 	(uuid "5f602245-1fa3-55ea-b712-6081093b4b12")
 	(paper "A3")
 	(title_block
-		(title "Power input: EPS12V, fuse, ideal diode, TVS, bulk")
+		(title "Power input: EPS12V, ideal diode, TVS, bulk, two fused 20 A branches")
 		(date "2026-12-01")
 		(rev "B")
 		(company "TeinkBR")
@@ -2284,34 +2284,32 @@
 		(uuid "b2547377-f174-534c-98ad-ecd0dab53270")
 	)
 	(symbol
-		(lib_id "revb:Fuse")
-		(at 48.26 27.94 0)
+		(lib_id "revb:LM74700")
+		(at 67.31 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "26e6b8e8-00da-5797-a714-0eed815fc63d")
-		(property "Reference" "F1"
-			(at 50.522 26.94 0)
+		(property "Reference" "U3"
+			(at 66.04 17.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "30A ATM"
-			(at 50.522 29.44 0)
+		(property "Value" "LM74700QDBVRQ1"
+			(at 66.04 52.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
-			(at 48.26 27.94 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 67.31 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2320,7 +2318,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 27.94 0)
+			(at 67.31 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2329,7 +2327,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 48.26 27.94 0)
+			(at 67.31 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2337,8 +2335,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Keystone 3568 holder + Littelfuse 0297030 fuse"
-			(at 48.26 27.94 0)
+		(property "MPN" "TI LM74700QDBVRQ1"
+			(at 67.31 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2347,7 +2345,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 48.26 27.94 0)
+			(at 67.31 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2358,127 +2356,20 @@
 		(pin "1"
 			(uuid "6155f356-e063-56e5-a825-55ee9c66dd3a")
 		)
+		(pin "3"
+			(uuid "20e69866-6a9d-5608-9a4d-41d7dc2a2af0")
+		)
+		(pin "6"
+			(uuid "9171e84a-ec27-5d97-87c7-4ff6a53737ff")
+		)
+		(pin "5"
+			(uuid "0b37a5ff-f6dd-5df2-b51a-ebdb906150ec")
+		)
 		(pin "2"
 			(uuid "1cc52ffe-61c4-54d5-8817-69a4e3a06abf")
 		)
-		(instances
-			(project "pcie_active_backplane_x16"
-				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "VIN_RAW"
-		(at 48.26 24.13 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "20df4741-37ba-5b03-a3d1-e8fdf756dfb2")
-	)
-	(label "VIN_FUSED"
-		(at 48.26 31.75 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1b0106d2-97c3-55dd-8f9a-54620991edd9")
-	)
-	(symbol
-		(lib_id "revb:LM74700")
-		(at 86.36 39.37 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "edaf0698-b89b-5c9a-835c-a06ca92ed6b9")
-		(property "Reference" "U3"
-			(at 85.09 17.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LM74700QDBVRQ1"
-			(at 85.09 55.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 86.36 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 86.36 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "TI LM74700QDBVRQ1"
-			(at 86.36 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 86.36 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ba339a22-9d23-5cdf-972c-9c48ec7f17d0")
-		)
-		(pin "3"
-			(uuid "e585ef77-fa2f-5ae5-a849-e02d80ca1427")
-		)
-		(pin "6"
-			(uuid "48edfca8-65bf-5524-96a5-ae671390b030")
-		)
-		(pin "5"
-			(uuid "5c9cf2da-c70e-5061-8fe8-7de578ace090")
-		)
-		(pin "2"
-			(uuid "5086071a-6dce-573b-8167-457af92dd96b")
-		)
 		(pin "4"
-			(uuid "a16840f9-b287-54fd-bdec-d6deb28e087a")
+			(uuid "634ef170-cdbd-5e4e-9763-357c5a92f417")
 		)
 		(instances
 			(project "pcie_active_backplane_x16"
@@ -2490,7 +2381,7 @@
 		)
 	)
 	(label "LM_VCAP"
-		(at 73.66 41.91 180)
+		(at 54.61 39.37 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2498,10 +2389,10 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "e65389e2-8b0b-5bea-ac3c-3a96096762de")
+		(uuid "20df4741-37ba-5b03-a3d1-e8fdf756dfb2")
 	)
-	(label "VIN_FUSED"
-		(at 73.66 44.45 180)
+	(label "VIN_RAW"
+		(at 54.61 41.91 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2509,10 +2400,10 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "530319ea-4612-5e52-a565-92aa703a6fd7")
+		(uuid "1b0106d2-97c3-55dd-8f9a-54620991edd9")
 	)
-	(label "VIN_FUSED"
-		(at 78.74 29.21 90)
+	(label "VIN_RAW"
+		(at 59.69 26.67 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2520,10 +2411,10 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "3956c7a1-464e-58d3-bc11-e0783286836e")
+		(uuid "242c7de0-6260-5055-9e87-7d64b8bee25b")
 	)
 	(label "LM_GATE"
-		(at 86.36 29.21 90)
+		(at 67.31 26.67 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2531,19 +2422,19 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "7595b6f1-cd9c-5d10-965d-07f6506dbe68")
+		(uuid "dc70b1e0-8e3a-5a9b-b295-0ec8dd8fd5a1")
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 86.36 49.53 0)
+		(at 67.31 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "92550937-ac77-5782-9646-4f92a728f52f")
+		(uuid "3eda3498-af36-5a89-b460-d49275498b68")
 		(property "Reference" "#PWR"
-			(at 86.36 49.53 0)
+			(at 67.31 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2552,7 +2443,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 86.36 54.03 0)
+			(at 67.31 51.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2560,7 +2451,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 49.53 0)
+			(at 67.31 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2569,7 +2460,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 49.53 0)
+			(at 67.31 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2578,7 +2469,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 86.36 49.53 0)
+			(at 67.31 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2587,7 +2478,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e681fe05-d10d-53f0-9991-6dde362cba1f")
+			(uuid "896a5f90-54de-5e6d-9b63-1d4f6fbb0792")
 		)
 		(instances
 			(project "pcie_active_backplane_x16"
@@ -2598,29 +2489,28 @@
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
-		(shape output)
-		(at 93.98 29.21 90)
+	(label "VIN_12V"
+		(at 74.93 26.67 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "f55188be-7629-542b-b0fd-3a9a3d1f6bf3")
+		(uuid "883d4783-c619-5511-831b-88cd1db510f7")
 	)
 	(symbol
 		(lib_id "revb:C")
-		(at 102.87 27.94 0)
+		(at 85.09 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0c6ea726-1c50-5cb1-a5e7-1dd5876f1599")
+		(uuid "edaf0698-b89b-5c9a-835c-a06ca92ed6b9")
 		(property "Reference" "C1"
-			(at 106.402 26.94 0)
+			(at 88.622 26.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2629,7 +2519,7 @@
 			)
 		)
 		(property "Value" "220nF 25V X7R"
-			(at 106.402 29.44 0)
+			(at 88.622 29.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2638,7 +2528,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 102.87 27.94 0)
+			(at 85.09 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2647,7 +2537,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 27.94 0)
+			(at 85.09 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2656,7 +2546,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 102.87 27.94 0)
+			(at 85.09 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2665,7 +2555,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 102.87 27.94 0)
+			(at 85.09 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2674,7 +2564,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 102.87 27.94 0)
+			(at 85.09 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2682,8 +2572,8 @@
 				(hide yes)
 			)
 		)
-		(property "Note" "VCAP >= 10x Ciss of Q"
-			(at 102.87 27.94 0)
+		(property "Note" "VCAP to ANODE; >= 0.1 uF and >= 10x Ciss (6.8 nF) of Q1"
+			(at 85.09 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2692,10 +2582,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "fff050d3-c1ca-5f99-bd90-aaba1ad6c08c")
+			(uuid "ba339a22-9d23-5cdf-972c-9c48ec7f17d0")
 		)
 		(pin "2"
-			(uuid "c1333c38-6179-5b80-9b56-a1a9675d1745")
+			(uuid "5086071a-6dce-573b-8167-457af92dd96b")
 		)
 		(instances
 			(project "pcie_active_backplane_x16"
@@ -2707,7 +2597,7 @@
 		)
 	)
 	(label "LM_VCAP"
-		(at 102.87 24.13 90)
+		(at 85.09 24.13 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2715,10 +2605,10 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "70d5133d-a24f-5c8f-84d7-2836726ba9d5")
+		(uuid "e65389e2-8b0b-5bea-ac3c-3a96096762de")
 	)
-	(label "VIN_FUSED"
-		(at 102.87 31.75 270)
+	(label "VIN_RAW"
+		(at 85.09 31.75 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2726,19 +2616,19 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "23836500-e16f-56fd-a532-09bfdf5241e3")
+		(uuid "530319ea-4612-5e52-a565-92aa703a6fd7")
 	)
 	(symbol
 		(lib_id "revb:Q_NMOS_TDSON8")
-		(at 143.51 26.67 0)
+		(at 125.73 26.67 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "087f9c88-81f4-5575-8a8a-3a211b27dc5c")
+		(uuid "0c6ea726-1c50-5cb1-a5e7-1dd5876f1599")
 		(property "Reference" "Q1"
-			(at 143.51 17.75 0)
+			(at 125.73 17.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2746,7 +2636,7 @@
 			)
 		)
 		(property "Value" "BSC010N04LS"
-			(at 143.51 35.89 0)
+			(at 125.73 35.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2754,7 +2644,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TDSON-8-1"
-			(at 143.51 26.67 0)
+			(at 125.73 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2763,7 +2653,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 26.67 0)
+			(at 125.73 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2772,7 +2662,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 143.51 26.67 0)
+			(at 125.73 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2781,7 +2671,7 @@
 			)
 		)
 		(property "MPN" "Infineon BSC010N04LSATMA1"
-			(at 143.51 26.67 0)
+			(at 125.73 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2790,7 +2680,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 143.51 26.67 0)
+			(at 125.73 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2799,19 +2689,19 @@
 			)
 		)
 		(pin "4"
-			(uuid "5449ee10-d0e2-571b-881b-7f03d9ecf56a")
+			(uuid "183cac7f-dd65-5206-8d8d-6136a9253478")
 		)
 		(pin "5"
-			(uuid "31e9b0b2-caf2-56af-842e-188c09af7219")
+			(uuid "73e9df65-b510-5b71-b0a5-a0e76367b192")
 		)
 		(pin "1"
-			(uuid "d353ff57-7ccc-583a-a61b-826ef76e1ec5")
+			(uuid "fff050d3-c1ca-5f99-bd90-aaba1ad6c08c")
 		)
 		(pin "2"
-			(uuid "ffd1a882-1fb5-5a2b-b177-5e65d6ad0fa8")
+			(uuid "c1333c38-6179-5b80-9b56-a1a9675d1745")
 		)
 		(pin "3"
-			(uuid "1ab28011-9cf8-52d3-8f10-0a7e4d9eb3f8")
+			(uuid "3803c8b1-4311-5370-90ed-ec01f9973a05")
 		)
 		(instances
 			(project "pcie_active_backplane_x16"
@@ -2823,7 +2713,7 @@
 		)
 	)
 	(label "LM_GATE"
-		(at 133.35 21.59 180)
+		(at 115.57 21.59 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2831,22 +2721,10 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "f345ee88-2784-5576-a243-e87d93bc2cda")
+		(uuid "70d5133d-a24f-5c8f-84d7-2836726ba9d5")
 	)
-	(hierarchical_label "VIN_12V"
-		(shape output)
-		(at 153.67 21.59 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d83b2132-fae2-5816-b048-cd1623e41cf5")
-	)
-	(label "VIN_FUSED"
-		(at 153.67 26.67 0)
+	(label "VIN_12V"
+		(at 135.89 21.59 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2854,10 +2732,10 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "738c1e86-175a-59c9-af64-119c0ea863b4")
+		(uuid "23836500-e16f-56fd-a532-09bfdf5241e3")
 	)
-	(label "VIN_FUSED"
-		(at 153.67 29.21 0)
+	(label "VIN_RAW"
+		(at 135.89 26.67 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2865,10 +2743,10 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "e2f2618f-13d5-56ed-9aba-4749abbe10cb")
+		(uuid "1af765aa-dac2-5258-a372-094fb31d1721")
 	)
-	(label "VIN_FUSED"
-		(at 153.67 31.75 0)
+	(label "VIN_RAW"
+		(at 135.89 29.21 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2876,19 +2754,30 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "59ea2d2d-763b-5982-b3f2-77c1854fd63d")
+		(uuid "10ad6098-e51f-5082-9711-d5919238e665")
+	)
+	(label "VIN_RAW"
+		(at 135.89 31.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2ce7a6ac-cae4-5114-8a77-5296501030fd")
 	)
 	(symbol
 		(lib_id "revb:D_TVS_Uni")
-		(at 176.53 31.75 0)
+		(at 156.21 29.21 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7a829b7c-bf81-5eb9-a261-7e35db43ed32")
+		(uuid "087f9c88-81f4-5575-8a8a-3a211b27dc5c")
 		(property "Reference" "D1"
-			(at 185.65 30.75 0)
+			(at 165.33 28.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2897,7 +2786,7 @@
 			)
 		)
 		(property "Value" "SMDJ15A"
-			(at 185.65 33.25 0)
+			(at 165.33 30.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2906,7 +2795,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMC"
-			(at 176.53 31.75 0)
+			(at 156.21 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2915,7 +2804,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 31.75 0)
+			(at 156.21 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2924,7 +2813,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 176.53 31.75 0)
+			(at 156.21 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2933,7 +2822,7 @@
 			)
 		)
 		(property "MPN" "Littelfuse SMDJ15A"
-			(at 176.53 31.75 0)
+			(at 156.21 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2942,7 +2831,170 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 176.53 31.75 0)
+			(at 156.21 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d353ff57-7ccc-583a-a61b-826ef76e1ec5")
+		)
+		(pin "2"
+			(uuid "ffd1a882-1fb5-5a2b-b177-5e65d6ad0fa8")
+		)
+		(instances
+			(project "pcie_active_backplane_x16"
+				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VIN_12V"
+		(at 156.21 24.13 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f345ee88-2784-5576-a243-e87d93bc2cda")
+	)
+	(symbol
+		(lib_id "revb:GND")
+		(at 156.21 34.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dbf9e86c-bd12-5063-9881-4002c299205a")
+		(property "Reference" "#PWR"
+			(at 156.21 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 156.21 38.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 156.21 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e792fd2e-df9d-53a4-aed0-b43563e7f5e1")
+		)
+		(instances
+			(project "pcie_active_backplane_x16"
+				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
+					(reference "#PWR2006")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "revb:C_Polarized")
+		(at 180.34 27.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7a829b7c-bf81-5eb9-a261-7e35db43ed32")
+		(property "Reference" "C2"
+			(at 184.126 26.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220uF 25V polymer"
+			(at 184.126 29.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10.5"
+			(at 180.34 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 180.34 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 180.34 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 180.34 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2959,27 +3011,26 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "D1")
+					(reference "C2")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
-		(shape output)
-		(at 176.53 26.67 90)
+	(label "VIN_12V"
+		(at 180.34 24.13 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "ca0adbb1-645e-56e6-b264-1d6063b7b3cb")
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 176.53 36.83 0)
+		(at 180.34 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2987,7 +3038,7 @@
 		(dnp no)
 		(uuid "e77cdd49-d82f-54ba-abb7-48064fd66b76")
 		(property "Reference" "#PWR"
-			(at 176.53 36.83 0)
+			(at 180.34 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2996,7 +3047,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 176.53 41.33 0)
+			(at 180.34 36.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3004,7 +3055,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 36.83 0)
+			(at 180.34 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3013,7 +3064,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 36.83 0)
+			(at 180.34 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3022,7 +3073,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 176.53 36.83 0)
+			(at 180.34 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3036,7 +3087,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "#PWR2006")
+					(reference "#PWR2007")
 					(unit 1)
 				)
 			)
@@ -3044,15 +3095,15 @@
 	)
 	(symbol
 		(lib_id "revb:C_Polarized")
-		(at 200.66 30.48 0)
+		(at 209.55 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "66b6219a-5a85-56f9-b5bd-0ab2760204f8")
-		(property "Reference" "C2"
-			(at 204.446 29.48 0)
+		(property "Reference" "C3"
+			(at 213.336 26.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3061,7 +3112,7 @@
 			)
 		)
 		(property "Value" "220uF 25V polymer"
-			(at 204.446 31.98 0)
+			(at 213.336 29.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3070,7 +3121,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10.5"
-			(at 200.66 30.48 0)
+			(at 209.55 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3079,7 +3130,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 30.48 0)
+			(at 209.55 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3088,7 +3139,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 30.48 0)
+			(at 209.55 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3097,7 +3148,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 200.66 30.48 0)
+			(at 209.55 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3106,7 +3157,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 200.66 30.48 0)
+			(at 209.55 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3123,27 +3174,26 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "C2")
+					(reference "C3")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
-		(shape output)
-		(at 200.66 26.67 90)
+	(label "VIN_12V"
+		(at 209.55 24.13 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "b20c32cd-f1a1-539d-bf45-0f016b1eeefb")
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 200.66 34.29 0)
+		(at 209.55 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3151,7 +3201,7 @@
 		(dnp no)
 		(uuid "d488656a-130d-5098-b0d2-3612d7298ae5")
 		(property "Reference" "#PWR"
-			(at 200.66 34.29 0)
+			(at 209.55 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3160,7 +3210,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 38.79 0)
+			(at 209.55 36.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3168,7 +3218,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 34.29 0)
+			(at 209.55 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3177,7 +3227,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 34.29 0)
+			(at 209.55 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3186,7 +3236,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 34.29 0)
+			(at 209.55 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3200,23 +3250,23 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "#PWR2007")
+					(reference "#PWR2008")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "revb:C_Polarized")
-		(at 229.87 30.48 0)
+		(lib_id "revb:C")
+		(at 238.76 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "39218d82-46dc-5389-8734-27266707690b")
-		(property "Reference" "C3"
-			(at 233.656 29.48 0)
+		(property "Reference" "C4"
+			(at 242.292 26.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3224,8 +3274,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220uF 25V polymer"
-			(at 233.656 31.98 0)
+		(property "Value" "10uF 25V X7R"
+			(at 242.292 29.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3233,8 +3283,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10.5"
-			(at 229.87 30.48 0)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 238.76 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3243,7 +3293,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 30.48 0)
+			(at 238.76 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3252,7 +3302,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 229.87 30.48 0)
+			(at 238.76 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3261,7 +3311,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 229.87 30.48 0)
+			(at 238.76 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3270,7 +3320,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 229.87 30.48 0)
+			(at 238.76 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3287,27 +3337,26 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "C3")
+					(reference "C4")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
-		(shape output)
-		(at 229.87 26.67 90)
+	(label "VIN_12V"
+		(at 238.76 24.13 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "0c3a5d22-6c5b-5dba-8530-8d5e976cb4bd")
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 229.87 34.29 0)
+		(at 238.76 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3315,7 +3364,7 @@
 		(dnp no)
 		(uuid "2cdc5afe-e032-51f5-9b12-d16bd0e556de")
 		(property "Reference" "#PWR"
-			(at 229.87 34.29 0)
+			(at 238.76 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3324,7 +3373,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 229.87 38.79 0)
+			(at 238.76 36.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3332,7 +3381,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.87 34.29 0)
+			(at 238.76 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3341,7 +3390,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 34.29 0)
+			(at 238.76 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3350,7 +3399,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 229.87 34.29 0)
+			(at 238.76 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3364,7 +3413,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "#PWR2008")
+					(reference "#PWR2009")
 					(unit 1)
 				)
 			)
@@ -3372,15 +3421,15 @@
 	)
 	(symbol
 		(lib_id "revb:C")
-		(at 259.08 30.48 0)
+		(at 261.62 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "9d89d5da-d102-5b08-b8ce-2ec50b0ac2c4")
-		(property "Reference" "C4"
-			(at 262.612 29.48 0)
+		(property "Reference" "C5"
+			(at 265.152 26.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3389,7 +3438,7 @@
 			)
 		)
 		(property "Value" "10uF 25V X7R"
-			(at 262.612 31.98 0)
+			(at 265.152 29.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3398,7 +3447,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 259.08 30.48 0)
+			(at 261.62 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3407,7 +3456,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 30.48 0)
+			(at 261.62 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3416,7 +3465,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 259.08 30.48 0)
+			(at 261.62 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3425,7 +3474,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 259.08 30.48 0)
+			(at 261.62 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3434,7 +3483,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 259.08 30.48 0)
+			(at 261.62 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3451,27 +3500,26 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "C4")
+					(reference "C5")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
-		(shape output)
-		(at 259.08 26.67 90)
+	(label "VIN_12V"
+		(at 261.62 24.13 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "c369d135-7f4c-54ea-bbf6-a4d33565ff52")
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 259.08 34.29 0)
+		(at 261.62 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3479,7 +3527,7 @@
 		(dnp no)
 		(uuid "f833b74f-631e-55e4-811b-1f7fb1315936")
 		(property "Reference" "#PWR"
-			(at 259.08 34.29 0)
+			(at 261.62 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3488,7 +3536,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 259.08 38.79 0)
+			(at 261.62 36.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3496,7 +3544,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 259.08 34.29 0)
+			(at 261.62 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3505,7 +3553,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 34.29 0)
+			(at 261.62 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3514,7 +3562,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 259.08 34.29 0)
+			(at 261.62 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3528,7 +3576,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "#PWR2009")
+					(reference "#PWR2010")
 					(unit 1)
 				)
 			)
@@ -3536,15 +3584,15 @@
 	)
 	(symbol
 		(lib_id "revb:C")
-		(at 281.94 30.48 0)
+		(at 284.48 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "bdf5bf82-01ec-5066-9055-43b172c9a11a")
-		(property "Reference" "C5"
-			(at 285.472 29.48 0)
+		(property "Reference" "C6"
+			(at 288.012 26.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3553,7 +3601,7 @@
 			)
 		)
 		(property "Value" "10uF 25V X7R"
-			(at 285.472 31.98 0)
+			(at 288.012 29.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3562,7 +3610,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 281.94 30.48 0)
+			(at 284.48 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3571,7 +3619,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 281.94 30.48 0)
+			(at 284.48 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3580,7 +3628,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 281.94 30.48 0)
+			(at 284.48 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3589,7 +3637,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 281.94 30.48 0)
+			(at 284.48 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3598,7 +3646,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 281.94 30.48 0)
+			(at 284.48 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3615,27 +3663,26 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "C5")
+					(reference "C6")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
-		(shape output)
-		(at 281.94 26.67 90)
+	(label "VIN_12V"
+		(at 284.48 24.13 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "0dd89e7c-4f54-5161-a237-9831ed244839")
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 281.94 34.29 0)
+		(at 284.48 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3643,7 +3690,7 @@
 		(dnp no)
 		(uuid "f4519f23-2ad6-52d0-a44b-e0725da303bd")
 		(property "Reference" "#PWR"
-			(at 281.94 34.29 0)
+			(at 284.48 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3652,7 +3699,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 281.94 38.79 0)
+			(at 284.48 36.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3660,7 +3707,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 281.94 34.29 0)
+			(at 284.48 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3669,7 +3716,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 281.94 34.29 0)
+			(at 284.48 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3678,7 +3725,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 281.94 34.29 0)
+			(at 284.48 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3692,7 +3739,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "#PWR2010")
+					(reference "#PWR2011")
 					(unit 1)
 				)
 			)
@@ -3700,15 +3747,15 @@
 	)
 	(symbol
 		(lib_id "revb:C")
-		(at 304.8 30.48 0)
+		(at 308.61 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "21aa4944-f887-52bb-8062-58c3cd077e80")
-		(property "Reference" "C6"
-			(at 308.332 29.48 0)
+		(property "Reference" "C7"
+			(at 312.142 26.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3717,7 +3764,7 @@
 			)
 		)
 		(property "Value" "10uF 25V X7R"
-			(at 308.332 31.98 0)
+			(at 312.142 29.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3726,7 +3773,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 304.8 30.48 0)
+			(at 308.61 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3735,7 +3782,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 30.48 0)
+			(at 308.61 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3744,7 +3791,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 304.8 30.48 0)
+			(at 308.61 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3753,7 +3800,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 304.8 30.48 0)
+			(at 308.61 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3762,7 +3809,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 304.8 30.48 0)
+			(at 308.61 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3779,27 +3826,26 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "C6")
+					(reference "C7")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
-		(shape output)
-		(at 304.8 26.67 90)
+	(label "VIN_12V"
+		(at 308.61 24.13 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "76154be8-b9b4-5141-876c-9ae3109d6091")
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 304.8 34.29 0)
+		(at 308.61 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3807,7 +3853,7 @@
 		(dnp no)
 		(uuid "869c4e45-123c-521b-b2d4-002d75a538b9")
 		(property "Reference" "#PWR"
-			(at 304.8 34.29 0)
+			(at 308.61 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3816,7 +3862,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 304.8 38.79 0)
+			(at 308.61 36.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3824,7 +3870,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 304.8 34.29 0)
+			(at 308.61 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3833,7 +3879,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 34.29 0)
+			(at 308.61 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3842,7 +3888,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 304.8 34.29 0)
+			(at 308.61 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3856,7 +3902,7 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "#PWR2011")
+					(reference "#PWR2012")
 					(unit 1)
 				)
 			)
@@ -3864,15 +3910,15 @@
 	)
 	(symbol
 		(lib_id "revb:C")
-		(at 328.93 30.48 0)
+		(at 331.47 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "01707a54-32e8-574a-9f90-022166359363")
-		(property "Reference" "C7"
-			(at 332.462 29.48 0)
+		(property "Reference" "C8"
+			(at 335.002 26.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3880,8 +3926,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF 25V X7R"
-			(at 332.462 31.98 0)
+		(property "Value" "100nF 50V"
+			(at 335.002 29.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3889,8 +3935,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 328.93 30.48 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 331.47 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3899,7 +3945,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 328.93 30.48 0)
+			(at 331.47 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3908,7 +3954,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 328.93 30.48 0)
+			(at 331.47 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3917,7 +3963,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 328.93 30.48 0)
+			(at 331.47 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3926,7 +3972,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 328.93 30.48 0)
+			(at 331.47 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3943,27 +3989,26 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "C7")
+					(reference "C8")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
-		(shape output)
-		(at 328.93 26.67 90)
+	(label "VIN_12V"
+		(at 331.47 24.13 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "8572f730-50f7-531f-a950-c25ea3794dc2")
 	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 328.93 34.29 0)
+		(at 331.47 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3971,7 +4016,7 @@
 		(dnp no)
 		(uuid "e9fb57eb-288a-5342-a60a-8992dd532d6c")
 		(property "Reference" "#PWR"
-			(at 328.93 34.29 0)
+			(at 331.47 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3980,7 +4025,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 328.93 38.79 0)
+			(at 331.47 36.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3988,7 +4033,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 328.93 34.29 0)
+			(at 331.47 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3997,7 +4042,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 328.93 34.29 0)
+			(at 331.47 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4006,7 +4051,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 328.93 34.29 0)
+			(at 331.47 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4020,23 +4065,23 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "#PWR2012")
+					(reference "#PWR2013")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "revb:C")
-		(at 351.79 30.48 0)
+		(lib_id "revb:Fuse")
+		(at 350.52 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "eb20c5d0-0d12-564d-90cb-0558cac86310")
-		(property "Reference" "C8"
-			(at 355.322 29.48 0)
+		(property "Reference" "F1"
+			(at 352.782 26.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4044,8 +4089,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 50V"
-			(at 355.322 31.98 0)
+		(property "Value" "20A ATM"
+			(at 352.782 29.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4053,8 +4098,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 351.79 30.48 0)
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+			(at 350.52 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4063,7 +4108,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 351.79 30.48 0)
+			(at 350.52 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4072,7 +4117,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 351.79 30.48 0)
+			(at 350.52 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4080,8 +4125,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
-			(at 351.79 30.48 0)
+		(property "MPN" "Keystone 3568 holder + Littelfuse 0297020 fuse"
+			(at 350.52 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4090,7 +4135,16 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 351.79 30.48 0)
+			(at 350.52 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Note" "Branch: J2/J3 slot eFuses"
+			(at 350.52 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4107,100 +4161,46 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "C8")
+					(reference "F1")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
-		(shape output)
-		(at 351.79 26.67 90)
+	(label "VIN_12V"
+		(at 350.52 24.13 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "d1789ed4-22bc-5f5a-9fb2-7deef9ce544d")
 	)
-	(symbol
-		(lib_id "revb:GND")
-		(at 351.79 34.29 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "916b31d0-30aa-57ee-9c7e-12811ff2eef0")
-		(property "Reference" "#PWR"
-			(at 351.79 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+	(hierarchical_label "VIN_SLOT"
+		(shape output)
+		(at 350.52 31.75 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "GND"
-			(at 351.79 38.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 351.79 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 351.79 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 351.79 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9f0302e9-cb92-591a-be7c-7c722a669151")
-		)
-		(instances
-			(project "pcie_active_backplane_x16"
-				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "#PWR2013")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "710bebae-edf6-51b1-8445-17996fd5edd4")
 	)
 	(symbol
-		(lib_id "revb:R")
-		(at 370.84 30.48 0)
+		(lib_id "revb:Fuse")
+		(at 367.03 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "bbf3b04e-4455-5fce-af16-22478c4a60ea")
-		(property "Reference" "R1"
-			(at 373.356 29.48 0)
+		(property "Reference" "F2"
+			(at 369.292 26.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4208,8 +4208,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k"
-			(at 373.356 31.98 0)
+		(property "Value" "20A ATM"
+			(at 369.292 29.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4217,8 +4217,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 370.84 30.48 0)
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+			(at 367.03 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4227,7 +4227,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 370.84 30.48 0)
+			(at 367.03 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4236,7 +4236,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 370.84 30.48 0)
+			(at 367.03 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4244,8 +4244,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
-			(at 370.84 30.48 0)
+		(property "MPN" "Keystone 3568 holder + Littelfuse 0297020 fuse"
+			(at 367.03 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4254,7 +4254,16 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 370.84 30.48 0)
+			(at 367.03 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Note" "Branch: aux PEG eFuses, FMC1/2 power, 3V3_AON"
+			(at 367.03 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4271,62 +4280,64 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "R1")
+					(reference "F2")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
-		(shape output)
-		(at 370.84 26.67 90)
+	(label "VIN_12V"
+		(at 367.03 24.13 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
 		(uuid "01970483-1923-52f4-9be1-308011201bd1")
 	)
-	(label "LED_VIN_A"
-		(at 370.84 34.29 270)
+	(hierarchical_label "VIN_AUX"
+		(shape output)
+		(at 367.03 31.75 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
 		(uuid "c308e746-048a-5040-aed2-962246bed792")
 	)
 	(symbol
-		(lib_id "revb:LED")
-		(at 24.13 66.04 0)
+		(lib_id "revb:C")
+		(at 383.54 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "4482be9c-a968-5b3e-9126-af95ceab4d35")
-		(property "Reference" "D2"
-			(at 23.749 63.24 0)
+		(property "Reference" "C9"
+			(at 387.072 30.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "LED_GRN"
-			(at 23.749 69.926 0)
+		(property "Value" "10uF 25V X7R"
+			(at 387.072 33.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 24.13 66.04 0)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 383.54 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4335,7 +4346,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 66.04 0)
+			(at 383.54 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4344,7 +4355,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 24.13 66.04 0)
+			(at 383.54 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4353,7 +4364,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 24.13 66.04 0)
+			(at 383.54 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4362,7 +4373,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 24.13 66.04 0)
+			(at 383.54 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4379,23 +4390,35 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "D2")
+					(reference "C9")
 					(unit 1)
 				)
 			)
 		)
 	)
+	(hierarchical_label "VIN_SLOT"
+		(shape output)
+		(at 383.54 27.94 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1596cbec-7b23-57e8-91d1-71f971fb607c")
+	)
 	(symbol
 		(lib_id "revb:GND")
-		(at 20.32 66.04 270)
+		(at 383.54 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f158dca6-457a-5241-9264-0919d6d8fd19")
+		(uuid "19912fa2-9f9f-5980-ba98-c20a8b938599")
 		(property "Reference" "#PWR"
-			(at 20.32 66.04 0)
+			(at 383.54 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4404,16 +4427,15 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 17.32 66.04 0)
+			(at 383.54 40.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
-			(at 20.32 66.04 0)
+			(at 383.54 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4422,7 +4444,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 20.32 66.04 0)
+			(at 383.54 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4431,7 +4453,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 20.32 66.04 0)
+			(at 383.54 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4440,7 +4462,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0a1eeb16-b97f-59fb-af49-6312b95ee626")
+			(uuid "b29b75e6-b0b5-5730-842f-ea072d4ed4ff")
 		)
 		(instances
 			(project "pcie_active_backplane_x16"
@@ -4451,28 +4473,17 @@
 			)
 		)
 	)
-	(label "LED_VIN_A"
-		(at 27.94 66.04 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c17671c8-40c9-595d-9fdf-531f36a776e2")
-	)
 	(symbol
-		(lib_id "revb:TestPoint")
-		(at 44.45 64.77 0)
+		(lib_id "revb:C")
+		(at 17.78 73.66 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "52ea39c4-8287-5fe6-98da-3e4f86fa7bf4")
-		(property "Reference" "TP1"
-			(at 45.95 62.119 0)
+		(property "Reference" "C10"
+			(at 21.312 72.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4480,8 +4491,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "VIN_12V"
-			(at 45.95 64.619 0)
+		(property "Value" "10uF 25V X7R"
+			(at 21.312 75.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4489,8 +4500,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 44.45 64.77 0)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 17.78 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4499,7 +4510,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 64.77 0)
+			(at 17.78 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4508,7 +4519,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 44.45 64.77 0)
+			(at 17.78 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4517,7 +4528,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 44.45 64.77 0)
+			(at 17.78 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4526,7 +4537,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 44.45 64.77 0)
+			(at 17.78 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4537,122 +4548,41 @@
 		(pin "1"
 			(uuid "e8e1ca06-12f6-5b69-a29a-879567014d97")
 		)
+		(pin "2"
+			(uuid "2aacdb62-d5bc-5db6-8b9a-8794c42cd9ea")
+		)
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "TP1")
+					(reference "C10")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
+	(hierarchical_label "VIN_AUX"
 		(shape output)
-		(at 44.45 64.77 270)
+		(at 17.78 69.85 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "6784dc10-bf4a-5739-9bbe-73a381953cf3")
 	)
 	(symbol
-		(lib_id "revb:TestPoint")
-		(at 60.96 64.77 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "110bedca-4e65-5374-b844-10ed751e0d0c")
-		(property "Reference" "TP2"
-			(at 62.46 62.119 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 62.46 64.619 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 60.96 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 60.96 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
-			(at 60.96 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 60.96 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7bbf3ace-ea18-53a9-855c-5975a36c0388")
-		)
-		(instances
-			(project "pcie_active_backplane_x16"
-				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "revb:GND")
-		(at 60.96 64.77 0)
+		(at 17.78 77.47 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e76c07dc-de97-599d-952e-a6d8cce8f77a")
+		(uuid "c1c0158c-1de3-586f-81d4-0fcc89643abd")
 		(property "Reference" "#PWR"
-			(at 60.96 64.77 0)
+			(at 17.78 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4661,7 +4591,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 60.96 69.27 0)
+			(at 17.78 81.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4669,7 +4599,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 64.77 0)
+			(at 17.78 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4678,7 +4608,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 64.77 0)
+			(at 17.78 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4687,7 +4617,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 60.96 64.77 0)
+			(at 17.78 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4696,7 +4626,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3c02ea36-63df-521a-b7c9-62d0ebd331b7")
+			(uuid "06a24a08-2f0c-51bd-abfb-457f3f033f70")
 		)
 		(instances
 			(project "pcie_active_backplane_x16"
@@ -4708,16 +4638,16 @@
 		)
 	)
 	(symbol
-		(lib_id "revb:PWR_FLAG")
-		(at 74.93 63.5 0)
+		(lib_id "revb:R")
+		(at 40.64 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "68fbcf9c-e0e7-5b1e-b69c-921d3d98913f")
-		(property "Reference" "#FLG1"
-			(at 77.446 61.23 0)
+		(uuid "110bedca-4e65-5374-b844-10ed751e0d0c")
+		(property "Reference" "R1"
+			(at 43.156 70.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4725,8 +4655,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 77.446 63.73 0)
+		(property "Value" "4.7k"
+			(at 43.156 72.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4734,8 +4664,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 74.93 63.5 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 40.64 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4744,7 +4674,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 63.5 0)
+			(at 40.64 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4753,7 +4683,132 @@
 			)
 		)
 		(property "Description" ""
-			(at 74.93 63.5 0)
+			(at 40.64 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 40.64 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 40.64 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7bbf3ace-ea18-53a9-855c-5975a36c0388")
+		)
+		(pin "2"
+			(uuid "2fedd286-c0f8-588b-ba01-c37097a37977")
+		)
+		(instances
+			(project "pcie_active_backplane_x16"
+				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VIN_12V"
+		(at 40.64 67.31 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d655a680-be73-5365-ab9b-5ccd76a87bea")
+	)
+	(label "LED_VIN_A"
+		(at 40.64 74.93 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a1143c8c-1617-5c69-b8c1-adc42c5a7ed8")
+	)
+	(symbol
+		(lib_id "revb:LED")
+		(at 62.23 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "68fbcf9c-e0e7-5b1e-b69c-921d3d98913f")
+		(property "Reference" "D2"
+			(at 61.849 60.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED_GRN"
+			(at 61.849 67.386 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 62.23 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 62.23 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 62.23 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4764,55 +4819,47 @@
 		(pin "1"
 			(uuid "c235b81f-7d84-53e7-a504-5cfbe489fdd8")
 		)
+		(pin "2"
+			(uuid "e23ca2cf-28b4-5c2e-8128-8488b38911c3")
+		)
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "#FLG1")
+					(reference "D2")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(label "VIN_FUSED"
-		(at 74.93 63.5 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "39c94e56-a922-598c-8c0f-3f356a5f0c61")
-	)
 	(symbol
-		(lib_id "revb:PWR_FLAG")
-		(at 92.71 63.5 0)
+		(lib_id "revb:GND")
+		(at 58.42 63.5 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "003abfb4-6d5b-55c9-b440-da933fe8a9bf")
-		(property "Reference" "#FLG2"
-			(at 95.226 61.23 0)
+		(uuid "3eb5c780-b80f-513b-9c5f-e96e6d3159c6")
+		(property "Reference" "#PWR"
+			(at 58.42 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 95.226 63.73 0)
+		(property "Value" "GND"
+			(at 55.42 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 63.5 0)
+			(at 58.42 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4821,7 +4868,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 63.5 0)
+			(at 58.42 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4830,7 +4877,102 @@
 			)
 		)
 		(property "Description" ""
-			(at 92.71 63.5 0)
+			(at 58.42 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "97d18dcf-acf4-5214-bc25-794441dcf42b")
+		)
+		(instances
+			(project "pcie_active_backplane_x16"
+				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
+					(reference "#PWR2016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "LED_VIN_A"
+		(at 66.04 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89727b0e-e835-56a4-b296-7ebfac0737d8")
+	)
+	(symbol
+		(lib_id "revb:TestPoint")
+		(at 83.82 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "003abfb4-6d5b-55c9-b440-da933fe8a9bf")
+		(property "Reference" "TP1"
+			(at 85.32 59.579 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VIN_12V"
+			(at 85.32 62.079 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 83.82 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 83.82 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 83.82 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4844,35 +4986,34 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "#FLG2")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(hierarchical_label "VIN_12V"
-		(shape output)
-		(at 92.71 63.5 270)
+	(label "VIN_12V"
+		(at 83.82 62.23 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify right bottom)
 		)
 		(uuid "ba2bc4bb-3e2f-5f89-838e-76cece7aee5d")
 	)
 	(symbol
-		(lib_id "revb:PWR_FLAG")
-		(at 109.22 63.5 0)
+		(lib_id "revb:TestPoint")
+		(at 99.06 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "4358fc06-7f4d-53f7-b6f3-de04cb05b2fa")
-		(property "Reference" "#FLG3"
-			(at 111.736 61.23 0)
+		(property "Reference" "TP2"
+			(at 100.56 59.579 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4880,8 +5021,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 111.736 63.73 0)
+		(property "Value" "VIN_SLOT"
+			(at 100.56 62.079 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4889,8 +5030,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 109.22 63.5 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 99.06 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4899,7 +5040,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 63.5 0)
+			(at 99.06 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4908,7 +5049,25 @@
 			)
 		)
 		(property "Description" ""
-			(at 109.22 63.5 0)
+			(at 99.06 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 99.06 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 99.06 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4922,40 +5081,53 @@
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "#FLG3")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
 		)
 	)
+	(hierarchical_label "VIN_SLOT"
+		(shape output)
+		(at 99.06 62.23 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4ebecdff-5979-539e-8b07-7caa6f30381e")
+	)
 	(symbol
-		(lib_id "revb:GND")
-		(at 109.22 63.5 0)
+		(lib_id "revb:TestPoint")
+		(at 115.57 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "58c3905e-3d79-5da4-82f2-1056e01111e7")
-		(property "Reference" "#PWR"
-			(at 109.22 63.5 0)
+		(uuid "06aab15a-8f1c-59fc-bce9-6e386c9e913b")
+		(property "Reference" "TP3"
+			(at 117.07 59.579 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 109.22 68 0)
+		(property "Value" "VIN_AUX"
+			(at 117.07 62.079 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 109.22 63.5 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 115.57 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4964,7 +5136,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 63.5 0)
+			(at 115.57 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4973,7 +5145,25 @@
 			)
 		)
 		(property "Description" ""
-			(at 109.22 63.5 0)
+			(at 115.57 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 115.57 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 115.57 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4982,12 +5172,614 @@
 			)
 		)
 		(pin "1"
-			(uuid "7ce3a73d-35fa-53ab-979c-fa536b5dc7e9")
+			(uuid "b4553b24-faec-5197-bd1e-ad47bd8b5888")
 		)
 		(instances
 			(project "pcie_active_backplane_x16"
 				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
-					(reference "#PWR2016")
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(hierarchical_label "VIN_AUX"
+		(shape output)
+		(at 115.57 62.23 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ef8fb285-0e24-5c2a-b148-4baae0245372")
+	)
+	(symbol
+		(lib_id "revb:TestPoint")
+		(at 130.81 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dceb128d-a9af-50bc-ba0c-d61d3125d9ed")
+		(property "Reference" "TP4"
+			(at 132.31 59.579 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 132.31 62.079 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 130.81 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130.81 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 130.81 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 130.81 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5f1ff1b3-f4b6-5a43-87e4-f4da7eec5cdb")
+		)
+		(instances
+			(project "pcie_active_backplane_x16"
+				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "revb:GND")
+		(at 130.81 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3f4360db-9f6e-5bad-bc6b-4f36700b7aaa")
+		(property "Reference" "#PWR"
+			(at 130.81 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 130.81 66.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130.81 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0accef05-9caf-5849-9086-60ee013c4866")
+		)
+		(instances
+			(project "pcie_active_backplane_x16"
+				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
+					(reference "#PWR2017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "revb:PWR_FLAG")
+		(at 144.78 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "c008ec89-fc15-5dce-bf0a-34c652fb1665")
+		(property "Reference" "#FLG1"
+			(at 147.296 59.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 147.296 62.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 144.78 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "70c94c4c-c80a-5d46-bc46-ec4b8115b438")
+		)
+		(instances
+			(project "pcie_active_backplane_x16"
+				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
+					(reference "#FLG1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VIN_RAW"
+		(at 144.78 62.23 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cdd4da56-d85e-543a-9b77-6ea1000f5bef")
+	)
+	(symbol
+		(lib_id "revb:PWR_FLAG")
+		(at 162.56 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "9f001391-6fe6-5038-94b1-bca2ba3dc0d2")
+		(property "Reference" "#FLG2"
+			(at 165.076 59.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 165.076 62.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "06e41ded-5ad7-50b6-a28d-ffe0c1ae4da8")
+		)
+		(instances
+			(project "pcie_active_backplane_x16"
+				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
+					(reference "#FLG2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VIN_12V"
+		(at 162.56 62.23 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a3053369-89d0-53ee-bd4b-b867627a8a71")
+	)
+	(symbol
+		(lib_id "revb:PWR_FLAG")
+		(at 180.34 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "0447dabf-bc1a-56d4-b17a-b99dd479aeb7")
+		(property "Reference" "#FLG3"
+			(at 182.856 59.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 182.856 62.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 180.34 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 180.34 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1bb8129f-c189-5529-b75a-0234f1d90c8f")
+		)
+		(instances
+			(project "pcie_active_backplane_x16"
+				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
+					(reference "#FLG3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(hierarchical_label "VIN_SLOT"
+		(shape output)
+		(at 180.34 62.23 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9b73e4f7-2077-5c5b-a910-bb41456c8961")
+	)
+	(symbol
+		(lib_id "revb:PWR_FLAG")
+		(at 198.12 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "57a73467-10d7-532e-9e4a-e91becd4e47a")
+		(property "Reference" "#FLG4"
+			(at 200.636 59.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 200.636 62.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "75b6d4c0-5ff5-5d9f-8f84-440715ff259a")
+		)
+		(instances
+			(project "pcie_active_backplane_x16"
+				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
+					(reference "#FLG4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(hierarchical_label "VIN_AUX"
+		(shape output)
+		(at 198.12 62.23 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5907485d-dcb2-54db-921c-9970d5a162d0")
+	)
+	(symbol
+		(lib_id "revb:PWR_FLAG")
+		(at 214.63 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "70e1570e-e573-520f-85fe-0f2b5d53d4b2")
+		(property "Reference" "#FLG5"
+			(at 217.146 59.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 217.146 62.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 214.63 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f6542ad2-05cc-54b7-ae1f-36168955ed62")
+		)
+		(instances
+			(project "pcie_active_backplane_x16"
+				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
+					(reference "#FLG5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "revb:GND")
+		(at 214.63 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "08c5dd9f-c0ca-559f-896a-1e7f8df90965")
+		(property "Reference" "#PWR"
+			(at 214.63 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 214.63 66.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 214.63 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "42936eed-b846-5e8c-990b-8450cf31a41c")
+		)
+		(instances
+			(project "pcie_active_backplane_x16"
+				(path "/854e0650-bf7d-5e4d-8cdb-726dc6f3ebe4/1c4b9b6b-7330-5616-98e3-07326ba1a4e8"
+					(reference "#PWR2018")
 					(unit 1)
 				)
 			)

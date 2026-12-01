@@ -222,35 +222,42 @@ def power_input():
         Comp(C2x04TB, 'EPS12V 2x4', {**{str(i): 'GND' for i in range(1, 5)}, **{str(i): 'VIN_RAW' for i in range(5, 9)}},
              FP['EPS'], ref='J', fixed={'power_input': 'J1'}, mpn='Molex 0039281083 (Mini-Fit Jr 5566-08A)',
              note='EPS12V input from ATX PSU: pins 1-4 GND, 5-8 +12 V'),
-        Comp(FUSE, '30A ATM', {'1': 'VIN_RAW', '2': 'VIN_FUSED'}, FP['FUSE'], fixed={'power_input': 'F1'},
-             mpn='Keystone 3568 holder + Littelfuse 0297030 fuse'),
-        Comp(LM74700, 'LM74700QDBVRQ1', {'1': 'LM_VCAP', '2': 'GND', '3': 'VIN_FUSED', '4': 'VIN_12V',
-                                          '5': 'LM_GATE', '6': 'VIN_FUSED'}, FP['SOT236'], mpn='TI LM74700QDBVRQ1'),
-        c('LM_VCAP', 'VIN_FUSED', '220nF 25V X7R', note='VCAP >= 10x Ciss of Q'),
-        Comp(QPWR, 'BSC010N04LS', {'1': 'VIN_FUSED', '2': 'VIN_FUSED', '3': 'VIN_FUSED', '4': 'LM_GATE',
-                                   '5': 'VIN_12V'}, ref='Q', mpn='Infineon BSC010N04LSATMA1'),
+        # Reverse protection first, then two fused branches (user decision 2026-12-01: one 30 A mini blade at
+        # 82 % of rating had too little margin, and PCB ATO holders are UL-rated <= 30 A).
+        Comp(LM74700, 'LM74700QDBVRQ1', {'1': 'LM_VCAP', '2': 'GND', '3': 'VIN_RAW', '4': 'VIN_12V',
+                                          '5': 'LM_GATE', '6': 'VIN_RAW'}, FP['SOT236'], mpn='TI LM74700QDBVRQ1'),
+        c('LM_VCAP', 'VIN_RAW', '220nF 25V X7R', note='VCAP to ANODE; >= 0.1 uF and >= 10x Ciss (6.8 nF) of Q1'),
+        Comp(QPWR, 'BSC010N04LS', {'1': 'VIN_RAW', '2': 'VIN_RAW', '3': 'VIN_RAW', '4': 'LM_GATE',
+                                   '5': 'VIN_12V'}, ref='Q', fixed={'power_input': 'Q1'}, mpn='Infineon BSC010N04LSATMA1'),
         Comp(TVS, 'SMDJ15A', {'1': 'VIN_12V', '2': 'GND'}, FP['SMC'], mpn='Littelfuse SMDJ15A'),
         Comp(CP, '220uF 25V polymer', {'1': 'VIN_12V', '2': 'GND'}, FP['CP']),
         Comp(CP, '220uF 25V polymer', {'1': 'VIN_12V', '2': 'GND'}, FP['CP']),
         *[c('VIN_12V', 'GND', '10uF 25V X7R', FP['C1210']) for _ in range(4)],
         c('VIN_12V', 'GND', '100nF 50V'),
+        # F1: both slot eFuses (2 x 6.53 A = 13.1 A, 65 %); F2: both aux PEG eFuses, FMC sites, 3V3_AON (11.6 A, 58 %)
+        Comp(FUSE, '20A ATM', {'1': 'VIN_12V', '2': 'VIN_SLOT'}, FP['FUSE'], fixed={'power_input': 'F1'},
+             mpn='Keystone 3568 holder + Littelfuse 0297020 fuse', note='Branch: J2/J3 slot eFuses'),
+        Comp(FUSE, '20A ATM', {'1': 'VIN_12V', '2': 'VIN_AUX'}, FP['FUSE'], fixed={'power_input': 'F2'},
+             mpn='Keystone 3568 holder + Littelfuse 0297020 fuse', note='Branch: aux PEG eFuses, FMC1/2 power, 3V3_AON'),
+        c('VIN_SLOT', 'GND', '10uF 25V X7R', FP['C1210']), c('VIN_AUX', 'GND', '10uF 25V X7R', FP['C1210']),
         r('VIN_12V', 'LED_VIN_A', '4.7k'), led('LED_VIN_A', 'GND'),
-        tp('VIN_12V'), tp('GND', 'GND'),
-        flag('VIN_FUSED'), flag('VIN_12V'), flag('GND'),
+        tp('VIN_12V'), tp('VIN_SLOT'), tp('VIN_AUX'), tp('GND', 'GND'),
+        flag('VIN_RAW'), flag('VIN_12V'), flag('VIN_SLOT'), flag('VIN_AUX'), flag('GND'),
     ]
-    return Sheet('power_input', 'Power input: EPS12V, fuse, ideal diode, TVS, bulk', {'VIN_12V': 'output'}, comps)
+    return Sheet('power_input', 'Power input: EPS12V, ideal diode, TVS, bulk, two fused 20 A branches',
+                 {'VIN_SLOT': 'output', 'VIN_AUX': 'output'}, comps)
 
 
 def slot_power():
     """Used twice (RC = J2, EP = J3)."""
     comps = [
         # UVLO divider: 10.5 V rising -> R_top/R_bot = 10.5/1.2 - 1 = 7.75; 76.8k/10k -> 10.42 V
-        r('VIN_12V', 'EN', '76.8k 1%'), r('EN', 'GND', '10k 1%'),
-        *efuse('VIN_12V', 'SLOT_12V', 'EN', 'PG', 'IMON_SLOT', '191', 'EFS',
+        r('VIN_SLOT', 'EN', '76.8k 1%'), r('EN', 'GND', '10k 1%'),
+        *efuse('VIN_SLOT', 'SLOT_12V', 'EN', 'PG', 'IMON_SLOT', '191', 'EFS',
                fixed={'slot_power_RC': 'U1', 'slot_power_EP': 'U2'}),   # 7.75 A typ
         *[c('SLOT_12V', 'GND', '22uF 25V X7R', FP['C1210']) for _ in range(2)], c('SLOT_12V', 'GND', '100nF 50V'),
         # aux PEG output, switched by the same EN (POWER switch)
-        *efuse('VIN_12V', 'AUX_12V', 'EN', None, 'IMON_AUX', '205', 'EFA'),    # 7.23 A
+        *efuse('VIN_AUX', 'AUX_12V', 'EN', None, 'IMON_AUX', '205', 'EFA'),    # 7.23 A
         c('AUX_12V', 'GND', '22uF 25V X7R', FP['C1210']), c('AUX_12V', 'GND', '100nF 50V'),
         Comp(C2x03, 'PCIe 6-pin aux out', {'1': 'AUX_12V', '2': 'AUX_12V', '3': 'AUX_12V', '4': 'GND', '5': 'GND',
                                            '6': 'GND'}, FP['PEG6'], ref='J', mpn='Molex 0455580003 (PCIe 6-pin header)'),
@@ -263,13 +270,13 @@ def slot_power():
         flag('SLOT_12V'), flag('SLOT_3V3'), flag('SLOT_3V3AUX'), flag('AUX_12V'),
     ]
     return Sheet('slot_power', 'Slot power: 12 V eFuse, aux PEG eFuse, 3.3 V buck, 3.3 Vaux',
-                 {'VIN_12V': 'input', 'SLOT_12V': 'output', 'SLOT_3V3': 'output', 'SLOT_3V3AUX': 'output',
+                 {'VIN_SLOT': 'input', 'VIN_AUX': 'input', 'SLOT_12V': 'output', 'SLOT_3V3': 'output', 'SLOT_3V3AUX': 'output',
                   'EN': 'bidirectional', 'PG': 'bidirectional'}, comps)
 
 
 def clock_reset():
     comps = [
-        *buck('VIN_12V', '3V3_AON', 'AON_PG', 'BKA', n_out=2),
+        *buck('VIN_AUX', '3V3_AON', 'AON_PG', 'BKA', n_out=2),
         r('AON_PG', '3V3_AON', '10k'),
         Comp(OSC, '100MHz HCSL', {'1': 'OSC_OE', '2': None, '3': 'GND', '4': 'OSC_P', '5': 'OSC_N', '6': '3V3_AON'},
              ref='Y', mpn='SiTime SiT9121 100 MHz HCSL 3.3 V 5x3.2 (ordering code in BOM)'),
@@ -306,7 +313,7 @@ def clock_reset():
         tp('REFCLK_RC_P'), tp('3V3_AON'),
     ]
     return Sheet('clock_reset', 'REFCLK (100 MHz HCSL -> 9DBL0242) and PERST# sequencing',
-                 {'VIN_12V': 'input', '3V3_AON': 'output', 'REFCLK_RC_P': 'output', 'REFCLK_RC_N': 'output',
+                 {'VIN_AUX': 'input', '3V3_AON': 'output', 'REFCLK_RC_P': 'output', 'REFCLK_RC_N': 'output',
                   'REFCLK_EP_P': 'output', 'REFCLK_EP_N': 'output', 'RC_3V3': 'input', 'EP_3V3': 'input',
                   'RC_PG': 'bidirectional', 'EP_PG': 'bidirectional', 'RESET_BTN': 'bidirectional',
                   'PERST_RC_N': 'output', 'PERST_EP_N': 'output'}, comps)
@@ -384,11 +391,11 @@ def sideband_ui():
 
 def fmc_power():
     comps = [
-        Comp(PFUSE, '1.1A hold 16V', {'1': 'VIN_12V', '2': 'FMC_12V'}, FP['PFUSE'], mpn='Bourns MF-MSMF110/16'),
+        Comp(PFUSE, '1.1A hold 16V', {'1': 'VIN_AUX', '2': 'FMC_12V'}, FP['PFUSE'], mpn='Bourns MF-MSMF110/16'),
         c('FMC_12V', 'GND', '10uF 25V X7R', FP['C1206']),
-        *buck('VIN_12V', 'FMC_3V3', 'PG_C2M', 'B3V'),
+        *buck('VIN_AUX', 'FMC_3V3', 'PG_C2M', 'B3V'),
         # VADJ: R_FBB = 100k/(VADJ-1) selected by jumper; no jumper -> 1.0 V (fail-safe low)
-        *buck('VIN_12V', 'FMC_VADJ', 'PG_C2M', 'BVA', l_val='4.7uH', rfbb=None),
+        *buck('VIN_AUX', 'FMC_VADJ', 'PG_C2M', 'BVA', l_val='4.7uH', rfbb=None),
         Comp(C2x04, 'VADJ_SEL', {'1': 'BVA_FB', '3': 'BVA_FB', '5': 'BVA_FB', '7': 'BVA_FB', '2': 'VSEL_1V2',
                                  '4': 'VSEL_1V5', '6': 'VSEL_1V8', '8': 'VSEL_2V5'}, FP['H2x04'], ref='J',
              note='Jumper 5-6 = 1.8 V default; 1-2 1.2 V, 3-4 1.5 V, 7-8 2.5 V'),
@@ -402,7 +409,7 @@ def fmc_power():
         flag('FMC_12V'), flag('FMC_3V3'), flag('FMC_VADJ'), flag('FMC_3V3AUX'),
     ]
     return Sheet('fmc_power', 'FMC site power: 12P0V (polyfuse), 3P3V and VADJ bucks, PG_C2M',
-                 {'VIN_12V': 'input', 'FMC_12V': 'output', 'FMC_3V3': 'output', 'FMC_3V3AUX': 'output',
+                 {'VIN_AUX': 'input', 'FMC_12V': 'output', 'FMC_3V3': 'output', 'FMC_3V3AUX': 'output',
                   'FMC_VADJ': 'output', 'PG_C2M': 'output'}, comps)
 
 
@@ -481,14 +488,14 @@ SHEETS = {s.name: s for s in (power_input(), slot_power(), clock_reset(), pcie_s
 # ----------------------------------------------------------------------------------------------- root
 # (instance name, sheet, {port: root net}); root net 'GND' ties a port to ground on the root page
 INSTANCES = [
-    ('power_input', 'power_input', {'VIN_12V': 'VIN_12V'}),
+    ('power_input', 'power_input', {'VIN_SLOT': 'VIN_SLOT', 'VIN_AUX': 'VIN_AUX'}),
     ('clock_reset', 'clock_reset', {
-        'VIN_12V': 'VIN_12V', '3V3_AON': '3V3_AON', 'REFCLK_RC_P': 'REFCLK_RC_P', 'REFCLK_RC_N': 'REFCLK_RC_N',
+        'VIN_AUX': 'VIN_AUX', '3V3_AON': '3V3_AON', 'REFCLK_RC_P': 'REFCLK_RC_P', 'REFCLK_RC_N': 'REFCLK_RC_N',
         'REFCLK_EP_P': 'REFCLK_EP_P', 'REFCLK_EP_N': 'REFCLK_EP_N', 'RC_3V3': 'RC_3V3', 'EP_3V3': 'EP_3V3',
         'RC_PG': 'RC_PG', 'EP_PG': 'EP_PG', 'RESET_BTN': 'RESET_BTN', 'PERST_RC_N': 'PERST_RC_N',
         'PERST_EP_N': 'PERST_EP_N'}),
     ('sideband_ui', 'sideband_ui', {p: p for p in SHEETS['sideband_ui'].ports}),
-    *[(f'slot_power_{s}', 'slot_power', {'VIN_12V': 'VIN_12V', 'SLOT_12V': f'{s}_12V', 'SLOT_3V3': f'{s}_3V3',
+    *[(f'slot_power_{s}', 'slot_power', {'VIN_SLOT': 'VIN_SLOT', 'VIN_AUX': 'VIN_AUX', 'SLOT_12V': f'{s}_12V', 'SLOT_3V3': f'{s}_3V3',
                                          'SLOT_3V3AUX': f'{s}_3V3AUX', 'EN': f'{s}_EN', 'PG': f'{s}_PG'})
       for s in ('RC', 'EP')],
     *[(inst, 'pcie_slot', {
@@ -498,7 +505,7 @@ INSTANCES = [
         **{f'TX_{pn}{n}': f'{s}2{o}_L{n}_{pn}' for n in range(16) for pn in 'PN'},
         **{f'RX_{pn}{n}': f'{o}2{s}_L{n}_{pn}' for n in range(16) for pn in 'PN'}})
       for inst, s, o in (('slot_J2_RC', 'RC', 'EP'), ('slot_J3_EP', 'EP', 'RC'))],
-    *[(f'fmc_power_{i}', 'fmc_power', {'VIN_12V': 'VIN_12V', 'FMC_12V': f'FMC{i}_12V', 'FMC_3V3': f'FMC{i}_3V3',
+    *[(f'fmc_power_{i}', 'fmc_power', {'VIN_AUX': 'VIN_AUX', 'FMC_12V': f'FMC{i}_12V', 'FMC_3V3': f'FMC{i}_3V3',
                                        'FMC_3V3AUX': f'FMC{i}_3V3AUX', 'FMC_VADJ': f'FMC{i}_VADJ',
                                        'PG_C2M': f'FMC{i}_PG_C2M'}) for i in (1, 2)],
     # geographic address: site 1 = GA1 GA0 = 00, site 2 = 01

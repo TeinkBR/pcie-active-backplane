@@ -28,7 +28,9 @@ Every row is an assert in the script: a value that stops meeting its requirement
 | PERST# (TPS3808G33) | SENSE threshold | 3.07 V (G33) | < 3.3 V -5 % (3.135 V) | PASS | TPS3808 table 1 |
 | REFCLK | HCSL source into 9DBL0242 CLK_IN | HCSL 0-0.7 V, crossing ~0.35 V | V_CROSS 150-900 mV, V_SWING >= 300 mV | PASS | 9DBL datasheet input table |
 | REFCLK | 9DBL0242 outputs | integrated 100 ohm (0x4x) | no external series/shunt resistors | PASS | 9DBL datasheet p.1 |
-| Input | Design maximum (both slots at CEM max, FireBird PoCXP, both FMC at VITA max) | 296 W = 24.6 A at 12 V | F1 30 A mini blade; continuous <= 80 % = 24 A | OPEN | Littelfuse MINI derating guidance |
+| Input | F1 20 A mini blade (J2+J3 slot eFuses) | 157 W = 13.1 A (65 %) | <= 80 % of 20 A continuous (and of a 20 A-rated holder) | PASS | Littelfuse MINI derating; Keystone 3568 rating 20 A (conservative) |
+| Input | F2 20 A mini blade (aux PEG, FMC1/2, 3V3_AON) | 139 W = 11.6 A (58 %) | <= 80 % of 20 A continuous (and of a 20 A-rated holder) | PASS | Littelfuse MINI derating; Keystone 3568 rating 20 A (conservative) |
+| Input | F2 if the unused J2 aux PEG were also loaded to 75 W | 17.8 A (89 %) | < 20 A (fuse holds; above 80 % only in this non-operating corner) | PASS | budget |
 | Input | EPS-8 12 V pins (4) | 6.2 A per pin | < Mini-Fit Jr 8-ckt rating with 18 AWG (~7 A) | PASS | Molex Mini-Fit Jr derating |
 | Input | Q1 BSC010N04LS conduction | 1.18 W (1.3 mOhm max x1.5 hot), +59 C at 50 K/W | < 1.5 W with >= 6 cm2 copper | PASS | BSC010N04LS R_DS(on), R_thJA |
 | Slot connector | CEM 12 V contacts (5) | 1.10 A per contact | <= 1.1 A per power contact | PASS | Amphenol GS-12-233 / product data 1.1 A |
@@ -53,8 +55,4 @@ Every row is an assert in the script: a value that stops meeting its requirement
 | VIN LED | 0.0 |
 | **Total** | **296 W = 24.6 A** |
 
-If the J2 aux PEG output were also loaded to its 75 W limit (the AXKU15 does not use it), the total would be 371 W = 30.9 A, above F1. F1 then opens. That is the intended protection, not an operating point.
-
-## Open decisions
-
-- Input / Design maximum (both slots at CEM max, FireBird PoCXP, both FMC at VITA max): design maximum is 82 % of the largest mini-blade fuse (30 A). Either accept it (all maxima at once is not a realistic load) or move F1 to an ATO/ATC holder (e.g. Keystone 3557) with a 35 A fuse.
+Branches: **F1** (slots) 157 W = 13.1 A; **F2** (aux PEG, FMC, 3V3_AON) 139 W = 11.6 A. Each is a 20 A mini blade after the LM74700 ideal diode. The EPS-8 input and Q1 carry the total. If the J2 aux PEG output (unused by the AXKU15) were also loaded to 75 W, F2 would carry 17.8 A, still below its rating.

@@ -116,11 +116,17 @@ P_TOT = sum(p for _, p in budget)
 I_TOT = P_TOT / 12.0
 P_AUX_RC = 75.0
 I_ALLMAX = (P_TOT + P_AUX_RC) / 12.0
-F1 = 30.0
-rec('Input', 'Design maximum (both slots at CEM max, FireBird PoCXP, both FMC at VITA max)', f'{P_TOT:.0f} W = {I_TOT:.1f} A at 12 V',
-    f'F1 {F1:.0f} A mini blade; continuous <= 80 % = {0.8 * F1:.0f} A', I_TOT <= 0.80 * F1, 'Littelfuse MINI derating guidance',
-    open_decision=f'design maximum is {I_TOT / F1 * 100:.0f} % of the largest mini-blade fuse (30 A). Either accept it (all maxima '
-                  'at once is not a realistic load) or move F1 to an ATO/ATC holder (e.g. Keystone 3557) with a 35 A fuse.')
+FUSE_A = 20.0                                        # Littelfuse 0297020 MINI in Keystone 3568 (holder UL 20-30 A per listings)
+SLOT_KEYS = ('J2 slot', 'J3 slot')
+P_F1 = sum(p for n, p in budget if n.startswith(SLOT_KEYS))
+P_F2 = P_TOT - P_F1
+for fname, p, what in (('F1', P_F1, 'J2+J3 slot eFuses'), ('F2', P_F2, 'aux PEG, FMC1/2, 3V3_AON')):
+    rec('Input', f'{fname} 20 A mini blade ({what})', f'{p:.0f} W = {p / 12:.1f} A ({p / 12 / FUSE_A * 100:.0f} %)',
+        f'<= 80 % of {FUSE_A:.0f} A continuous (and of a 20 A-rated holder)', p / 12 <= 0.8 * FUSE_A,
+        'Littelfuse MINI derating; Keystone 3568 rating 20 A (conservative)')
+P_F2_ALL = P_F2 + P_AUX_RC
+rec('Input', 'F2 if the unused J2 aux PEG were also loaded to 75 W', f'{P_F2_ALL / 12:.1f} A ({P_F2_ALL / 12 / FUSE_A * 100:.0f} %)',
+    '< 20 A (fuse holds; above 80 % only in this non-operating corner)', P_F2_ALL / 12 < FUSE_A, 'budget')
 rec('Input', 'EPS-8 12 V pins (4)', f'{I_TOT / 4:.1f} A per pin', '< Mini-Fit Jr 8-ckt rating with 18 AWG (~7 A)', I_TOT / 4 < 7.0,
     'Molex Mini-Fit Jr derating')
 R_Q = 1.3e-3 * 1.5
@@ -144,9 +150,10 @@ def main():
         for n, p in budget:
             f.write(f'| {n} | {p:.1f} |\n')
         f.write(f'| **Total** | **{P_TOT:.0f} W = {I_TOT:.1f} A** |\n\n')
-        f.write(f'If the J2 aux PEG output were also loaded to its 75 W limit (the AXKU15 does not use it), the total would be '
-                f'{(P_TOT + P_AUX_RC):.0f} W = {I_ALLMAX:.1f} A, above F1. F1 then opens. That is the intended protection, not an '
-                f'operating point.\n')
+        f.write(f'Branches: **F1** (slots) {P_F1:.0f} W = {P_F1 / 12:.1f} A; **F2** (aux PEG, FMC, 3V3_AON) {P_F2:.0f} W = '
+                f'{P_F2 / 12:.1f} A. Each is a 20 A mini blade after the LM74700 ideal diode. The EPS-8 input and Q1 carry the '
+                f'total. If the J2 aux PEG output (unused by the AXKU15) were also loaded to 75 W, F2 would carry '
+                f'{P_F2_ALL / 12:.1f} A, still below its rating.\n')
     if OPEN:
         with open(OUT, 'a') as f:
             f.write('\n## Open decisions\n\n' + '\n'.join(f'- {o}' for o in OPEN) + '\n')
