@@ -4,6 +4,16 @@ Dual-slot **Mode B** powered PCIe backplane with **Gen3×16 interconnect intent*
 
 This board is a **lab carrier / fixture**: protected external power, short CEM interconnect, REFCLK/PERST sideband, and probe points. It is **not** a cable riser clone and **not** a certified CEM adapter.
 
+## Design previews
+
+### 3D view
+
+![Rev B 3D view](docs/images/rev-b/3d-view.png)
+
+### PCB layout
+
+![Rev B PCB layout](docs/images/rev-b/pcb-layout.png)
+
 ## Who it is for
 
 Hardware and FPGA engineers who need a powered dual-CEM fixture to:
